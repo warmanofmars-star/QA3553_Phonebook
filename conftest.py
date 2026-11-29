@@ -24,8 +24,11 @@ import contextlib
 import logging
 import os
 import platform
+import re
+import shutil
 import time
 from dataclasses import dataclass, replace
+from datetime import datetime
 from pathlib import Path
 
 import allure
@@ -39,6 +42,7 @@ from data.data_generator import ContactGenerator, UserGenerator
 from drivers.factory import SUPPORTED_BROWSERS, attach_session_video, create_driver
 from models.contact import Contact
 from models.user import User
+from pages.base_page import SCREENSHOT_ATTACHED
 from pages.login_page import LoginPage
 from utils.listener import PhonebookListener
 from utils.network_faults import NetworkFaults
@@ -48,6 +52,10 @@ from utils.preconditions import require
 # 1. ПАРАМЕТРЫ КОМАНДНОЙ СТРОКИ И НАСТРОЙКА ЛОГОВ
 # ==========================================
 LOG_DIR = PROJECT_ROOT / "logs"
+LOG_ARCHIVE_DIR = LOG_DIR / "archive"
+LOG_ARCHIVE_KEEP = 5  # сколько прошлых прогонов хранить в архиве
+# Папка архива: время прошлого прогона, при совпадении — суффикс -2, -3...
+_ARCHIVE_NAME = re.compile(r"^(\d{8}-\d{6})(?:-(\d+))?$")
 
 # Сторонние библиотеки на уровне INFO/DEBUG пишут много служебного шума
 NOISY_LOGGERS = ("urllib3", "selenium", "faker", "asyncio")
@@ -62,6 +70,7 @@ def pytest_configure(config):
       * воркер xdist (gw0, gw1...) -> logs/pytest_gw0.log, logs/pytest_gw1.log, ...
       * главный процесс xdist      -> файла нет: сам он тесты не выполняет
     Явно переданный --log-file из командной строки имеет приоритет.
+    Логи прошлого прогона переносятся в logs/archive/ (хранятся LOG_ARCHIVE_KEEP последних).
     При --collect-only логи прошлого прогона не трогаются (см. ниже).
     """
     for name in NOISY_LOGGERS:
@@ -69,23 +78,105 @@ def pytest_configure(config):
 
     if config.option.collectonly:
         # Тесты только собираются — их собирают ci/coverage_matrix.py и хук pre-commit на каждом
-        # коммите. Удаление логов стёрло бы последний настоящий прогон. log_file тоже не задаём:
-        # pytest открывает этот файл на запись и обнуляет его, даже если ничего не пишет.
+        # коммите. Ротация на каждом коммите вытеснила бы из архива настоящие прогоны.
+        # log_file тоже не задаём: pytest открывает этот файл на запись и обнуляет его,
+        # даже если ничего не пишет.
         return
 
     worker_id = os.environ.get("PYTEST_XDIST_WORKER")  # есть только внутри воркера xdist
     is_xdist_controller = worker_id is None and config.getoption("numprocesses", default=None)
 
     if worker_id is None:
-        # Главный процесс (или обычный запуск) стартует раньше воркеров:
-        # чистим файлы прошлого прогона, чтобы не путаться в старых pytest_gw*.log
+        # Главный процесс (или обычный запуск) стартует раньше воркеров: убираем логи прошлого
+        # прогона, чтобы не путаться в старых pytest_gw*.log. Не удаляем, а переносим в архив:
+        # иначе любой случайный запуск стирал бы лог прогона, который ещё нужно разобрать,
+        # и это держалось бы только на дисциплине «сохрани логи до запуска».
         LOG_DIR.mkdir(exist_ok=True)
-        for old_log in LOG_DIR.glob("*.log"):
-            old_log.unlink(missing_ok=True)
+        # Ротация — удобство, а не часть проверки: из-за занятого файла прогон не должен падать.
+        # Но и молча терять сбой нельзя. Не logging: файл лога этого прогона ещё не открыт,
+        # запись ушла бы только в stderr в начале вывода. Предупреждение конфигурации pytest
+        # попадает в итоговый «warnings summary» — его видно и локально, и в CI.
+        problems = _archive_previous_logs()
+        if problems:
+            config.issue_config_time_warning(
+                pytest.PytestWarning(
+                    f"Логи прошлого прогона перенесены в {LOG_ARCHIVE_DIR} не полностью:\n" + "\n".join(problems)
+                ),
+                stacklevel=2,
+            )
+        # Очистка — всегда, даже если с файлами были ошибки: иначе каждый прогон с занятым логом
+        # добавлял бы папку, и архив рос бы без предела.
+        try:
+            _prune_log_archive()
+        except OSError as error:
+            config.issue_config_time_warning(
+                pytest.PytestWarning(f"Не удалось очистить архив логов {LOG_ARCHIVE_DIR}: {error}"),
+                stacklevel=2,
+            )
 
     if config.option.log_file or is_xdist_controller:
         return
     config.option.log_file = str(LOG_DIR / (f"pytest_{worker_id}.log" if worker_id else "pytest.log"))
+
+
+def _archive_previous_logs() -> list[str]:
+    """Переносит logs/*.log прошлого прогона в logs/archive/<время>/, каждый файл отдельно.
+
+    Время папки — mtime самого свежего лога: это момент прошлого прогона, а не текущего.
+    Существующая папка не перезаписывается — к имени добавляется суффикс.
+    Возвращает строки для предупреждения по файлам, которые не удалось перенести;
+    пустой список — всё перенесено.
+    """
+    old_logs = list(LOG_DIR.glob("*.log"))
+    if not old_logs:
+        return []
+    try:
+        newest = max(log.stat().st_mtime for log in old_logs)
+        base_name = datetime.fromtimestamp(newest).strftime("%Y%m%d-%H%M%S")
+        target = LOG_ARCHIVE_DIR / base_name
+        suffix = 2
+        while target.exists():
+            target = LOG_ARCHIVE_DIR / f"{base_name}-{suffix}"
+            suffix += 1
+        target.mkdir(parents=True)
+    except OSError as error:
+        reason = f"папка архива не создана: {error}"
+        return [f"{log.name}: не сохранён — будет перезаписан этим прогоном ({reason})" for log in old_logs]
+
+    problems = []
+    # Каждый файл отдельно: один занятый лог (например, pytest_gw0.log) не должен мешать
+    # перенести остальные — иначе их молча обнулят воркеры этого прогона.
+    for log in old_logs:
+        try:
+            os.replace(log, target / log.name)
+            continue
+        except OSError as error:
+            move_error = error
+        # Файл, открытый другим процессом, на Windows нельзя переместить, но можно прочитать —
+        # и pytest затем откроет его как log_file и обнулит. Поэтому копируем сами, а не
+        # полагаемся на то, что shutil.move внутри делает copy2 перед неудачным unlink.
+        try:
+            shutil.copy2(log, target / log.name)
+            problems.append(f"{log.name}: скопирован, а не перенесён (файл занят: {move_error})")
+        except OSError as copy_error:
+            problems.append(f"{log.name}: не сохранён — будет перезаписан этим прогоном ({copy_error})")
+    return problems
+
+
+def _prune_log_archive() -> None:
+    """Оставляет в logs/archive/ только LOG_ARCHIVE_KEEP самых новых папок архива."""
+    if not LOG_ARCHIVE_DIR.is_dir():
+        return
+    # Только папки в формате архива: посторонние файлы и папки (заметки и т.п.) не наши — не трогаем
+    archives = []
+    for entry in LOG_ARCHIVE_DIR.iterdir():
+        match = _ARCHIVE_NAME.match(entry.name)
+        if entry.is_dir() and match:
+            # Сортировка по имени, но суффикс числом: иначе "-10" окажется раньше "-2"
+            archives.append(((match.group(1), int(match.group(2) or 1)), entry))
+    archives.sort()
+    for _, stale in archives[:-LOG_ARCHIVE_KEEP]:
+        shutil.rmtree(stale)
 
 
 def pytest_addoption(parser):
@@ -260,11 +351,17 @@ def network_faults(page):
 # ==========================================
 @pytest.hookimpl(hookwrapper=True)
 def pytest_runtest_makereport(item, call):
-    """При падении UI-теста прикладывает к отчёту скриншот браузера."""
+    """При падении UI-теста прикладывает к отчёту скриншот браузера.
+
+    Если тест упал через BasePage._fail, скриншот момента ошибки уже приложен — второй,
+    снятый чуть позже, ничего не добавляет, а только дублирует вложение.
+    """
     outcome = yield
     report = outcome.get_result()
 
     if report.when != "call" or not report.failed:
+        return
+    if call.excinfo is not None and getattr(call.excinfo.value, SCREENSHOT_ATTACHED, False):
         return
 
     driver = item.funcargs.get("driver") or item.funcargs.get("authenticated_driver")
