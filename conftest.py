@@ -27,6 +27,8 @@ import platform
 import re
 import shutil
 import time
+import warnings
+from collections.abc import Iterator
 from dataclasses import dataclass, replace
 from datetime import datetime
 from pathlib import Path
@@ -218,19 +220,73 @@ def _register_temp_user(step_title: str) -> TempUser:
     return TempUser(user=user, api=api)
 
 
+def _delete_user_contacts(temp_user: TempUser, test_name: str) -> None:
+    """Удаляет после теста все контакты временного пользователя — и созданные через API, и через UI.
+
+    Зачем: бэкенд общий учебный, не наш, и каждый прогон оставлял на нём сотни контактов.
+    Удаляем по одному через DELETE /v1/contacts/{id}, а не через DELETE /v1/contacts/clear:
+    обычному пользователю clear доступен только из-за известного бага CUSTOMER_CAN_CLEAR_ALL,
+    и после его исправления уборка тихо перестала бы работать.
+    Уборка не валит тест: её сбой ничего не говорит о проверяемом поведении, а ошибка teardown
+    превратила бы честный PASSED в ERROR. Но и молча терять сбой нельзя — поэтому одно
+    PytestWarning на тест с перечнем, что не удалилось и почему (видно в «warnings summary»).
+    """
+    api = temp_user.api
+    problems = []
+    with allure.step(f"Teardown: удаление контактов пользователя {temp_user.user.email}"):
+        try:
+            response = api.get_contacts()
+            if response.status_code == 200:
+                contacts = response.json().get("contacts", [])
+            else:
+                contacts = []
+                problems.append(f"список контактов не получен: {response.status_code} {response.text[:200]}")
+        except Exception as error:  # любой сбой уборки — предупреждение, а не ERROR теста
+            contacts = []
+            problems.append(f"список контактов не получен: {error!r}")
+
+        for contact in contacts:
+            contact_id = contact.get("id")
+            try:
+                response = api.delete_contact(contact_id)
+                if response.status_code != 200:
+                    problems.append(f"контакт {contact_id}: {response.status_code} {response.text[:200]}")
+            except Exception as error:
+                problems.append(f"контакт {contact_id}: {error!r}")
+
+    if problems:
+        warnings.warn(
+            pytest.PytestWarning(
+                f"{test_name}: контакты пользователя {temp_user.user.email} удалены не полностью:\n"
+                + "\n".join(problems)
+            ),
+            stacklevel=2,
+        )
+
+
 @pytest.fixture
-def temp_user() -> TempUser:
+def temp_user(request) -> Iterator[TempUser]:
     """Свой пользователь на каждый тест — полная изоляция данных (sandbox).
 
     Тесты не мешают друг другу даже при параллельном запуске через xdist.
+    После теста все контакты пользователя удаляются (см. _delete_user_contacts). Сам пользователь
+    остаётся на бэкенде: в API нет удаления пользователя (Swagger /v3/api-docs — только
+    регистрация и логин).
     """
-    return _register_temp_user("регистрация временного пользователя")
+    user = _register_temp_user("регистрация временного пользователя")
+    yield user
+    _delete_user_contacts(user, request.node.nodeid)
 
 
 @pytest.fixture
-def second_user() -> TempUser:
-    """Второй независимый пользователь — для тестов доступа к чужим данным (BOLA)."""
-    return _register_temp_user("регистрация второго временного пользователя")
+def second_user(request) -> Iterator[TempUser]:
+    """Второй независимый пользователь — для тестов доступа к чужим данным (BOLA).
+
+    Убирается так же, как temp_user: контакты удаляются, пользователь остаётся.
+    """
+    user = _register_temp_user("регистрация второго временного пользователя")
+    yield user
+    _delete_user_contacts(user, request.node.nodeid)
 
 
 @pytest.fixture
