@@ -238,6 +238,8 @@ and on every pull request:
 - a Telegram notification with the result of each part and test counts.
 
 The two expressions complement each other, so every test runs in exactly one job: <!-- generated:pipeline -->147 tests once plus 42 UI tests × 3 browsers = 273 test runs per pipeline (without the split: 189 × 3 = 567)<!-- /generated:pipeline -->.
+This is checked, not assumed: `ci/coverage_matrix.py` fails if a test is selected by both jobs, by neither,
+or runs in CI outside the coverage matrix (`api_tests/` and `tests/`).
 A manual run (`workflow_dispatch`) accepts a `test_marker`; it is combined with each job's expression
 as `(marker) and (expression)`. A job left with no tests by the marker succeeds without running anything;
 in every other run (push, pull request, manual run without a marker) an empty selection fails the job,

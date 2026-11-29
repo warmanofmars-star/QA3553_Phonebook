@@ -30,7 +30,8 @@ README.md пишется руками, но цифры в нём генерир�
     переписывает генератор (руками не править): counts — число тестов по папкам,
     coverage — сводная таблица покрытия, pipeline — сколько прогонов даёт разбиение CI.
     Выражения -m и браузеры для pipeline читаются из .github/workflows/tests.yml,
-    число тестов по выражению — сбором pytest с этим -m;
+    число тестов по выражению — сбором pytest с этим -m из корня, как в CI. Заодно
+    проверяется, что разбиение запускает каждый тест матрицы ровно один раз (check_split);
   * <!-- registry:known_bugs --> и <!-- registry:observations --> — таблицы пишутся
     руками (там английский пересказ), генератор только сверяет ключи в столбце Key
     с data/known_bugs.py и data/observations.py: новый баг без строки в README — ошибка.
@@ -86,6 +87,7 @@ class CollectedTest:
     path: str  # файл теста относительно корня проекта
     function: str  # имя функции без параметров
     param_id: str | None  # id параметризации или None
+    nodeid: str = ""  # node id pytest: путь от корня (прямые слэши)::имя[параметры]
     tags: set[str] = field(default_factory=set)
     bugs: set[str] = field(default_factory=set)
     observations: set[str] = field(default_factory=set)  # ключи из маркера observation
@@ -108,6 +110,7 @@ def _describe(item) -> CollectedTest:
         path=Path(item.path).relative_to(ROOT).as_posix(),
         function=getattr(item, "originalname", item.name),
         param_id=callspec.id if callspec else None,
+        nodeid=item.nodeid,
     )
 
     for mark in item.iter_markers("allure_label"):
@@ -131,12 +134,15 @@ def _describe(item) -> CollectedTest:
     return test
 
 
-def collect_tests(marker: str | None = None) -> list[CollectedTest]:
-    """Собрать тесты; с marker — только отобранные выражением -m (как в job'е CI)."""
+def collect_tests(marker: str | None = None, paths: tuple[str, ...] = TEST_DIRS) -> list[CollectedTest]:
+    """Собрать тесты; с marker — только отобранные выражением -m (как в job'е CI).
+
+    paths=() — сбор из корня без путей, как это делает CI (в pytest.ini нет testpaths).
+    """
     collector = _Collector()
     output = io.StringIO()
     os.chdir(ROOT)  # pytest.ini и conftest.py ищутся от текущей папки
-    args = [*TEST_DIRS, "--collect-only", "-q", "-p", "no:cacheprovider"]
+    args = [*paths, "--collect-only", "-q", "-p", "no:cacheprovider"]
     if marker is not None:
         args += ["-m", marker]
     # PYTEST_ADDOPTS из окружения (например, -m "smoke" из прошлой команды) молча
@@ -832,6 +838,51 @@ def _read(path: Path) -> str:
     return path.read_text(encoding="utf-8").replace("\r\n", "\n") if path.exists() else ""
 
 
+SAMPLE_SIZE = 10  # сколько node id показывать в ошибке разбиения
+
+
+def _sample(nodeids: set[str]) -> str:
+    shown = sorted(nodeids)[:SAMPLE_SIZE]
+    more = f"\n      … и ещё {len(nodeids) - len(shown)}" if len(nodeids) > len(shown) else ""
+    return "".join(f"\n      {nodeid}" for nodeid in shown) + more
+
+
+def check_split(
+    pipeline: "Pipeline", matrix: list[CollectedTest], once: list[CollectedTest], per_browser: list[CollectedTest]
+) -> None:
+    """Разбиение CI запускает каждый тест матрицы ровно один раз — и только их.
+
+    Защита в самом CI ловит только пустой отбор: если выражение job'а потеряет часть тестов
+    (например, -m "api" вместо -m "api or playwright"), конвейер останется зелёным, а эти
+    тесты просто перестанут запускаться. Пересечение выражений — тот же тест дважды в разных
+    job'ах. Тест вне api_tests/ и tests/ CI запустит (сбор из корня), а матрица его не увидит.
+    Выборки job'ов собираются как в CI — из корня, без путей; node id у pytest всегда
+    относительно корня (rootdir) с прямыми слэшами, поэтому множества сравнимы напрямую.
+    """
+    once_ids = {t.nodeid for t in once}
+    browser_ids = {t.nodeid for t in per_browser}
+    matrix_ids = {t.nodeid for t in matrix}
+    problems = []
+    both = once_ids & browser_ids
+    if both:
+        problems.append(f"запускаются в двух job'ах, выражения пересекаются (тестов: {len(both)}):{_sample(both)}")
+    nowhere = matrix_ids - once_ids - browser_ids
+    if nowhere:
+        problems.append(f"не запускаются ни в одном job'е (тестов: {len(nowhere)}):{_sample(nowhere)}")
+    outside = (once_ids | browser_ids) - matrix_ids
+    if outside:
+        problems.append(
+            f"запускаются в CI, но не попадают в матрицу, вне {' и '.join(f'{d}/' for d in TEST_DIRS)} "
+            f"(тестов: {len(outside)}):{_sample(outside)}"
+        )
+    if problems:
+        raise CoverageError(
+            f"Разбиение CI в {WORKFLOW_PATH.name} (-m {pipeline.once_marker!r} один раз, "
+            f"-m {pipeline.browser_marker!r} в браузерах) запускает тесты не ровно по одному разу:\n  "
+            + "\n  ".join(problems)
+        )
+
+
 def build() -> dict[Path, str]:
     """Содержимое каждого генерируемого файла."""
     index, items = load_items()
@@ -839,8 +890,11 @@ def build() -> dict[Path, str]:
     tests = collect_tests()
     link_tests(items, tests)
     observations = link_observations(tests)
-    pipeline.once = len(collect_tests(pipeline.once_marker))
-    pipeline.per_browser = len(collect_tests(pipeline.browser_marker))
+    once = collect_tests(pipeline.once_marker, paths=())
+    per_browser = collect_tests(pipeline.browser_marker, paths=())
+    check_split(pipeline, tests, once, per_browser)
+    pipeline.once = len(once)
+    pipeline.per_browser = len(per_browser)
     renderer = Renderer(index, items, tests, observations)
     return {
         OUTPUT_PATH: renderer.render(),
