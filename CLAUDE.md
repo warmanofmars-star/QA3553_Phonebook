@@ -60,6 +60,10 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   ожидания — приватные (`_click`, `_is_visible`...). В тестах нет локаторов и `WebDriverWait`.
 - **Каждому тесту — свой временный пользователь** (`temp_user`). Постоянный аккаунт из `.env`
   тестам не нужен.
+- **Тестовые данные убирают фикстуры:** после теста `temp_user` / `second_user` удаляют все контакты
+  пользователя по id (сбой уборки — `PytestWarning`, а не падение). Сам пользователь остаётся —
+  в API нет его удаления. Для уборки не использовать `DELETE /v1/contacts/clear`: обычному пользователю
+  он доступен только из-за известного бага `CUSTOMER_CAN_CLEAR_ALL`.
 - **Зависимости правятся только в `requirements.in` / `requirements-dev.in`.** `requirements.txt`
   и `requirements-dev.txt` — lock-файлы (всё дерево, pip-compile): руками не правятся, генерирует их
   `ci/lock_requirements.sh` — только в контейнере с образом из `FROM` в `Dockerfile` (команда —
