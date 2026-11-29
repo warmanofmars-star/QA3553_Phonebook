@@ -1,8 +1,8 @@
 """
-Матрица покрытия требований: docs/coverage.md из тегов автотестов.
+Матрица покрытия требований: docs/coverage.md из тегов автотестов и цифры в README.md.
 
-    python ci/coverage_matrix.py           # пересобрать docs/coverage.md
-    python ci/coverage_matrix.py --check   # только проверить, что файл актуален (для CI)
+    python ci/coverage_matrix.py           # пересобрать docs/coverage.md и блоки README.md
+    python ci/coverage_matrix.py --check   # только проверить, что оба файла актуальны (для CI)
 
 Тесты НЕ запускаются: pytest только собирает их (как --collect-only), а генератор
 читает у каждого теста теги и маркеры известных багов. Поэтому матрица показывает,
@@ -24,6 +24,19 @@
 флаг не bool, reason без флага false — ошибка (см. validate_index). Непроверяемый,
 неприменимый и частичный пункт обязан иметь revisit — условие, при котором его надо
 перепроверить; у остальных revisit запрещён.
+
+README.md пишется руками, но цифры в нём генерируются — иначе они расходятся с набором:
+  * <!-- generated:NAME --> ... <!-- /generated:NAME --> — текст между маркерами
+    переписывает генератор (руками не править): counts — число тестов по папкам,
+    coverage — сводная таблица покрытия, pipeline — сколько прогонов даёт разбиение CI.
+    Выражения -m и браузеры для pipeline читаются из .github/workflows/tests.yml,
+    число тестов по выражению — сбором pytest с этим -m;
+  * <!-- registry:known_bugs --> и <!-- registry:observations --> — таблицы пишутся
+    руками (там английский пересказ), генератор только сверяет ключи в столбце Key
+    с data/known_bugs.py и data/observations.py: новый баг без строки в README — ошибка.
+Нет маркера, маркер повторён или не закрыт — ошибка: иначе блок молча перестал бы обновляться.
+Маркер внутри абзаца не ставится в начало строки: строка, начинающаяся с <!--, для Markdown —
+HTML-блок, и разметка в ней (**жирный**) не отрисуется.
 """
 
 import argparse
@@ -42,6 +55,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 INDEX_PATH = ROOT / "docs" / "requirements_index.yml"
 OUTPUT_PATH = ROOT / "docs" / "coverage.md"
+README_PATH = ROOT / "README.md"
+WORKFLOW_PATH = ROOT / ".github" / "workflows" / "tests.yml"
 TEST_DIRS = ("api_tests", "tests")
 
 sys.path.insert(0, str(ROOT))  # чтобы импортировать реестр багов так же, как его импортируют тесты
@@ -116,18 +131,30 @@ def _describe(item) -> CollectedTest:
     return test
 
 
-def collect_tests() -> list[CollectedTest]:
+def collect_tests(marker: str | None = None) -> list[CollectedTest]:
+    """Собрать тесты; с marker — только отобранные выражением -m (как в job'е CI)."""
     collector = _Collector()
     output = io.StringIO()
     os.chdir(ROOT)  # pytest.ini и conftest.py ищутся от текущей папки
-    with contextlib.redirect_stdout(output):
-        exit_code = pytest.main(
-            [*TEST_DIRS, "--collect-only", "-q", "-p", "no:cacheprovider"],
-            plugins=[collector],
-        )
+    args = [*TEST_DIRS, "--collect-only", "-q", "-p", "no:cacheprovider"]
+    if marker is not None:
+        args += ["-m", marker]
+    # PYTEST_ADDOPTS из окружения (например, -m "smoke" из прошлой команды) молча
+    # сузил бы сбор, и в матрицу и README попали бы неверные цифры
+    saved_addopts = os.environ.pop("PYTEST_ADDOPTS", None)
+    try:
+        with contextlib.redirect_stdout(output):
+            exit_code = pytest.main(args, plugins=[collector])
+    finally:
+        if saved_addopts is not None:
+            os.environ["PYTEST_ADDOPTS"] = saved_addopts
+    if marker is not None and exit_code == pytest.ExitCode.NO_TESTS_COLLECTED:
+        # В CI пустой отбор роняет job — значит, и цифрам по такому выражению верить нельзя
+        raise CoverageError(f"Выражение -m {marker!r} не отобрало ни одного теста")
     if exit_code != pytest.ExitCode.OK:
         print(output.getvalue(), file=sys.stderr)
-        raise CoverageError(f"pytest не смог собрать тесты (код {exit_code}), вывод выше")
+        where = f" с -m {marker!r}" if marker is not None else ""
+        raise CoverageError(f"pytest не смог собрать тесты{where} (код {exit_code}), вывод выше")
     return collector.tests
 
 
@@ -214,7 +241,9 @@ def _check_revisit(entry: dict, flag: str, place: str, problems: list[str]) -> N
     if needs and not (isinstance(value, str) and value.strip()):
         problems.append(f"{place}: нет revisit (непустой строки) — когда пересмотреть пункт")
     if not needs and "revisit" in entry:
-        problems.append(f"{place}: revisit у проверяемого пункта (только при {flag}: false или partial)")
+        # partial бывает только у проверок API — для SRS и STD о нём не упоминаем
+        allowed = f"{flag}: false" + (" или partial" if flag == "applicable" else "")
+        problems.append(f"{place}: revisit у проверяемого пункта (допустим только при {allowed})")
 
 
 def _entries(container: dict, key: str, place: str, problems: list[str]) -> list:
@@ -464,6 +493,10 @@ class Renderer:
         result["with_tests"] = result["covered"] + result["bug"]
         return result
 
+    @staticmethod
+    def percent(counts: dict[str, int]) -> int:
+        return round(100 * counts["with_tests"] / counts["testable"]) if counts["testable"] else 0
+
     def summary(self) -> list[str]:
         rows = [
             ("Требования SRS", self.items["srs"]),
@@ -479,7 +512,7 @@ class Renderer:
         ]
         for title, items in rows:
             c = self.counts(items)
-            percent = round(100 * c["with_tests"] / c["testable"]) if c["testable"] else 0
+            percent = self.percent(c)
             lines.append(
                 f"| {title} | {c['total']} | {c['testable']} | {c['with_tests']} ({percent}%) "
                 f"| {c['bug']} | {c['missing']} | {c['untestable']} |"
@@ -541,6 +574,62 @@ class Renderer:
             )
         return lines
 
+    # ---------- блоки README (английский: README на английском) ----------
+    def readme_counts(self) -> str:
+        by_dir = {d: sum(1 for t in self.tests if t.path.startswith(f"{d}/")) for d in TEST_DIRS}
+        # Подписи — по папкам: api_tests/ — API, tests/ — UI (Selenium и Playwright)
+        return f"**{len(self.tests)} tests** ({by_dir['api_tests']} API, {by_dir['tests']} UI)"
+
+    def readme_coverage(self) -> str:
+        rows = [
+            (f"SRS ({_compress_ids([i.label for i in self.items['srs']])})", self.items["srs"]),
+            ("STD test cases", self.items["std"]),
+            ('API checks ("20 checks" article)', self.items["api"]),
+        ]
+        lines = [
+            "| Source | Testable | Covered | of them hit a known bug | Not covered |",
+            "|---|---:|---:|---:|---:|",
+        ]
+        for title, items in rows:
+            c = self.counts(items)
+            covered = f"{c['with_tests']} ({self.percent(c)}%)"
+            partial = [i.label for i in items if i.partial and i.tests]
+            if partial:
+                covered += f", {'checks' if len(partial) > 1 else 'check'} {', '.join(partial)} partially"
+            lines.append(f"| {title} | {c['testable']} of {c['total']} | {covered} | {c['bug']} | {c['missing']} |")
+
+        def api_prefix(items: list[Item]) -> str:
+            return "API checks " if len(items) > 1 else "API check "
+
+        untestable = [i for group in ("srs", "std") for i in self.items[group] if i.status == "untestable"]
+        not_applicable = [i for i in self.items["api"] if i.status == "untestable"]
+        partially = [i for i in self.items["api"] if i.partial and i.tests]
+        clauses = [
+            f"{word}: {prefix}{_compress_ids([i.label for i in items])}"
+            for word, items, prefix in (
+                ("Not testable", untestable, ""),
+                ("not applicable", not_applicable, api_prefix(not_applicable)),
+                ("partially", partially, api_prefix(partially)),
+            )
+            if items
+        ]
+        if clauses:
+            clauses[0] = clauses[0][0].upper() + clauses[0][1:]
+            lines += [
+                "",
+                "; ".join(clauses) + " — reasons and revisit conditions in [docs/coverage.md](docs/coverage.md).",
+            ]
+        return "\n".join(lines)
+
+    def readme_pipeline(self, pipeline: "Pipeline") -> str:
+        browsers = len(pipeline.browsers)
+        runs = pipeline.once + pipeline.per_browser * browsers
+        total = len(self.tests)
+        return (
+            f"{pipeline.once} tests once plus {pipeline.per_browser} UI tests × {browsers} browsers "
+            f"= {runs} test runs per pipeline (without the split: {total} × {browsers} = {total * browsers})"
+        )
+
     def gaps(self, section: str) -> list[str]:
         return [f"- **{g['ids']}** — {g['note']}" for g in self.index[section].get("numbering_gaps", [])]
 
@@ -575,57 +664,242 @@ class Renderer:
         return "\n".join(lines) + "\n"
 
 
-def build() -> str:
+# ==========================================
+# Разбиение CI (.github/workflows/tests.yml)
+# ==========================================
+# Значение PYTEST_ADDOPTS — выражение GitHub: при ручном запуске с маркером одно, иначе —
+# выражение по умолчанию после ||. В README описан обычный прогон, поэтому берётся оно
+DEFAULT_MARKER = re.compile(r"""\|\|\s*'-m\s+"([^"]+)"'\s*}}\s*$""")
+
+
+@dataclass
+class Pipeline:
+    once_marker: str  # выражение job'а, который идёт один раз (API и Playwright)
+    browser_marker: str  # выражение job'а с матрицей браузеров
+    browsers: list[str]
+    once: int = 0  # число тестов по once_marker
+    per_browser: int = 0  # число тестов по browser_marker (на каждый браузер)
+
+
+def _job_marker(name: str, job: dict) -> str | None:
+    """Выражение -m по умолчанию из PYTEST_ADDOPTS job'а; None, если job тестов не запускает."""
+    values = [
+        env["PYTEST_ADDOPTS"]
+        for env in (job.get("env"), *(s.get("env") for s in job.get("steps", [])))
+        if isinstance(env, dict) and "PYTEST_ADDOPTS" in env
+    ]
+    if not values:
+        return None
+    if len(values) > 1:
+        raise CoverageError(f"{WORKFLOW_PATH.name}: в job {name} PYTEST_ADDOPTS задан {len(values)} раза")
+    matches = DEFAULT_MARKER.findall(str(values[0]))
+    if len(matches) != 1:
+        raise CoverageError(
+            f"{WORKFLOW_PATH.name}: в job {name} не найдено однозначно выражение по умолчанию "
+            f"после || в PYTEST_ADDOPTS: {values[0]!r}"
+        )
+    return matches[0]
+
+
+def read_pipeline() -> Pipeline:
+    """Выражения -m двух тестовых job'ов и браузеры матрицы — без догадок: неоднозначно — ошибка."""
+    workflow = yaml.safe_load(WORKFLOW_PATH.read_text(encoding="utf-8"))
+    jobs = workflow.get("jobs") if isinstance(workflow, dict) else None
+    if not isinstance(jobs, dict):
+        raise CoverageError(f"{WORKFLOW_PATH.name}: нет раздела jobs")
+
+    once, matrix = [], []
+    for name, job in jobs.items():
+        marker = _job_marker(name, job) if isinstance(job, dict) else None
+        if marker is None:
+            continue
+        browsers = ((job.get("strategy") or {}).get("matrix") or {}).get("browser")
+        (matrix if browsers is not None else once).append((name, marker, browsers))
+    if len(once) != 1 or len(matrix) != 1:
+        raise CoverageError(
+            f"{WORKFLOW_PATH.name}: ожидался один тестовый job без матрицы браузеров и один с матрицей, "
+            f"найдено: без матрицы — {[j[0] for j in once]}, с матрицей — {[j[0] for j in matrix]}"
+        )
+    name, browser_marker, browsers = matrix[0]
+    if not (isinstance(browsers, list) and browsers and all(isinstance(b, str) and b for b in browsers)):
+        raise CoverageError(f"{WORKFLOW_PATH.name}: в job {name} matrix.browser — не список имён: {browsers!r}")
+    if len(set(browsers)) != len(browsers):
+        raise CoverageError(f"{WORKFLOW_PATH.name}: в job {name} браузеры повторяются: {browsers}")
+    return Pipeline(once_marker=once[0][1], browser_marker=browser_marker, browsers=browsers)
+
+
+# ==========================================
+# README.md
+# ==========================================
+README_MARKER = re.compile(r"<!-- (/?)(generated|registry):([a-z_]+) -->")
+GENERATED_BLOCKS = ("counts", "coverage", "pipeline")
+REGISTRY_BLOCKS = {
+    "known_bugs": ("data/known_bugs.py", KNOWN_BUGS),
+    "observations": ("data/observations.py", OBSERVATIONS),
+}
+TABLE_KEY = re.compile(r"`([A-Z0-9_]+)`")
+
+
+def _readme_blocks(text: str) -> dict[tuple[str, str], tuple[int, int]]:
+    """(вид, имя) -> границы текста между открывающим и закрывающим маркером.
+
+    Маркеры не вкладываются: за открывающим сразу идёт свой закрывающий. Отсутствующий,
+    повторённый, незакрытый или неизвестный маркер — ошибка.
+    """
+    expected = {("generated", n) for n in GENERATED_BLOCKS} | {("registry", n) for n in REGISTRY_BLOCKS}
+    blocks: dict[tuple[str, str], tuple[int, int]] = {}
+    problems = []
+    opened = None  # (вид, имя, конец открывающего маркера)
+    for match in README_MARKER.finditer(text):
+        closing, kind, name = match.group(1) == "/", match.group(2), match.group(3)
+        if (kind, name) not in expected:
+            problems.append(f"неизвестный маркер {match.group(0)}")
+        elif not closing:
+            if opened:
+                problems.append(f"{match.group(0)} внутри незакрытого блока {opened[0]}:{opened[1]}")
+            elif (kind, name) in blocks:
+                problems.append(f"маркер {match.group(0)} повторён")
+            opened = (kind, name, match.end())
+        elif not opened or opened[:2] != (kind, name):
+            problems.append(f"{match.group(0)} без своего открывающего маркера")
+            opened = None
+        else:
+            blocks[(kind, name)] = (opened[2], match.start())
+            opened = None
+    if opened:
+        problems.append(f"блок {opened[0]}:{opened[1]} не закрыт")
+    problems += [f"нет блока <!-- {k}:{n} --> ... <!-- /{k}:{n} -->" for k, n in sorted(expected - set(blocks))]
+    if problems:
+        raise CoverageError(f"Маркеры в {README_PATH.name} некорректны:\n  " + "\n  ".join(problems))
+    return blocks
+
+
+def _split_row(line: str) -> list[str]:
+    return [cell.strip() for cell in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+
+
+def check_registry_table(name: str, block: str) -> list[str]:
+    """Ключи столбца Key таблицы README против реестра: недостающие, лишние, повторы."""
+    source, registry = REGISTRY_BLOCKS[name]
+    rows = [line for line in block.splitlines() if line.lstrip().startswith("|")]
+    place = f"{README_PATH.name}, таблица registry:{name}"
+    if len(rows) < 2 or "Key" not in _split_row(rows[0]):
+        return [f"{place}: нет таблицы со столбцом Key"]
+    column = _split_row(rows[0]).index("Key")
+
+    problems, keys = [], []
+    for row in rows[2:]:  # после заголовка и разделителя
+        cells = _split_row(row)
+        match = TABLE_KEY.fullmatch(cells[column]) if column < len(cells) else None
+        if match is None:
+            problems.append(f"{place}: в строке нет ключа `KEY` в столбце Key: {row.strip()}")
+        else:
+            keys.append(match.group(1))
+    problems += [f"{place}: {key} повторяется" for key in sorted({k for k in keys if keys.count(k) > 1})]
+    problems += [f"{place}: {key} из {source} нет в таблице README" for key in registry if key not in keys]
+    problems += [f"{place}: {key} нет в {source}" for key in sorted(set(keys) - set(registry))]
+    return problems
+
+
+def render_readme(current: str, renderer: Renderer, pipeline: Pipeline) -> str:
+    blocks = _readme_blocks(current)
+    problems = [
+        p for name in REGISTRY_BLOCKS for p in check_registry_table(name, current[slice(*blocks[("registry", name)])])
+    ]
+    if problems:
+        raise CoverageError("Таблицы README не согласуются с реестрами:\n  " + "\n  ".join(problems))
+
+    generated = {
+        "counts": renderer.readme_counts(),
+        # Маркеры вокруг таблицы стоят на своих строках; пустые строки отделяют их от таблицы
+        "coverage": "\n\n" + renderer.readme_coverage() + "\n\n",
+        "pipeline": renderer.readme_pipeline(pipeline),
+    }
+    result, position = [], 0
+    for (kind, name), (start, end) in sorted(blocks.items(), key=lambda item: item[1]):
+        if kind == "generated":
+            result += [current[position:start], generated[name]]
+            position = end
+    result.append(current[position:])
+    return "".join(result)
+
+
+# ==========================================
+# Запуск
+# ==========================================
+def _read(path: Path) -> str:
+    # Git на Windows может отдать файл с CRLF: сравниваем содержимое, а не переводы строк
+    return path.read_text(encoding="utf-8").replace("\r\n", "\n") if path.exists() else ""
+
+
+def build() -> dict[Path, str]:
+    """Содержимое каждого генерируемого файла."""
     index, items = load_items()
+    pipeline = read_pipeline()
     tests = collect_tests()
     link_tests(items, tests)
     observations = link_observations(tests)
-    return Renderer(index, items, tests, observations).render()
+    pipeline.once = len(collect_tests(pipeline.once_marker))
+    pipeline.per_browser = len(collect_tests(pipeline.browser_marker))
+    renderer = Renderer(index, items, tests, observations)
+    return {
+        OUTPUT_PATH: renderer.render(),
+        README_PATH: render_readme(_read(README_PATH), renderer, pipeline),
+    }
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
-    parser.add_argument("--check", action="store_true", help="не писать файл, а проверить, что он актуален")
+    parser.add_argument("--check", action="store_true", help="не писать файлы, а проверить, что они актуальны")
     args = parser.parse_args()
     # Консоль Windows (cp1251) не умеет эмодзи из diff: заменяем такие символы, а не падаем
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(errors="replace")
 
     try:
-        content = build()
+        outputs = build()
     except CoverageError as error:
         print(f"ОШИБКА: {error}", file=sys.stderr)
         return 2
 
-    relative = OUTPUT_PATH.relative_to(ROOT).as_posix()
-    if not args.check:
-        OUTPUT_PATH.write_text(content, encoding="utf-8", newline="\n")
-        print(f"{relative} обновлён")
-        return 0
+    stale = []
+    for path, content in outputs.items():
+        relative = path.relative_to(ROOT).as_posix()
+        if not args.check:
+            if _read(path) != content:
+                path.write_text(content, encoding="utf-8", newline="\n")
+                print(f"{relative} обновлён", flush=True)
+            else:
+                print(f"{relative} актуален", flush=True)
+            continue
 
-    # Git на Windows может отдать файл с CRLF: сравниваем содержимое, а не переводы строк
-    current = OUTPUT_PATH.read_text(encoding="utf-8").replace("\r\n", "\n") if OUTPUT_PATH.exists() else ""
-    if current == content:
-        print(f"{relative} актуален")
-        return 0
-
-    diff = list(
-        difflib.unified_diff(
-            current.splitlines(),
-            content.splitlines(),
-            f"{relative} (в репозитории)",
-            f"{relative} (по тестам)",
-            lineterm="",
+        current = _read(path)
+        if current == content:
+            print(f"{relative} актуален", flush=True)
+            continue
+        stale.append(relative)
+        diff = list(
+            difflib.unified_diff(
+                current.splitlines(),
+                content.splitlines(),
+                f"{relative} (в репозитории)",
+                f"{relative} (по тестам)",
+                lineterm="",
+            )
         )
-    )
-    print(
-        f"ОШИБКА: {relative} не совпадает с тем, что генерируется из текущих тестов и справочника.\n"
-        f"Запусти `python ci/coverage_matrix.py` и закоммить обновлённый {relative}.\n"
-        f"Расхождения (первые 40 строк):",
-        file=sys.stderr,
-    )
-    print("\n".join(diff[:40]), file=sys.stderr)
-    return 1
+        print(
+            f"ОШИБКА: {relative} не совпадает с тем, что генерируется из тестов, справочника и CI.\n"
+            f"Расхождения (первые 40 строк):",
+            file=sys.stderr,
+        )
+        print("\n".join(diff[:40]), file=sys.stderr)
+    if stale:
+        print(
+            f"Запусти `python ci/coverage_matrix.py` и закоммить обновлённые файлы: {', '.join(stale)}.",
+            file=sys.stderr,
+        )
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
