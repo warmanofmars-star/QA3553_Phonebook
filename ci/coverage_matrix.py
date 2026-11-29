@@ -21,7 +21,9 @@
 
 Опечатка в теге (SRS-T50, TC-0099) или тег на непроверяемом пункте — ошибка генерации:
 иначе такой тест молча выпал бы из матрицы. Так же и справочник: неизвестный ключ,
-флаг не bool, reason без флага false — ошибка (см. validate_index).
+флаг не bool, reason без флага false — ошибка (см. validate_index). Непроверяемый,
+неприменимый и частичный пункт обязан иметь revisit — условие, при котором его надо
+перепроверить; у остальных revisit запрещён.
 """
 
 import argparse
@@ -144,6 +146,7 @@ class Item:
     untestable: str | None = None  # причина, если проверить нельзя
     untestable_word: str = "непроверяемо"  # для проверок API — «неприменимо»
     partial: str | None = None  # что из пункта проверить нельзя
+    revisit: str | None = None  # когда пересмотреть непроверяемый или частичный пункт
     tests: list[CollectedTest] = field(default_factory=list)
 
     @property
@@ -171,10 +174,10 @@ ROOT_KEYS = frozenset({"srs", "std", "api_checks"})
 SRS_KEYS = frozenset({"document", "sections", "numbering_gaps", "requirements"})
 SECTION_KEYS = frozenset({"id", "title"})
 GAP_KEYS = frozenset({"ids", "note"})
-REQUIREMENT_KEYS = frozenset({"id", "section", "summary", "note", "testable", "reason"})
+REQUIREMENT_KEYS = frozenset({"id", "section", "summary", "note", "testable", "reason", "revisit"})
 STD_KEYS = frozenset({"document", "numbering_gaps", "cases"})
-CASE_KEYS = frozenset({"id", "title", "note", "testable", "reason"})
-API_CHECK_KEYS = frozenset({"id", "title", "note", "applicable", "partial", "reason"})
+CASE_KEYS = frozenset({"id", "title", "note", "testable", "reason", "revisit"})
+API_CHECK_KEYS = frozenset({"id", "title", "note", "applicable", "partial", "reason", "revisit"})
 
 
 def _check_keys(entry: object, allowed: frozenset[str], place: str, problems: list[str]) -> bool:
@@ -197,6 +200,21 @@ def _check_flag(entry: dict, flag: str, place: str, problems: list[str]) -> None
         problems.append(f"{place}: {flag}: false без reason")
     if value is not False and "reason" in entry:
         problems.append(f"{place}: reason без {flag}: false (причина ни на что не влияет)")
+
+
+def _check_revisit(entry: dict, flag: str, place: str, problems: list[str]) -> None:
+    """revisit — обязателен у непроверяемого, неприменимого и частичного пункта, запрещён у остальных.
+
+    Без условия пересмотра «непроверяемо» остаётся навсегда: причина (нет учётной записи
+    менеджера, нет связанных сущностей) может исчезнуть, а пункт так и не перепроверят.
+    У обычного пункта revisit ни на что не влияет — скорее всего, он остался от снятого флага.
+    """
+    needs = entry.get(flag) is False or "partial" in entry
+    value = entry.get("revisit")
+    if needs and not (isinstance(value, str) and value.strip()):
+        problems.append(f"{place}: нет revisit (непустой строки) — когда пересмотреть пункт")
+    if not needs and "revisit" in entry:
+        problems.append(f"{place}: revisit у проверяемого пункта (только при {flag}: false или partial)")
 
 
 def _entries(container: dict, key: str, place: str, problems: list[str]) -> list:
@@ -231,12 +249,14 @@ def validate_index(index: object) -> None:
             place = f"{part}.{items_key}, {entry.get('id') if isinstance(entry, dict) else entry}"
             if _check_keys(entry, item_keys, place, problems):
                 _check_flag(entry, "testable", place, problems)
+                _check_revisit(entry, "testable", place, problems)
 
     for entry in _entries(index, "api_checks", "api_checks", problems):
         place = f"api_checks, проверка {entry.get('id') if isinstance(entry, dict) else entry}"
         if not _check_keys(entry, API_CHECK_KEYS, place, problems):
             continue
         _check_flag(entry, "applicable", place, problems)
+        _check_revisit(entry, "applicable", place, problems)
         if entry.get("applicable") is False and "partial" in entry:
             # Неприменимая проверка не может быть покрыта частично: одно из двух — ошибка
             problems.append(f"{place}: partial вместе с applicable: false — противоречие")
@@ -261,11 +281,19 @@ def load_items() -> tuple[dict, dict[str, list[Item]]]:
             group=r["section"],
             note=r.get("note"),
             untestable=reason(r, "testable"),
+            revisit=r.get("revisit"),
         )
         for r in index["srs"]["requirements"]
     ]
     std = [
-        Item(tag=c["id"], label=c["id"], title=c["title"], note=c.get("note"), untestable=reason(c, "testable"))
+        Item(
+            tag=c["id"],
+            label=c["id"],
+            title=c["title"],
+            note=c.get("note"),
+            untestable=reason(c, "testable"),
+            revisit=c.get("revisit"),
+        )
         for c in index["std"]["cases"]
     ]
     api = [
@@ -277,6 +305,7 @@ def load_items() -> tuple[dict, dict[str, list[Item]]]:
             untestable=reason(c, "applicable"),
             untestable_word="неприменимо",
             partial=c.get("partial"),
+            revisit=c.get("revisit"),
         )
         for c in index["api_checks"]
     ]
@@ -406,13 +435,15 @@ class Renderer:
     @staticmethod
     def status_cell(item: Item) -> str:
         bugs = ", ".join(f"`{b}`" for b in item.bugs)
+        # Схема гарантирует revisit у непроверяемых и частичных пунктов (validate_index)
+        revisit = f". Пересмотреть, если: {item.revisit}" if item.revisit else ""
         if item.status == "untestable":
-            return f"{ICON_UNTESTABLE} {item.untestable_word} — {item.untestable}"
+            return _cell(f"{ICON_UNTESTABLE} {item.untestable_word} — {item.untestable}{revisit}")
         if item.status == "missing":
             return f"{ICON_MISSING} не покрыто"
         if item.partial:
             text = f"{ICON_PARTIAL} частично — {item.partial}"
-            return f"{text}; известный баг {bugs}" if bugs else text
+            return _cell((f"{text}; известный баг {bugs}" if bugs else text) + revisit)
         if item.status == "bug":
             return f"{ICON_BUG} покрыто, известный баг {bugs}"
         return f"{ICON_COVERED} покрыто"
@@ -522,7 +553,7 @@ class Renderer:
             "",
             f"Статусы: {ICON_COVERED} покрыто · {ICON_BUG} покрыто, но тест упирается в известный баг "
             f"(строгий xfail) · {ICON_PARTIAL} покрыто частично · {ICON_MISSING} не покрыто · "
-            f"{ICON_UNTESTABLE} непроверяемо или неприменимо (причина в строке).",
+            f"{ICON_UNTESTABLE} непроверяемо или неприменимо (причина и условие пересмотра — в строке).",
             "",
             *self.summary(),
             "",

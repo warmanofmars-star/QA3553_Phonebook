@@ -5,7 +5,7 @@
 > покрытие — теги автотестов (`SRS-T41`, `TC-0012`, `API-CHECK-15`) и маркеры `known_bug`.
 > Обновить: `python ci/coverage_matrix.py`. CI проверяет актуальность: `--check`.
 
-Статусы: ✅ покрыто · 🐞 покрыто, но тест упирается в известный баг (строгий xfail) · 🟡 покрыто частично · ⬜ не покрыто · ⚪ непроверяемо или неприменимо (причина в строке).
+Статусы: ✅ покрыто · 🐞 покрыто, но тест упирается в известный баг (строгий xfail) · 🟡 покрыто частично · ⬜ не покрыто · ⚪ непроверяемо или неприменимо (причина и условие пересмотра — в строке).
 
 ## Сводка
 
@@ -156,8 +156,8 @@
 
 | Пункт | Пересказ | Автотесты | Статус |
 |---|---|---|---|
-| F15 | Менеджер удаляет контакт по несуществующему id — сообщение «Contact does not exist!» | — | ⚪ непроверяемо — Роль Manager — учётной записи менеджера у проекта нет |
-| F16 | Менеджер удаляет все контакты с неверным токеном — сообщение «Wrong authorization token!» | — | ⚪ непроверяемо — Роль Manager — учётной записи менеджера у проекта нет |
+| F15 | Менеджер удаляет контакт по несуществующему id — сообщение «Contact does not exist!» | — | ⚪ непроверяемо — Роль Manager — учётной записи менеджера у проекта нет. Пересмотреть, если: у проекта появится учётная запись с ролью Manager |
+| F16 | Менеджер удаляет все контакты с неверным токеном — сообщение «Wrong authorization token!» | — | ⚪ непроверяемо — Роль Manager — учётной записи менеджера у проекта нет. Пересмотреть, если: у проекта появится учётная запись с ролью Manager |
 
 ## Тест-кейсы STD
 
@@ -195,7 +195,7 @@
 | TC-0029 | Фамилия, изменённая на некорректную, не сохраняется | `test_edit_contact_clear_required_fields` [last_name] | ✅ покрыто |
 | TC-0030 | Email, изменённый на некорректный, не сохраняется | `test_edit_contact_clear_required_fields` [email] | 🐞 покрыто, известный баг `EMAIL_NOT_REQUIRED` |
 | TC-0031 | Телефон, изменённый на некорректный, не сохраняется | `test_edit_contact_clear_required_fields` [phone] | ✅ покрыто |
-| TC-0032 | Описание, изменённое на некорректное, не сохраняется | — | ⚪ непроверяемо — Противоречит SRS T84–T86: описание необязательно и допускает любые символы — некорректного описания не бывает |
+| TC-0032 | Описание, изменённое на некорректное, не сохраняется | — | ⚪ непроверяемо — Противоречит SRS T84–T86: описание необязательно и допускает любые символы — некорректного описания не бывает. Пересмотреть, если: STD или SRS изменят правило для описания контакта (T84–T86) |
 | TC-0033 | Адрес, изменённый на некорректный, не сохраняется | `test_edit_contact_clear_required_fields` [address]<br>`test_edit_contact_blank_address` | ✅ покрыто |
 | TC-0034 | Email, совпадающий с email другого контакта, при редактировании не сохраняется | `test_edit_contact_duplicate_email` | 🐞 покрыто, известный баг `DUPLICATE_CONTACT` |
 | TC-0035 | Телефон, совпадающий с телефоном другого контакта, при редактировании не сохраняется | `test_edit_contact_duplicate_phone` | 🐞 покрыто, известный баг `DUPLICATE_CONTACT` |
@@ -220,11 +220,11 @@
 | 11 | Свой корректный код ошибки для каждой причины | `test_api_add_contact_duplicate`<br>`test_api_invalid_tokens`<br>`test_api_login_negative`<br>`test_api_contact_payload_variations`<br>`test_api_delete_missing_contact_returns_404` | 🐞 покрыто, известный баг `DUPLICATE_CONTACT`, `EMAIL_NOT_REQUIRED`, `NOT_FOUND_400`, `NO_AUTH_403`, `PHONE_NOT_REQUIRED`, `TYPE_COERCION` |
 | 12 | Тело ошибки: стабильная структура, status в теле равен HTTP-статусу | `test_api_validation_error_body` | ✅ покрыто |
 | 13 | Ошибка не раскрывает стек, SQL, пути, секреты | `test_api_add_contact_duplicate`<br>`test_api_invalid_tokens`<br>`test_api_login_negative`<br>`test_api_contact_payload_variations`<br>`test_api_bola_cannot_delete_others_contact`<br>`test_api_bola_cannot_update_others_contact`<br>`test_api_delete_missing_contact_returns_404`<br>`test_api_delete_idempotency`<br>`test_api_unsupported_method_is_rejected`<br>`test_api_wrong_content_type_is_client_error` | 🐞 покрыто, известный баг `DUPLICATE_CONTACT`, `EMAIL_NOT_REQUIRED`, `NOT_FOUND_400`, `NO_AUTH_403`, `PHONE_NOT_REQUIRED`, `TYPE_COERCION`, `WRONG_CONTENT_TYPE_500` |
-| 14 | Аутентификация: токена нет, токен испорчен, токен истёк | `test_api_invalid_tokens` | 🟡 частично — Истёкший токен получить нельзя — срок жизни токена нами не управляется; известный баг `NO_AUTH_403` |
+| 14 | Аутентификация: токена нет, токен испорчен, токен истёк | `test_api_invalid_tokens` | 🟡 частично — Истёкший токен получить нельзя — срок жизни токена нами не управляется; известный баг `NO_AUTH_403`. Пересмотреть, если: появится способ получить истёкший токен — управляемый срок жизни или тестовый эндпоинт |
 | 15 | Доступ к чужому объекту (BOLA): чтение, изменение, удаление | `test_api_bola_cannot_delete_others_contact`<br>`test_api_bola_cannot_update_others_contact`<br>`test_api_bola_cannot_read_others_contact` | ✅ покрыто |
 | 16 | Доступ к функции по роли (BFLA) | `test_api_customer_cannot_clear_all_contacts` | 🐞 покрыто, известный баг `CUSTOMER_CAN_CLEAR_ALL` |
 | 17 | Состояние объекта после операции | `test_api_update_contact`<br>`test_api_delete_contact` | ✅ покрыто |
-| 18 | Побочные эффекты в связанных сущностях | — | ⚪ неприменимо — В нашем API нет связанных сущностей (склада, платежей и т.п.) — только контакты пользователя |
+| 18 | Побочные эффекты в связанных сущностях | — | ⚪ неприменимо — В нашем API нет связанных сущностей (склада, платежей и т.п.) — только контакты пользователя. Пересмотреть, если: в API появятся сущности, связанные с контактами |
 | 19 | Повтор запроса и идемпотентность | `test_api_delete_idempotency` | ✅ покрыто |
 | 20 | Согласованность эндпоинтов в цепочке операций | `test_api_contact_lifecycle` | ✅ покрыто |
 
