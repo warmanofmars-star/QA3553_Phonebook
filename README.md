@@ -3,9 +3,9 @@
 [![Tests](https://github.com/warmanofmars-star/QA3553_Phonebook/actions/workflows/tests.yml/badge.svg)](https://github.com/warmanofmars-star/QA3553_Phonebook/actions/workflows/tests.yml)
 **Live Allure report:** [warmanofmars-star.github.io/QA3553_Phonebook](https://warmanofmars-star.github.io/QA3553_Phonebook/)
 
-UI and API test automation for the [Phonebook](https://telranedu.pages.dev) training web application:
-**189 tests** (130 API, 59 UI) in Python + pytest, running locally, in Docker with Selenium Grid 4
-(Chrome, Firefox, Edge), in GitHub Actions and in a self-hosted Jenkins.
+UI and API test automation for the [Phonebook](https://telranedu.pages.dev) training web application: <!-- generated:counts -->**189 tests** (130 API, 59 UI)<!-- /generated:counts -->
+in Python + pytest, running locally, in Docker with Selenium Grid 4 (Chrome, Firefox, Edge),
+in GitHub Actions and in a self-hosted Jenkins.
 
 This is a learning project built during a QA automation course. It was later refactored
 step by step after a code review against enterprise practices; the reasoning behind the main
@@ -35,7 +35,9 @@ STD cases (`TC-0012`) and API checks (`API-CHECK-15`) they verify.
 
 The requirements coverage matrix — **[docs/coverage.md](docs/coverage.md)** — is generated from the test tags
 by [`ci/coverage_matrix.py`](ci/coverage_matrix.py) (tests are collected, not run); requirement summaries live in
-[`docs/requirements_index.yml`](docs/requirements_index.yml). CI fails if the matrix is out of date.
+[`docs/requirements_index.yml`](docs/requirements_index.yml). CI fails if the matrix or the numbers in this README are out of date.
+
+<!-- generated:coverage -->
 
 | Source | Testable | Covered | of them hit a known bug | Not covered |
 |---|---:|---:|---:|---:|
@@ -43,8 +45,9 @@ by [`ci/coverage_matrix.py`](ci/coverage_matrix.py) (tests are collected, not ru
 | STD test cases | 33 of 34 | 33 (100%) | 12 | 0 |
 | API checks ("20 checks" article) | 19 of 20 | 19 (100%), check 14 partially | 8 | 0 |
 
-Not testable: F15, F16 (Manager role — no manager account), TC-0032 (contradicts SRS T84–T86),
-API check 18 (no related entities in this API).
+Not testable: F15, F16, TC-0032; not applicable: API check 18; partially: API check 14 — reasons and revisit conditions in [docs/coverage.md](docs/coverage.md).
+
+<!-- /generated:coverage -->
 
 ## Known bugs
 
@@ -52,15 +55,17 @@ The application is no longer maintained, so found defects will never be fixed. T
 are marked as expected failures — but only through a single registry, [`data/known_bugs.py`](data/known_bugs.py),
 where every defect is linked to the requirement it violates:
 
+<!-- registry:known_bugs -->
+
 | Key | Requirement | Actual behaviour |
 |---|---|---|
 | `DUPLICATE_CONTACT` | SRS T32, T45, T70, T83; Swagger 409 | Duplicate email / phone is saved |
-| `EMAIL_NOT_REQUIRED` | SRS T26–T27, T64–T65 | Contact with an empty email is saved |
+| `EMAIL_NOT_REQUIRED` | SRS T26–T27, T64–T65 | Contact with an empty, null or missing email is saved (create and update) |
 | `PHONE_NOT_REQUIRED` | SRS T38–T39, T76–T77 | Contact without a phone is saved (create and update) |
-| `EDIT_DESCRIPTION_BROKEN` | STD TC-0026, TC-0027 | Editing the description in UI saves `[object Undefined]` |
-| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user can delete all contacts (BFLA) |
+| `EDIT_DESCRIPTION_BROKEN` | SRS section 2 (update with valid data); STD TC-0026, TC-0027 | Editing the description in UI saves `[object Undefined]`; it appears in the form field right after typing — a frontend bug |
+| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user can delete all of their own contacts via `DELETE /v1/contacts/clear`, a manager-only action (BFLA) |
 | `WRONG_CONTENT_TYPE_500` | HTTP semantics | `text/plain` body crashes the server with 500 |
-| `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 |
+| `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 with an empty body |
 | `NOT_FOUND_400` | Swagger 404 | Missing or foreign contact returns 400 |
 | `PASSWORD_NO_MAX_LENGTH` | SRS T15 | Password longer than 15 characters is accepted; there is no upper limit |
 | `PASSWORD_NON_LATIN_ALLOWED` | SRS T10 | Non-Latin letters in the password are accepted |
@@ -69,6 +74,8 @@ where every defect is linked to the requirement it violates:
 | `NO_ERROR_ON_EMPTY_FIELD` | SRS F5, F6, F9 | Empty required field shows no error message |
 | `USER_EXISTS_WORDING` | SRS F3 | Error text differs from the requirement |
 | `EMAIL_ERROR_WORDING` | SRS F7 | Error text differs from the requirement |
+
+<!-- /registry:known_bugs -->
 
 All known bugs reproduce identically in Chrome, Firefox and Edge, so they are defects of the application,
 not of a particular browser.
@@ -99,6 +106,8 @@ and fall into three categories:
 
 Observations by importance:
 
+<!-- registry:observations -->
+
 | # | Key | What happens | Source of the expectation |
 |---:|---|---|---|
 | 1 | `DOUBLE_SUBMIT` | Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts` and creates two identical contacts (the duplicate itself is the known bug `DUPLICATE_CONTACT`, SRS T45) | UX: protect forms from double submission |
@@ -107,6 +116,8 @@ Observations by importance:
 | 4 | `ENDLESS_LOADING` | A 500 on the contact list leaves `Loading...` forever | UX: loading ends with data, an empty state or an error |
 | 5 | `EXPIRED_SESSION_NO_REDIRECT` | A 401 on the contact list keeps the user on `/contacts` with `Loading...` and *Sign Out* | HTTP 401 semantics (RFC 9110) |
 | 6 | `UNHANDLED_NETWORK_ERROR` | A dropped connection on `POST` raises an unhandled `Failed to fetch` in the page | Frontend practice: fetch errors are handled |
+
+<!-- /registry:observations -->
 
 Protected good behaviour: a failed `PUT` keeps the old value in the card and on the backend; a failed
 `DELETE` keeps the card and the contact; a failed `POST` creates nothing and keeps the form data;
@@ -124,7 +135,8 @@ The coverage matrix lists observations in a separate section; they do not count 
   No permanent account credentials are needed to run the suite.
 - **API for preconditions and verification, UI for the action.** The `create_contact` / `created_contact`
   fixtures prepare data via API; UI tests then check the saved state via API instead of trusting what the
-  page shows. This is how the `EDIT_DESCRIPTION_BROKEN` bug was found.
+  page shows. This is how the tests catch the `EDIT_DESCRIPTION_BROKEN` bug: the backend stores
+  `[object Undefined]` instead of the typed description.
 - **Negative async checks wait for the bad thing to happen.** `eventually()` ([`utils/waits.py`](utils/waits.py))
   polls the backend for a few seconds — a check right after a click would pass while the bug is still there.
 - **Readable reports.** Page Object actions are Allure steps with human-readable names (`@step`);
@@ -210,7 +222,8 @@ More commands: [`commands.md`](commands.md).
 and on every pull request:
 
 - a lint job: `ruff check` and `ruff format --check`; the traceability matrix
-  [`docs/coverage.md`](docs/coverage.md) is up to date (`ci/coverage_matrix.py --check`); all `selenium/*` images
+  [`docs/coverage.md`](docs/coverage.md) and the generated numbers in this README are up to date
+  (`ci/coverage_matrix.py --check`, which also checks the bug and observation table keys against the registries); all `selenium/*` images
   in `docker-compose*.yml` share one Selenium Grid 4 tag (`ci/check_selenium_images.py`); the lock files match
   `requirements*.in` (`ci/lock_requirements.sh --check`, compares pinned versions); `.github/dependabot.yml`
   and the workflows validate against their JSON schemas (check-jsonschema);
@@ -224,8 +237,9 @@ and on every pull request:
   UI tests by browser (`[CHROME]`, `[FIREFOX]`, `[EDGE]`);
 - a Telegram notification with the result of each part and test counts.
 
-The two expressions complement each other, so every test runs in exactly one job: 147 tests once
-plus 42 UI tests × 3 browsers = 273 test runs per pipeline (without the split: 189 × 3 = 567).
+The two expressions complement each other, so every test runs in exactly one job: <!-- generated:pipeline -->147 tests once plus 42 UI tests × 3 browsers = 273 test runs per pipeline (without the split: 189 × 3 = 567)<!-- /generated:pipeline -->.
+This is checked, not assumed: `ci/coverage_matrix.py` fails if a test is selected by both jobs, by neither,
+or runs in CI outside the coverage matrix (`api_tests/` and `tests/`).
 A manual run (`workflow_dispatch`) accepts a `test_marker`; it is combined with each job's expression
 as `(marker) and (expression)`. A job left with no tests by the marker succeeds without running anything;
 in every other run (push, pull request, manual run without a marker) an empty selection fails the job,
