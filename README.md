@@ -55,12 +55,12 @@ where every defect is linked to the requirement it violates:
 | Key | Requirement | Actual behaviour |
 |---|---|---|
 | `DUPLICATE_CONTACT` | SRS T32, T45, T70, T83; Swagger 409 | Duplicate email / phone is saved |
-| `EMAIL_NOT_REQUIRED` | SRS T26–T27, T64–T65 | Contact with an empty email is saved |
+| `EMAIL_NOT_REQUIRED` | SRS T26–T27, T64–T65 | Contact with an empty, null or missing email is saved (create and update) |
 | `PHONE_NOT_REQUIRED` | SRS T38–T39, T76–T77 | Contact without a phone is saved (create and update) |
-| `EDIT_DESCRIPTION_BROKEN` | STD TC-0026, TC-0027 | Editing the description in UI saves `[object Undefined]` |
-| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user can delete all contacts (BFLA) |
+| `EDIT_DESCRIPTION_BROKEN` | SRS section 2 (update with valid data); STD TC-0026, TC-0027 | Editing the description in UI saves `[object Undefined]`; it appears in the form field right after typing — a frontend bug |
+| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user can delete all of their own contacts via `DELETE /v1/contacts/clear`, a manager-only action (BFLA) |
 | `WRONG_CONTENT_TYPE_500` | HTTP semantics | `text/plain` body crashes the server with 500 |
-| `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 |
+| `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 with an empty body |
 | `NOT_FOUND_400` | Swagger 404 | Missing or foreign contact returns 400 |
 | `PASSWORD_NO_MAX_LENGTH` | SRS T15 | Password longer than 15 characters is accepted; there is no upper limit |
 | `PASSWORD_NON_LATIN_ALLOWED` | SRS T10 | Non-Latin letters in the password are accepted |
@@ -124,7 +124,8 @@ The coverage matrix lists observations in a separate section; they do not count 
   No permanent account credentials are needed to run the suite.
 - **API for preconditions and verification, UI for the action.** The `create_contact` / `created_contact`
   fixtures prepare data via API; UI tests then check the saved state via API instead of trusting what the
-  page shows. This is how the `EDIT_DESCRIPTION_BROKEN` bug was found.
+  page shows. This is how the tests catch the `EDIT_DESCRIPTION_BROKEN` bug: the backend stores
+  `[object Undefined]` instead of the typed description.
 - **Negative async checks wait for the bad thing to happen.** `eventually()` ([`utils/waits.py`](utils/waits.py))
   polls the backend for a few seconds — a check right after a click would pass while the bug is still there.
 - **Readable reports.** Page Object actions are Allure steps with human-readable names (`@step`);
