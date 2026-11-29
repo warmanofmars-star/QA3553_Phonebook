@@ -97,8 +97,9 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
 
 - Работай в той ветке, на которой ты запущен; если это `main` — остановись и спроси.
   Исключение: если задача явно в режиме «только чтение», на `main` работать можно, ничего не меняя.
-- **Обычный запуск pytest удаляет `logs/*.log` прошлого прогона** (`pytest_configure`
-  в `conftest.py`). Нужные логи сохрани до запуска. `--collect-only` и `ci/coverage_matrix.py`
+- **Обычный запуск pytest переносит `logs/*.log` прошлого прогона в `logs/archive/<время>/`**
+  (`pytest_configure` в `conftest.py`); хранятся 5 последних папок (`LOG_ARCHIVE_KEEP`), посторонние
+  файлы в `logs/archive/` не трогаются. `--collect-only` и `ci/coverage_matrix.py`
   (и его хук pre-commit) логи не трогают.
 - **Матрица покрытия:** после изменения тегов тестов, `data/known_bugs.py`, `data/observations.py`,
   `docs/requirements_index.yml` или разбиения в `.github/workflows/tests.yml` — `python ci/coverage_matrix.py`,

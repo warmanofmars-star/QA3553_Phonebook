@@ -24,8 +24,11 @@ import contextlib
 import logging
 import os
 import platform
+import re
+import shutil
 import time
 from dataclasses import dataclass, replace
+from datetime import datetime
 from pathlib import Path
 
 import allure
@@ -48,6 +51,10 @@ from utils.preconditions import require
 # 1. ПАРАМЕТРЫ КОМАНДНОЙ СТРОКИ И НАСТРОЙКА ЛОГОВ
 # ==========================================
 LOG_DIR = PROJECT_ROOT / "logs"
+LOG_ARCHIVE_DIR = LOG_DIR / "archive"
+LOG_ARCHIVE_KEEP = 5  # сколько прошлых прогонов хранить в архиве
+# Папка архива: время прошлого прогона, при совпадении — суффикс -2, -3...
+_ARCHIVE_NAME = re.compile(r"^(\d{8}-\d{6})(?:-(\d+))?$")
 
 # Сторонние библиотеки на уровне INFO/DEBUG пишут много служебного шума
 NOISY_LOGGERS = ("urllib3", "selenium", "faker", "asyncio")
@@ -62,6 +69,7 @@ def pytest_configure(config):
       * воркер xdist (gw0, gw1...) -> logs/pytest_gw0.log, logs/pytest_gw1.log, ...
       * главный процесс xdist      -> файла нет: сам он тесты не выполняет
     Явно переданный --log-file из командной строки имеет приоритет.
+    Логи прошлого прогона переносятся в logs/archive/ (хранятся LOG_ARCHIVE_KEEP последних).
     При --collect-only логи прошлого прогона не трогаются (см. ниже).
     """
     for name in NOISY_LOGGERS:
@@ -69,23 +77,68 @@ def pytest_configure(config):
 
     if config.option.collectonly:
         # Тесты только собираются — их собирают ci/coverage_matrix.py и хук pre-commit на каждом
-        # коммите. Удаление логов стёрло бы последний настоящий прогон. log_file тоже не задаём:
-        # pytest открывает этот файл на запись и обнуляет его, даже если ничего не пишет.
+        # коммите. Ротация на каждом коммите вытеснила бы из архива настоящие прогоны.
+        # log_file тоже не задаём: pytest открывает этот файл на запись и обнуляет его,
+        # даже если ничего не пишет.
         return
 
     worker_id = os.environ.get("PYTEST_XDIST_WORKER")  # есть только внутри воркера xdist
     is_xdist_controller = worker_id is None and config.getoption("numprocesses", default=None)
 
     if worker_id is None:
-        # Главный процесс (или обычный запуск) стартует раньше воркеров:
-        # чистим файлы прошлого прогона, чтобы не путаться в старых pytest_gw*.log
+        # Главный процесс (или обычный запуск) стартует раньше воркеров: убираем логи прошлого
+        # прогона, чтобы не путаться в старых pytest_gw*.log. Не удаляем, а переносим в архив:
+        # иначе любой случайный запуск стирал бы лог прогона, который ещё нужно разобрать,
+        # и это держалось бы только на дисциплине «сохрани логи до запуска».
         LOG_DIR.mkdir(exist_ok=True)
-        for old_log in LOG_DIR.glob("*.log"):
-            old_log.unlink(missing_ok=True)
+        try:
+            _archive_previous_logs()
+        except OSError as error:
+            # Ротация — удобство, а не часть проверки: из-за занятого файла прогон не должен падать.
+            # Но и молча терять сбой нельзя. Не logging: файл лога этого прогона ещё не открыт,
+            # запись ушла бы только в stderr в начале вывода. Предупреждение конфигурации pytest
+            # попадает в итоговый «warnings summary» — его видно и локально, и в CI.
+            config.issue_config_time_warning(
+                pytest.PytestWarning(f"Не удалось перенести логи прошлого прогона в {LOG_ARCHIVE_DIR}: {error}"),
+                stacklevel=2,
+            )
 
     if config.option.log_file or is_xdist_controller:
         return
     config.option.log_file = str(LOG_DIR / (f"pytest_{worker_id}.log" if worker_id else "pytest.log"))
+
+
+def _archive_previous_logs() -> None:
+    """Переносит logs/*.log прошлого прогона в logs/archive/<время>/ и оставляет LOG_ARCHIVE_KEEP папок.
+
+    Время папки — mtime самого свежего лога: это момент прошлого прогона, а не текущего.
+    Существующая папка не перезаписывается — к имени добавляется суффикс.
+    """
+    old_logs = list(LOG_DIR.glob("*.log"))
+    if old_logs:
+        newest = max(log.stat().st_mtime for log in old_logs)
+        base_name = datetime.fromtimestamp(newest).strftime("%Y%m%d-%H%M%S")
+        target = LOG_ARCHIVE_DIR / base_name
+        suffix = 2
+        while target.exists():
+            target = LOG_ARCHIVE_DIR / f"{base_name}-{suffix}"
+            suffix += 1
+        target.mkdir(parents=True)
+        for log in old_logs:
+            shutil.move(log, target / log.name)
+
+    if not LOG_ARCHIVE_DIR.is_dir():
+        return
+    # Только папки в формате архива: посторонние файлы и папки (заметки и т.п.) не наши — не трогаем
+    archives = []
+    for entry in LOG_ARCHIVE_DIR.iterdir():
+        match = _ARCHIVE_NAME.match(entry.name)
+        if entry.is_dir() and match:
+            # Сортировка по имени, но суффикс числом: иначе "-10" окажется раньше "-2"
+            archives.append(((match.group(1), int(match.group(2) or 1)), entry))
+    archives.sort()
+    for _, stale in archives[:-LOG_ARCHIVE_KEEP]:
+        shutil.rmtree(stale)
 
 
 def pytest_addoption(parser):
