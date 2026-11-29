@@ -525,8 +525,8 @@ class Renderer:
             f"Статусы: {ICON_OBSERVED} наблюдается (строгий xfail) · {ICON_COVERED} поведение соответствует "
             f"ожиданию · {ICON_MISSING} нет тестов.",
             "",
-            "| Ключ | Источник ожидания | Автотесты | Статус |",
-            "|---|---|---|---|",
+            "| Ключ | Источник ожидания | Автотесты | Статус | Исправлено, когда |",
+            "|---|---|---|---|---|",
         ]
         for key, item in OBSERVATIONS.items():
             tests = self.observations[key]
@@ -536,7 +536,9 @@ class Renderer:
                 status = f"{ICON_OBSERVED} наблюдается — {_cell(item.description)}"
             else:
                 status = f"{ICON_COVERED} поведение соответствует ожиданию"
-            lines.append(f"| `{key}` | {_cell(item.source)} | {self.tests_list(tests)} | {status} |")
+            lines.append(
+                f"| `{key}` | {_cell(item.source)} | {self.tests_list(tests)} | {status} | {_cell(item.fixed_when)} |"
+            )
         return lines
 
     def gaps(self, section: str) -> list[str]:
