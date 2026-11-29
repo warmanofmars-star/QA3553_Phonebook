@@ -42,6 +42,7 @@ from data.data_generator import ContactGenerator, UserGenerator
 from drivers.factory import SUPPORTED_BROWSERS, attach_session_video, create_driver
 from models.contact import Contact
 from models.user import User
+from pages.base_page import SCREENSHOT_ATTACHED
 from pages.login_page import LoginPage
 from utils.listener import PhonebookListener
 from utils.network_faults import NetworkFaults
@@ -313,11 +314,17 @@ def network_faults(page):
 # ==========================================
 @pytest.hookimpl(hookwrapper=True)
 def pytest_runtest_makereport(item, call):
-    """При падении UI-теста прикладывает к отчёту скриншот браузера."""
+    """При падении UI-теста прикладывает к отчёту скриншот браузера.
+
+    Если тест упал через BasePage._fail, скриншот момента ошибки уже приложен — второй,
+    снятый чуть позже, ничего не добавляет, а только дублирует вложение.
+    """
     outcome = yield
     report = outcome.get_result()
 
     if report.when != "call" or not report.failed:
+        return
+    if call.excinfo is not None and getattr(call.excinfo.value, SCREENSHOT_ATTACHED, False):
         return
 
     driver = item.funcargs.get("driver") or item.funcargs.get("authenticated_driver")

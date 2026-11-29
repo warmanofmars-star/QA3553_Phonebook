@@ -24,6 +24,9 @@ from utils.logger import get_logger
 
 Locator = tuple[str, str]
 
+# Атрибут исключения: скриншот момента ошибки уже приложен в _fail, хук в conftest.py второй не снимает
+SCREENSHOT_ATTACHED = "screenshot_attached"
+
 
 class UiStateError(Exception):
     """Интерфейс не пришёл в ожидаемое состояние: форма не открылась, поле не приняло ввод...
@@ -123,7 +126,12 @@ class BasePage:
         """Ошибка с фактическим состоянием и скриншотом момента ошибки."""
         self.logger.error(message)
         self._attach_screenshot(f"Скриншот: {message[:80]}")
-        raise error(message)
+        exc = error(message)
+        # Метка на самом исключении, а не на драйвере: она относится ровно к этой ошибке. Флаг
+        # на драйвере остался бы и после пойманного в тесте _fail и отнял бы скриншот у
+        # следующего, обычного assert.
+        setattr(exc, SCREENSHOT_ATTACHED, True)
+        raise exc
 
     def _find(self, locator: Locator) -> WebElement:
         """Элемент, присутствующий в DOM."""
