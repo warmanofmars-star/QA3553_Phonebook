@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Victoria",
+  "lastName": "Bond",
+  "phone": "0513147598",
+  "email": "user_af8f4f35d6@example.com",
+  "address": "519 Burgess Loaf, Allenfurt, WI 44191",
+  "description": "He international serve vote say."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bc87bae1-c550-40e2-bfe1-029d11d1ca62"
+}

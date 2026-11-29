@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+{
+  "name": "Benjamin",
+  "lastName": "Peterson",
+  "phone": "0528157069",
+  "email": "user_64dde3253f@example.com",
+  "address": "764 Russo Brooks Apt. 783, New Tiffany, AS 88458",
+  "description": "Argue sister into movie citizen minute small national."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ffe5bf46-f7d8-402f-8f84-1e76524e43bd"
+}

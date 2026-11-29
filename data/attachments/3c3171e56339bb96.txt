@@ -1,0 +1,8 @@
+15:59:17 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+15:59:17 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+15:59:18 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (204 ms)
+15:59:18 [INFO   ] API: Токен добавлен в заголовки сессии
+15:59:18 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:59:18 [INFO   ] STEP: Войти как user_afbcab4c7e@example.com
+15:59:20 [INFO   ] STEP: Нажать Sign Out
+15:59:23 [INFO   ] DRIVER: Видео 39de3925f39e75a4e9b0075668e504d8.mp4 прикреплено к отчёту

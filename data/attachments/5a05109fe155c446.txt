@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Wendy",
+  "lastName": "Sweeney",
+  "phone": "0525265224",
+  "email": "user_504e9bb011@example.com",
+  "address": "68898 Harper Row, North Robin, MT 87101",
+  "description": "Imagine left trip although."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f3881b1f-b805-4a01-be62-b96d5866032c"
+}

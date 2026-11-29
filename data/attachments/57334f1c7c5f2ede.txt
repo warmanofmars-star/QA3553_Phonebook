@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shannon",
+  "lastName": "Hayes",
+  "phone": "0517915231",
+  "email": "user_eb7a651272@example.com",
+  "address": "PSC 2347, Box 7280, APO AE 83790",
+  "description": "Budget which dog visit type within adult weight."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 129e9a81-b3ba-46f4-952d-723184c16ff3"
+}

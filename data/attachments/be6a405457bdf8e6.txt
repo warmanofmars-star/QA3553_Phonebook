@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lee",
+  "lastName": "Roberts",
+  "phone": "0510634485",
+  "email": "user_5f26ac40fd@example.com",
+  "address": "03491 Howard Drive Suite 065, Lake Scottside, DC 11433",
+  "description": "Create must defense establish employee although movement."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8e8eea9a-5988-472d-8b1b-09fa971fc9cc"
+}

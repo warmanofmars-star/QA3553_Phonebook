@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Shaw",
+  "phone": "0531555473",
+  "email": "user_e034e7284b@example.com",
+  "address": "096 Kendra Bridge, East Johnburgh, TX 83599",
+  "description": "Later issue hotel vote wait pull serious."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dcc74fc3-524a-4bc9-9d71-310973e5d80d"
+}

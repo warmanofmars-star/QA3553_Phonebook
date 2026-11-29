@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "Fitzgerald",
+  "phone": "0510458579",
+  "email": "user_2813972674@example.com",
+  "address": "9226 Simpson Forges Suite 741, Tonyburgh, DC 03321",
+  "description": "Senior most past miss report husband."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fcdf765f-e196-4efa-9f01-91d49a352b5e"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Williams",
+  "phone": "0522465131",
+  "email": "user_1470278f7b@example.com",
+  "address": "44703 Flynn Circle Suite 684, Fordbury, ND 23897",
+  "description": "Brother law room bed technology while goal."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b17a20f6-2273-48e8-9ff6-bd91e55ce99e"
+}

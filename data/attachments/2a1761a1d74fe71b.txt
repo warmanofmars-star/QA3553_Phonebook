@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeremy",
+  "lastName": "Romero",
+  "phone": "0527446774",
+  "email": "user_fcfc2c1714@example.com",
+  "address": "40253 Hatfield Park, East Cynthia, KY 22375",
+  "description": "Development mouth high economic simple whole lead."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b363d96c-b907-4895-b930-6a7a49c0b48e"
+}

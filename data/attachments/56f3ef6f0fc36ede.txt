@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1ce70424-de14-484f-b301-71a497067475",
+      "name": "Dawn",
+      "lastName": "Hughes",
+      "email": "user_e04cb15c13@example.com",
+      "phone": "0512652529",
+      "address": "2499 Amy Heights, South Rachaelburgh, CT 62571",
+      "description": "Trial concern physical which."
+    },
+    {
+      "id": "460dcecd-410e-498f-9d5a-5f7354ddc38c",
+      "name": "Mary",
+      "lastName": "Sampson",
+      "email": "user_9b4949dac7@example.com",
+      "phone": "0512652529",
+      "address": "7411 Christian Viaduct, Laurenmouth, SC 37739",
+      "description": "Expect your simply relate save dinner fill."
+    }
+  ]
+}

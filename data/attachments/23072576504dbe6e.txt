@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandi",
+  "lastName": "Jones",
+  "phone": "0512208760",
+  "email": "user_31f0f74bd4@example.com",
+  "address": "20293 Daniel Rest, New Robin, PW 44027",
+  "description": "Letter understand present before design."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4245c14a-cbbd-4ecb-8078-5de8e21ab7c2"
+}

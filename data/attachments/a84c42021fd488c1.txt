@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lisa",
+  "lastName": "Martinez",
+  "phone": "0512806936",
+  "email": "user_ac84eab034@example.com",
+  "address": "90496 Silva Shoals Suite 589, Lemouth, PW 36056",
+  "description": "Show teacher particular ready."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: de98fa85-1206-4faf-98e3-6a3f42ae4254"
+}

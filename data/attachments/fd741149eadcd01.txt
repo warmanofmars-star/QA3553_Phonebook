@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "12345",
+  "lastName": "Taylor",
+  "phone": "0531591507",
+  "email": "user_ed9bd08721@example.com",
+  "address": "39208 Stephanie Highway, North Ryanview, FM 57423",
+  "description": "Avoid bag book send on group."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7326f027-3e45-4444-9c6a-54dbc97fdd01"
+}

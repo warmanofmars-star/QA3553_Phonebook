@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "91045755-0d49-4472-ba35-e8fc0ad24952",
+      "name": "Margaret",
+      "lastName": "Barton",
+      "email": "user_932e0c15ce@example.com",
+      "phone": "0530474986",
+      "address": "789 Allen Light, South Lauren, DC 50241",
+      "description": "Boy kind nice line avoid center."
+    }
+  ]
+}

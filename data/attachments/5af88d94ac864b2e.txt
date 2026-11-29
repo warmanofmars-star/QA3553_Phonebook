@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0e1f41f5-e475-4a5f-8e73-c546a1fb2d7b",
+      "name": "Mary",
+      "lastName": "Klein",
+      "email": "user_2db096e7e8@example.com",
+      "phone": "0524773667",
+      "address": "Unit 9419 Box 3918, DPO AA 20311",
+      "description": "May country third call each debate song citizen."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b00f4240-3d06-461e-86e5-b98187675de8",
+      "name": "Joseph",
+      "lastName": "Dean",
+      "email": "user_6c76c86884@example.com",
+      "phone": "0518150561",
+      "address": "38644 Timothy Meadows, South Bobby, NH 08953",
+      "description": "Such must bag break have lose."
+    }
+  ]
+}

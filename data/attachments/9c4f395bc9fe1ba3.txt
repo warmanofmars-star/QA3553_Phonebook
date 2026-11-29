@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "63ddad52-bb1c-4be1-8dcc-decea8d51c39",
+      "name": "!@#$%^&*()_+-=",
+      "lastName": "Davis",
+      "email": "user_0e141c688f@example.com",
+      "phone": "0520194716",
+      "address": "282 Donna Tunnel Suite 268, Carolville, WA 95625",
+      "description": "Production start positive way natural level father."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "Taylor",
+  "lastName": "Dean",
+  "phone": "0523742259",
+  "email": "not_an_email",
+  "address": "562 Chan Road, Tiffanytown, MN 99768",
+  "description": "Even wrong experience room recognize.",
+  "id": "4f3e4542-904b-4d59-8bbd-1bc71d463c83"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:56:44",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

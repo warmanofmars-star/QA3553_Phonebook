@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e8721d78-be2b-414a-bfbf-d54f30efde1a",
+      "name": "Martin",
+      "lastName": "Huynh",
+      "email": "user_90e4a9048a@example.com",
+      "phone": "0577064795",
+      "address": "842 King Brook, West Anthonyside, AR 87982",
+      "description": "Effort avoid case network fear decade provide per."
+    }
+  ]
+}

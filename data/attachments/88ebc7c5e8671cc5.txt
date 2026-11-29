@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shannon",
+  "lastName": "Klein",
+  "phone": "0524773667",
+  "email": "user_2db096e7e8@example.com",
+  "address": "Unit 9419 Box 3918, DPO AA 20311",
+  "description": "May country third call each debate song citizen."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0e1f41f5-e475-4a5f-8e73-c546a1fb2d7b"
+}

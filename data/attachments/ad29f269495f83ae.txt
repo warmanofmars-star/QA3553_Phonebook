@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Buckley",
+  "phone": "0514347163",
+  "email": "user_8e9728673c@example.com",
+  "address": "USNS Livingston, FPO AP 29153",
+  "description": "Despite when sing near light."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 44019055-53eb-4029-bab6-07ef1a7d6921"
+}

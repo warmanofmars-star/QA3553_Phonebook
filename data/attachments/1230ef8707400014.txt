@@ -1,0 +1,11 @@
+15:57:08 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+15:57:08 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+15:57:09 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (192 ms)
+15:57:09 [INFO   ] API: Токен добавлен в заголовки сессии
+15:57:09 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:57:09 [INFO   ] STEP: Войти как user_72e56bb14c@example.com
+15:57:10 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/add
+15:57:10 [INFO   ] STEP: Заполнить форму контакта (телефон 0501234567)
+15:57:11 [INFO   ] STEP: Нажать Save
+15:57:12 [INFO   ] UI: Текст Alert: 'Email not valid: must be a well-formed email address'
+15:57:15 [INFO   ] DRIVER: Видео b7bc328dde0d3831e8c14f424afdfa23.mp4 прикреплено к отчёту

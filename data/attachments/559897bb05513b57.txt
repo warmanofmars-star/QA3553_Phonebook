@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a18b592a-4237-4065-b4b0-df77cb362459",
+      "name": "Catherine",
+      "lastName": "Elliott",
+      "email": "user_89b18f3266@example.com",
+      "phone": "0576870710",
+      "address": "66487 Willis Overpass, Cantrellfort, KS 36497",
+      "description": "Table amount daughter fill."
+    },
+    {
+      "id": "a778eb25-936e-4132-824e-eed67bc0e855",
+      "name": "Michael",
+      "lastName": "Clark",
+      "email": "user_ffdf1a9c09@example.com",
+      "phone": "0599334580",
+      "address": "518 Perry Fort Suite 015, New Rachelport, CT 99591",
+      "description": "So new notice market hot enjoy law parent."
+    },
+    {
+      "id": "b306f8a4-f506-45df-811d-69f74d27c774",
+      "name": "Tina",
+      "lastName": "Davis",
+      "email": "user_397af81c48@example.com",
+      "phone": "0579876334",
+      "address": "20448 Wade Lock, New Jessicahaven, FL 47392",
+      "description": "Put computer safe ball guy."
+    }
+  ]
+}

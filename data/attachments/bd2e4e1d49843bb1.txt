@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dawn",
+  "lastName": "Hughes",
+  "phone": "0512652529",
+  "email": "user_e04cb15c13@example.com",
+  "address": "2499 Amy Heights, South Rachaelburgh, CT 62571",
+  "description": "Trial concern physical which."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1ce70424-de14-484f-b301-71a497067475"
+}

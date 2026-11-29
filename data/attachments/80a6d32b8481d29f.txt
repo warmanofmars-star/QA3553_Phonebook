@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a61753ac-8d0b-49cf-afb2-d0b05282db9f",
+      "name": "Lee",
+      "lastName": "Horton",
+      "email": "user_1f2d59e2a6@example.com",
+      "phone": "0524299920",
+      "address": "403 Thomas Orchard Suite 496, Richmondland, SC 62643",
+      "description": "Quality think president huge."
+    }
+  ]
+}

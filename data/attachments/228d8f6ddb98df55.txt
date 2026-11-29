@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f3ac47d6-0b3a-44f6-a95e-c81ab7bd9cda",
+      "name": "Joseph",
+      "lastName": "Jackson",
+      "email": "user_56264f6ae6@example.com",
+      "phone": "0533505710",
+      "address": "690 Cross Mills, New Tonyfurt, MH 76853",
+      "description": "Center sign trade to."
+    }
+  ]
+}

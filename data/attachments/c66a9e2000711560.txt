@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melissa",
+  "lastName": "Harrell",
+  "phone": "0568646559",
+  "email": "user_328f41c000@example.com",
+  "address": "657 Wayne Tunnel, Guzmanburgh, VT 68513",
+  "description": "Down behavior store score."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7991d25d-a65d-4704-aceb-bcb801e77d0c"
+}

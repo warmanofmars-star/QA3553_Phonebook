@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "John",
+  "lastName": "Kelly",
+  "phone": "0512461207",
+  "email": "user_7ee84aef88@example.com",
+  "address": "36781 Randy Dam, New Derek, DC 43383",
+  "description": "Western agreement catch certainly drug bring party single."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6ad03926-bba3-415a-ab6a-838fca8143ca"
+}

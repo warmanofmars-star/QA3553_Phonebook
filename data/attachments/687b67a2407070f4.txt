@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Becky",
+  "lastName": "Lang",
+  "phone": "0533298269",
+  "email": "user_ed4595c536@example.com",
+  "address": "34619 Breanna Motorway Apt. 865, North Jenniferborough, VI 50614",
+  "description": "Like rather most catch design."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 25b2036e-0fc5-412b-b95c-69aeb60f3b64"
+}

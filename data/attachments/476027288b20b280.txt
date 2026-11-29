@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (74 ms)
+
+--- Тело запроса ---
+{
+  "name": "",
+  "lastName": "Glover",
+  "phone": "0524087552",
+  "email": "user_c2ab346534@example.com",
+  "address": "437 Eric Mountain, Hensonville, AR 81266",
+  "description": "State apply town here member service."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:56:52",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jillian",
+  "lastName": "Wallace",
+  "phone": "0576442888",
+  "email": "user_619105f1ad@example.com",
+  "address": "216 Adams Greens Apt. 616, South Ashley, PW 31889",
+  "description": "Risk attack military worry."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 294100f0-d253-4a26-9c3e-007a7f55035c"
+}

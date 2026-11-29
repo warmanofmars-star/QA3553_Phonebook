@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "440bf426-348f-4278-84f5-c3d6d81b5928",
+      "name": "Kathleen",
+      "lastName": "Hurst",
+      "email": "user_23a59d0ecb@example.com",
+      "phone": "0533308233",
+      "address": "37883 Gray Trail Suite 125, Susantown, VI 73117",
+      "description": "Pass safe perform name system continue include."
+    },
+    {
+      "id": "cc49df53-1685-4cad-af7b-d7a58795c430",
+      "name": "Jeffery",
+      "lastName": "Jones",
+      "email": "user_8e3b029624@example.com",
+      "phone": "0559695216",
+      "address": "545 Erica Turnpike, South Catherine, OH 68742",
+      "description": "Key thus buy that response four."
+    }
+  ]
+}

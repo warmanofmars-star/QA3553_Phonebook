@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8bddefe4-2812-40f8-9b19-e20cdc2188b6",
+      "name": "Connor",
+      "lastName": "Sutton",
+      "email": "user_096f9210ca@example.com",
+      "phone": "0530371869",
+      "address": "861 Timothy Unions, East Maryland, IL 53811",
+      "description": "Move system try many professor."
+    }
+  ]
+}

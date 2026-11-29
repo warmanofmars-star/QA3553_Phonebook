@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1cd17528-5ffd-475d-927a-fe64bd3013d2",
+      "name": "Danielle",
+      "lastName": "Webb",
+      "email": "user_a11df65267@example.com",
+      "phone": "0525074953",
+      "address": "0298 Timothy Overpass, South Leahview, WV 69420",
+      "description": "Painting contain at worker top so statement."
+    }
+  ]
+}

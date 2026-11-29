@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b35af1ad-24ed-4fd2-a0f6-acd75356735c",
+      "name": "James",
+      "lastName": "12345",
+      "email": "user_fad398e94b@example.com",
+      "phone": "0532599184",
+      "address": "81508 Gomez Mountain, Shepherdfurt, AZ 42261",
+      "description": "Plan card drop maintain."
+    }
+  ]
+}

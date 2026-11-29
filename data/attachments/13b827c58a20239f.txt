@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kristen",
+  "lastName": "Stevenson",
+  "phone": "0563682484048796",
+  "email": "user_412eb9d303@example.com",
+  "address": "650 James Trafficway, South Jessicatown, HI 04780",
+  "description": "Ok onto amount rise issue old police."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:56:25",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

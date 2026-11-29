@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+{
+  "name": "Destiny",
+  "lastName": "Jones",
+  "phone": "0535771611",
+  "email": "user_9c02a6571d@example.com",
+  "address": "28211 Ashley Freeway Apt. 841, East Paulhaven, MO 85509",
+  "description": "Woman start evidence eight direction enough."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0d9b5f20-40c5-483a-b3a5-52d5a3f2e060"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e62a3e64-f49f-468b-a5d6-28d9b0c1c051",
+      "name": "Brian",
+      "lastName": "Rodriguez",
+      "email": "user_848bdd14a8@example.com",
+      "phone": "0559590849",
+      "address": "68718 Norman Port Suite 607, Harringtonmouth, NY 87383",
+      "description": "Necessary attention computer pretty."
+    },
+    {
+      "id": "ba836fc8-1047-475a-9156-02753ade6cea",
+      "name": "Jeff",
+      "lastName": "Roberson",
+      "email": "user_db73d0f704@example.com",
+      "phone": "0559590849",
+      "address": "868 Randy Viaduct, Lake Lindastad, OK 36772",
+      "description": "Old box action adult."
+    }
+  ]
+}

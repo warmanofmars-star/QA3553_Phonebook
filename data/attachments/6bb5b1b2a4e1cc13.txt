@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3c1bec3b-3b96-476d-872e-7b6ea8da308f",
+      "name": "Juan",
+      "lastName": "Wise",
+      "email": "user_a40cd17680@example.com",
+      "phone": "0575433118",
+      "address": "3359 Melissa Stravenue, South Danielberg, GA 84821",
+      "description": "Ground operation organization step edge stock."
+    }
+  ]
+}

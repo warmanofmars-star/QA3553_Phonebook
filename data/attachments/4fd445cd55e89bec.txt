@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bcdc4a9e-8d4c-4bc9-b7e6-072e5d5b6376",
+      "name": "Thomas",
+      "lastName": "Dickerson",
+      "email": "user_426872a3c4@example.com",
+      "phone": "0510351169",
+      "address": "36113 Samuel Points Suite 258, Chavezchester, MT 91539",
+      "description": "Personal media figure consider task."
+    }
+  ]
+}

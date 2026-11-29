@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (138 ms)
+
+--- Тело запроса ---
+{
+  "name": "Linda",
+  "lastName": "Young",
+  "phone": "0517008984",
+  "email": null,
+  "address": "9141 Hendricks Meadows Apt. 553, Garretthaven, GU 76647",
+  "description": "Thank across must alone perform statement public.",
+  "id": "af4f0ccb-55de-4b52-b5a7-4369823ab3f5"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

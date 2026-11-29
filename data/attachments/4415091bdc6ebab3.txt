@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melissa",
+  "lastName": "Webb",
+  "phone": "0514347163",
+  "email": "user_021d2d8a47@example.com",
+  "address": "1624 Strong Squares, North Amanda, FL 54942",
+  "description": "Buy door teacher phone billion."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 22d64028-eff7-4928-882e-ccffc1719b41"
+}

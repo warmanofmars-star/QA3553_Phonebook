@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8e8eea9a-5988-472d-8b1b-09fa971fc9cc",
+      "name": "Lee",
+      "lastName": "Roberts",
+      "email": "user_5f26ac40fd@example.com",
+      "phone": "0510634485",
+      "address": "03491 Howard Drive Suite 065, Lake Scottside, DC 11433",
+      "description": "Create must defense establish employee although movement."
+    },
+    {
+      "id": "9ab0ceb4-c794-47ab-a0a1-91a6364be490",
+      "name": "Wanda",
+      "lastName": "Jackson",
+      "email": "user_b124d25acd@example.com",
+      "phone": "0522214225",
+      "address": "928 Jennifer Cove, Austintown, ID 60071",
+      "description": "Treat nature enjoy would."
+    }
+  ]
+}

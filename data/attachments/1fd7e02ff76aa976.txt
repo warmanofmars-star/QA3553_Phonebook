@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Bobby",
+  "lastName": "Wilson",
+  "phone": "0530772782",
+  "email": "user_4299390455@example.com",
+  "address": "3273 Daisy Glens Apt. 041, Molinachester, WI 65053",
+  "description": "Eye include environmental."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 11316a4a-3696-4e73-8be6-43bf9c79d85a"
+}

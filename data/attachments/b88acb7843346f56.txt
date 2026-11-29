@@ -1,0 +1,9 @@
+15:59:30 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+15:59:30 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+15:59:32 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (432 ms)
+15:59:32 [INFO   ] API: Токен добавлен в заголовки сессии
+15:59:32 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:59:32 [INFO   ] STEP: Войти как user_4b23603a8d@example.com
+15:59:33 [INFO   ] UI: Текст Alert: 'Wrong email or password'
+15:59:33 [INFO   ] STEP: Закрыть Alert (OK)
+15:59:37 [INFO   ] DRIVER: Видео bc5aa47f297f7251018e187a3de63d4e.mp4 прикреплено к отчёту

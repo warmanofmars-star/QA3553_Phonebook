@@ -1,0 +1,22 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sonia",
+  "lastName": "Shannon",
+  "phone": "0529576382",
+  "email": "user_acff0dfe6e@example.com",
+  "address": "PSC 3356, Box 0827, APO AE 75013",
+  "description": "Girl despite cost wait fly head defense.",
+  "id": "ad6b0bcf-dc1c-4237-b2cb-b77a4fc10e64"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:57:03",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: ad6b0bcf-dc1c-4237-b2cb-b77a4fc10e64 not found in your contacts!",
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (109 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3195db9c-08bd-4f81-bd85-5b27e18e7f80",
+      "name": "Carla",
+      "lastName": "Brown",
+      "email": "user_fcb45df772@example.com",
+      "phone": null,
+      "address": "049 Travis Junctions Apt. 464, Kingland, AS 29480",
+      "description": "Soon court voice because."
+    }
+  ]
+}

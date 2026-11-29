@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "51564c1f-ce7e-4063-8011-dd39430ca6e3",
+      "name": "Charles",
+      "lastName": "Jones",
+      "email": "user_e4b3298ae1@example.com",
+      "phone": "0526879098",
+      "address": "8097 Rose Court, Port Michaelside, MS 49530",
+      "description": "Sometimes enjoy although reveal identify old cost mission."
+    },
+    {
+      "id": "ced48249-4440-4cfe-ae3a-014d615ef71e",
+      "name": "Charles",
+      "lastName": "Jones",
+      "email": "user_e4b3298ae1@example.com",
+      "phone": "0526879098",
+      "address": "8097 Rose Court, Port Michaelside, MS 49530",
+      "description": "Sometimes enjoy although reveal identify old cost mission."
+    }
+  ]
+}

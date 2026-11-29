@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Haynes",
+  "phone": "0522289992",
+  "email": "user_f5fea71e72@example.com",
+  "address": "770 Powell Crest, South Randy, AL 71791",
+  "description": "Total about natural tax audience financial."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9121baf1-ef40-4f7f-8417-c0f18492b979"
+}

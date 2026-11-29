@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e3c1388b-8f71-41df-8ac9-5458d854e17c",
+      "name": "Erica",
+      "lastName": "Mccormick",
+      "email": "user_f5e0878755@example.com",
+      "phone": "0519761878",
+      "address": "733 Nicholas Glens Suite 087, Adamchester, MN 11746",
+      "description": "Subject they much different relate leader person."
+    },
+    {
+      "id": "f3881b1f-b805-4a01-be62-b96d5866032c",
+      "name": "Wendy",
+      "lastName": "Sweeney",
+      "email": "user_504e9bb011@example.com",
+      "phone": "0525265224",
+      "address": "68898 Harper Row, North Robin, MT 87101",
+      "description": "Imagine left trip although."
+    }
+  ]
+}

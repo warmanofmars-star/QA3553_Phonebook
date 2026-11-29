@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gregory",
+  "lastName": "Hicks",
+  "phone": "0521271524",
+  "email": "user_6a4edbc61d@example.com",
+  "address": "6346 Kirby Common, Lisashire, PA 88619",
+  "description": "Agree chair music easy cut job resource if."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fe1bbbdd-50a6-473b-a5aa-6f7341797cc9"
+}

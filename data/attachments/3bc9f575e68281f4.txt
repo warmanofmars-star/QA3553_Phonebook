@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Martin",
+  "lastName": "Huynh",
+  "phone": "0577064795",
+  "email": "user_90e4a9048a@example.com",
+  "address": "842 King Brook, West Anthonyside, AR 87982",
+  "description": "Effort avoid case network fear decade provide per."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e8721d78-be2b-414a-bfbf-d54f30efde1a"
+}

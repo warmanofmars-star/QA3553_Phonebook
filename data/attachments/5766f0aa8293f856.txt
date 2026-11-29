@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "221d9dbd-25da-4155-9aa6-2e23bdf32bed",
+      "name": "Brandon",
+      "lastName": "Dyer",
+      "email": "user_02e45f75cc@example.com",
+      "phone": "0533423961",
+      "address": "7129 Le Center Apt. 996, North Daniel, MN 05011",
+      "description": "Message left important race."
+    },
+    {
+      "id": "eb57e721-fe4d-4d3d-8eb6-cb15e88148cb",
+      "name": "Tiffany",
+      "lastName": "Wright",
+      "email": "user_02e45f75cc@example.com",
+      "phone": "0525353192",
+      "address": "0221 Melissa Mount Apt. 802, Port Robert, ID 02805",
+      "description": "Whether five chance research."
+    }
+  ]
+}

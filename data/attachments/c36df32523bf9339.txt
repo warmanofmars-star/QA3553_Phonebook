@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "492675d2-6b50-45ef-ad39-e231b473f8f5",
+      "name": "Kayla",
+      "lastName": "Washington",
+      "email": "user_1be25a592c@example.com",
+      "phone": "0531325239",
+      "address": "95409 Richardson Street Apt. 459, Thomasland, SC 41364",
+      "description": "Down choose late now plan resource section."
+    }
+  ]
+}

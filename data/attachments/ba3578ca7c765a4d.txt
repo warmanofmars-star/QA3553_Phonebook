@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a7c2ab10-d08e-40a8-a0c7-0cf998947628",
+      "name": "Veronica",
+      "lastName": "Abbott",
+      "email": "user_b96aa0561b@example.com",
+      "phone": "0510802073",
+      "address": "3229 Kenneth Dale, Saunderston, WI 97761",
+      "description": "Word Mr blood manager."
+    }
+  ]
+}

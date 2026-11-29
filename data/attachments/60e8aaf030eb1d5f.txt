@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Samuel",
+  "lastName": "Hoffman",
+  "phone": "0581351523",
+  "email": "user_9bfcc0b302@example.com",
+  "address": "85106 Ballard Branch Suite 086, Williamsonberg, NY 72209",
+  "description": "Number civil range as."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 19102a56-b9ff-4141-8bb4-fc374d676843"
+}

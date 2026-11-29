@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (118 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Moore",
+  "email": "user_9cb1964bba@example.com",
+  "address": "47051 Jamie Coves, Caitlinborough, CO 87417",
+  "description": "Reveal hard fast involve space claim without."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 81c3432f-83a4-46ca-9596-4bf24e50b936"
+}

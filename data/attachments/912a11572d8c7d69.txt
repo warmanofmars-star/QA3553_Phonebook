@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ae83437e-81bf-460a-b316-9aca2212237e",
+      "name": "Sandra",
+      "lastName": "Peterson",
+      "email": "user_159d7ff157@example.com",
+      "phone": "0528425974",
+      "address": "408 Smith Drive, Susanshire, FL 99330",
+      "description": "Street firm teacher hair."
+    }
+  ]
+}

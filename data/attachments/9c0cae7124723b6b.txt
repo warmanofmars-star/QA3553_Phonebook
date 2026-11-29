@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (70 ms)
+
+--- Тело запроса ---
+{
+  "name": "Alvin",
+  "lastName": "Holmes",
+  "phone": "0515177661",
+  "email": "user@",
+  "address": "582 Pamela Turnpike, Lake Tiffanyfort, MS 56550",
+  "description": "Top choose end race knowledge gas goal.",
+  "id": "e5840aa4-8d2c-47a9-989a-db9e26d054fd"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:56:32",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

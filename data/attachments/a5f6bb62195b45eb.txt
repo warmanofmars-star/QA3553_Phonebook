@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (132 ms)
+
+--- Тело запроса ---
+{
+  "name": "Roy",
+  "lastName": "Wright",
+  "phone": "0592837896",
+  "email": "user_a37d43210e@example.com",
+  "address": "45007 Heather Corners Suite 605, Santosmouth, OK 47028",
+  "description": "Conference method thus action.",
+  "id": "433a9b28-72a9-48c9-9700-9fb776dad6db"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

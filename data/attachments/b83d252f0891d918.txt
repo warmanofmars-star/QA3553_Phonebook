@@ -1,0 +1,17 @@
+15:58:06 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+15:58:06 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+15:58:07 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (383 ms)
+15:58:07 [INFO   ] API: Токен добавлен в заголовки сессии
+15:58:07 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:58:07 [INFO   ] STEP: Войти как user_0d459e32bf@example.com
+15:58:08 [INFO   ] API: POST /v1/contacts -> 200 (101 ms)
+15:58:08 [INFO   ] API: GET /v1/contacts -> 200 (98 ms)
+15:58:08 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+15:58:08 [INFO   ] STEP: Открыть карточку контакта 0528893210
+15:58:09 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+15:58:09 [INFO   ] STEP: Изменить поля формы редактирования
+15:58:09 [INFO   ] STEP: Изменить поле address на '8393 Samantha Fields Suite 885, Moralesfurt, OK 83648'
+15:58:09 [INFO   ] STEP: Нажать Save в форме редактирования
+15:58:10 [INFO   ] API: GET /v1/contacts -> 200 (95 ms)
+15:58:10 [INFO   ] API: GET /v1/contacts -> 200 (95 ms)
+15:58:13 [INFO   ] DRIVER: Видео 22a00a2c2b298c7fde439e3892356806.mp4 прикреплено к отчёту

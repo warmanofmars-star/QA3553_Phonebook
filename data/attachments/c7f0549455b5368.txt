@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (79 ms)
+
+--- Тело запроса ---
+{
+  "name": "William",
+  "lastName": "Moore",
+  "phone": "05012abcde",
+  "email": "user_8af8288832@example.com",
+  "address": "418 Mckenzie Grove, East Ashleyfurt, CT 43937",
+  "description": "Under sometimes you sense."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:56:26",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

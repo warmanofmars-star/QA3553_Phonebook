@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Hamilton",
+  "phone": "0524115914",
+  "email": "user_c3b021626f@example.com",
+  "address": "05718 Davenport Vista Apt. 775, Kaylachester, ID 41978",
+  "description": "Throughout large senior music should picture oil."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2b60b38c-1491-4d34-a12d-700fb4f762a4"
+}

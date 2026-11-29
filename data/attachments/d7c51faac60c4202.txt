@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "24fe1643-4ef0-428a-9396-161ddda5a79b",
+      "name": "Roger",
+      "lastName": "Stark",
+      "email": "user_325e008226@example.com",
+      "phone": "0522174952",
+      "address": "09653 Aaron Field Suite 133, North Joshuaberg, NV 98502",
+      "description": "Room form create bad serious."
+    }
+  ]
+}

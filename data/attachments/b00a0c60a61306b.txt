@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "Alan",
+  "lastName": "Barnes",
+  "phone": "0517572817",
+  "email": "user_c9934cb386@example.com",
+  "address": "9041 Lee Lights Apt. 203, Lake Michael, MT 35264",
+  "description": "Room finish know here."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 85b2b8d8-b84d-4083-80fa-b863d7e5d20f"
+}

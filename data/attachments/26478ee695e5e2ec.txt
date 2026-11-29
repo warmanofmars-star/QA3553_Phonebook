@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jenny",
+  "lastName": "Jenkins",
+  "phone": "0546714568",
+  "email": "user_0a7815151a@example.com",
+  "address": "37304 Lewis Place, Jasonchester, NV 61498",
+  "description": "Military wait clear lay change."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 66386a96-b3ca-463d-a8a5-94e5728a9d8c"
+}

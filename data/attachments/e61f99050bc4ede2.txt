@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6f098b9d-a91b-4ec8-be6d-46c18e8da137",
+      "name": "Zachary",
+      "lastName": "Mann",
+      "email": "",
+      "phone": "0510406269",
+      "address": "88300 Susan Plaza Suite 862, Michaelchester, SC 96594",
+      "description": "Character high seat."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "26cf07f7-acfc-4878-a45c-a6f593f4ef89",
+      "name": "Sean",
+      "lastName": "Johnson",
+      "email": "user_29819833d7@example.com",
+      "phone": "0525973048",
+      "address": "498 Ferguson Divide Apt. 657, Taratown, OH 47650",
+      "description": "Fund word discover difference worker former standard."
+    },
+    {
+      "id": "77f8b1dc-c5e2-40eb-b3b0-75cfb21dfb14",
+      "name": "Amanda",
+      "lastName": "Holmes",
+      "email": "user_90273b5a44@example.com",
+      "phone": "0537356861",
+      "address": "25126 Stewart Locks Suite 044, Williamsmouth, WY 36188",
+      "description": "Up name director guess tend item."
+    }
+  ]
+}

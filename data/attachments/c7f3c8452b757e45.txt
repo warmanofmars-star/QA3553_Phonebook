@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Todd",
+  "lastName": "Green",
+  "phone": "0529692845",
+  "email": "user_9011b54c09@example.com",
+  "address": "5979 Jasmine Path Suite 518, West Donnachester, WI 95117",
+  "description": "Break manager effect physical."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a183fb28-ae36-4406-a825-67f6925980de"
+}

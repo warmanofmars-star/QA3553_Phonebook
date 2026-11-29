@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bd4d50ed-1ac5-4f90-86c1-0a773b967743",
+      "name": "Jenna",
+      "lastName": "Collins",
+      "email": "user_19ec399376@example.com",
+      "phone": "0550427780",
+      "address": "USNV Thomas, FPO AA 04661",
+      "description": "Off stay add success loss bar."
+    },
+    {
+      "id": "38d28ead-9e91-464c-abd9-d8736fb36d0e",
+      "name": "Kathy",
+      "lastName": "Garcia",
+      "email": "user_9e34862335@example.com",
+      "phone": "0562174467",
+      "address": "376 Lauren Heights Suite 616, Lake Johnfurt, NY 36512",
+      "description": "Store today economy protect soon citizen field."
+    },
+    {
+      "id": "03a95fb8-ac5e-4007-91bc-bd012f97e6f9",
+      "name": "Renee",
+      "lastName": "Villarreal",
+      "email": "user_e2ba5b5cc1@example.com",
+      "phone": "0514901992",
+      "address": "4116 Melissa Ridge Apt. 281, New Wendyborough, VI 15953",
+      "description": "Our often like go."
+    }
+  ]
+}

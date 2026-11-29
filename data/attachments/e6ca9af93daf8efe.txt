@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brian",
+  "lastName": "Wright",
+  "phone": "0514455612",
+  "email": "user_7361e77695@example.com",
+  "address": "7236 Jose Alley Apt. 470, Robinsonmouth, DC 97516",
+  "description": "Political include control happy happen write."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 61405c45-9dc2-49bf-8820-8cecbe0e6c5d"
+}

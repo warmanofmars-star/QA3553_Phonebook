@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Banks",
+  "phone": "0555021541",
+  "email": "user_0f11e31b26@example.com",
+  "address": "2604 Jenkins Branch Suite 245, Dawsonburgh, OH 92260",
+  "description": "Amount pretty cup beat ground goal."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e2e934ee-e788-4a3e-8125-7764ff22808f"
+}

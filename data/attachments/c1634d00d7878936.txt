@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fad872d2-8e87-4e7c-b9d1-1e4124e4b5e8",
+      "name": "Douglas",
+      "lastName": "Hamilton",
+      "email": "user_91141033c4@example.com",
+      "phone": null,
+      "address": "1991 Bishop Drive, West Carltown, IA 39503",
+      "description": "People partner house end understand per."
+    }
+  ]
+}

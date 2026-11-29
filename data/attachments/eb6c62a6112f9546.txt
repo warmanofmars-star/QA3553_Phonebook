@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (78 ms)
+
+--- Тело запроса ---
+{
+  "name": "Anthony",
+  "lastName": "West",
+  "phone": "054097806",
+  "email": "user_ff799dd8e4@example.com",
+  "address": "1996 Mills Glens Apt. 184, West Jeffreyfurt, ID 35808",
+  "description": "Conference nation set skin."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T15:56:23",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

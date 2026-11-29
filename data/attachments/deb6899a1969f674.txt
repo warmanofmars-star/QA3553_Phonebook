@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kara",
+  "lastName": "Davis",
+  "phone": "0573193701",
+  "email": "user_e05a1deba4@example.com",
+  "address": "880 Doyle Mount Suite 420, Jennyfurt, OR 79260",
+  "description": "Final finally operation early home least bring."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 92c6b4ed-4a15-4bde-99c4-c0a7323a2d4f"
+}

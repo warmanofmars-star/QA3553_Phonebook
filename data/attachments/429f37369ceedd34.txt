@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Miguel",
+  "lastName": "Terry",
+  "phone": "0528159847",
+  "email": "user_047527dc84@example.com",
+  "address": "5664 Wilson Avenue, Michaelmouth, DE 36440",
+  "description": "Professor college common home seem agree run."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 64b5a8ad-1118-43a5-bc1e-d2b3d0c92d80"
+}

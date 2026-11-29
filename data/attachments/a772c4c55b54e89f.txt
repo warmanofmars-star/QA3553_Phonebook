@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6737d252-c00d-4443-a0a7-544aff260563",
+      "name": "Scott",
+      "lastName": "Walker",
+      "email": "user_20fd291792@example.com",
+      "phone": "0518239436",
+      "address": "43623 Lauren Courts Apt. 680, Christopherside, UT 55418",
+      "description": "College as leave bar civil none or realize."
+    }
+  ]
+}

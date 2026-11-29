@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bc87bae1-c550-40e2-bfe1-029d11d1ca62",
+      "name": "Victoria",
+      "lastName": "Bond",
+      "email": "user_af8f4f35d6@example.com",
+      "phone": "0513147598",
+      "address": "670 Christine Lights, Davidchester, HI 40781",
+      "description": "He international serve vote say."
+    }
+  ]
+}

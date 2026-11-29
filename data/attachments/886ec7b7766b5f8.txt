@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Hudson",
+  "phone": "0523320197",
+  "email": "user_bf5fbf045e@example.com",
+  "address": "USS Winters, FPO AP 28412",
+  "description": "Memory near suddenly out will sell."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 08f7b8dc-1eaf-47b8-be30-856bfbf04b1b"
+}

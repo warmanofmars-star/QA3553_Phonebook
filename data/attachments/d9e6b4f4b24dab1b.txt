@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (101 ms)
+
+--- Тело запроса ---
+{
+  "name": "Vanessa",
+  "lastName": "Roy",
+  "phone": "0528893210",
+  "email": "user_e40ac33998@example.com",
+  "address": "667 David Drive Suite 499, Lake Barbara, AK 76905",
+  "description": "Some various indicate follow very position PM."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7e31c056-975d-440f-b8b7-b02bb0ffa7a8"
+}

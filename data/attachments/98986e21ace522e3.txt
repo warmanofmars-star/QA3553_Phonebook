@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "129e9a81-b3ba-46f4-952d-723184c16ff3",
+      "name": "Shannon",
+      "lastName": "Hayes",
+      "email": "user_eb7a651272@example.com",
+      "phone": "0517915231",
+      "address": "PSC 2347, Box 7280, APO AE 83790",
+      "description": "Budget which dog visit type within adult weight."
+    }
+  ]
+}

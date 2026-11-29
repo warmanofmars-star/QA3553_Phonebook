@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Isaac",
+  "lastName": "Garcia",
+  "phone": "0524001375",
+  "email": "user_9693b3f379@example.com",
+  "address": "4358 Johnson Road Suite 065, Port Jesseberg, NC 92562",
+  "description": "Industry away military win."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1dfed328-8b0a-452a-8e0b-69e4cccf3ba5"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "de98fa85-1206-4faf-98e3-6a3f42ae4254",
+      "name": "Lisa",
+      "lastName": "Martinez",
+      "email": "",
+      "phone": "0512806936",
+      "address": "90496 Silva Shoals Suite 589, Lemouth, PW 36056",
+      "description": "Show teacher particular ready."
+    }
+  ]
+}

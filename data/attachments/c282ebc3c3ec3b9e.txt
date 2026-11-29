@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2b60b38c-1491-4d34-a12d-700fb4f762a4",
+      "name": "Amanda",
+      "lastName": "Hamilton",
+      "email": "user_c3b021626f@example.com",
+      "phone": "0524115914",
+      "address": "05718 Davenport Vista Apt. 775, Kaylachester, ID 41978",
+      "description": "Throughout large senior music should picture oil."
+    },
+    {
+      "id": "cf25e1f3-8d12-4ae6-a09e-0eb307e4ebd1",
+      "name": "Michael",
+      "lastName": "Kline",
+      "email": "user_0b36c28aee@example.com",
+      "phone": "0525060317",
+      "address": "91567 Patrick Locks, Port Hollybury, GU 31212",
+      "description": "Notice evening manage."
+    }
+  ]
+}

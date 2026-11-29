@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "90dea125-89e0-4ec7-97cf-31af76f6ce64",
+      "name": "Rachel",
+      "lastName": "Munoz",
+      "email": "user_5440a22853@example.com",
+      "phone": "0520259296",
+      "address": "C",
+      "description": "Leave tough scene shake her."
+    }
+  ]
+}

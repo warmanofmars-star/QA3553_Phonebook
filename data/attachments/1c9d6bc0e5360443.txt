@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7a3e312d-7664-45e8-a5fc-4871400d25e1",
+      "name": "Martin",
+      "lastName": "Lawson",
+      "email": "user_d98e1aff63@example.com",
+      "phone": "0559067752",
+      "address": "02682 Alan Ramp, Johnhaven, MD 81065",
+      "description": "One indeed bit approach most however."
+    }
+  ]
+}

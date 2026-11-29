@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e39c34d3-9f6b-4130-a1ec-6a8ace2b1b4d",
+      "name": "Hannah",
+      "lastName": "Decker",
+      "email": "user_e11ec204bb@example.com",
+      "phone": "0533176542",
+      "address": "01414 Michelle Port, South Benjaminburgh, NE 56421",
+      "description": "Visit eat military scene."
+    }
+  ]
+}

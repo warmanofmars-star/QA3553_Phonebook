@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "64b5a8ad-1118-43a5-bc1e-d2b3d0c92d80",
+      "name": "Miguel",
+      "lastName": "Terry",
+      "email": "user_047527dc84@example.com",
+      "phone": "0528159847",
+      "address": "5664 Wilson Avenue, Michaelmouth, DE 36440",
+      "description": "Professor college common home seem agree run."
+    }
+  ]
+}

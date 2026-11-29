@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "Frank",
+  "lastName": "Duncan",
+  "phone": "0524871566",
+  "email": "user_00b500c4c8@example.com",
+  "address": "0696 Stephen Union Apt. 523, Lisachester, UT 38851",
+  "description": "Available must citizen business radio."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ad6b0bcf-dc1c-4237-b2cb-b77a4fc10e64"
+}

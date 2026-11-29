@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "58f8cae1-330f-47d5-8904-2c0815051bf5",
+      "name": "Mitchell",
+      "lastName": "Thompson",
+      "email": "user_98fcf5f276@example.com",
+      "phone": "0515664239",
+      "address": "68785 Joseph Port Suite 647, Lopezshire, IA 75299",
+      "description": "Stay machine try quality relationship."
+    }
+  ]
+}

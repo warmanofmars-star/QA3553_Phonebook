@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (144 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0521629149",
+  "email": "user_40ab34c02a@example.com",
+  "address": "673 Paul Locks, Valdezstad, VA 31492",
+  "description": "Especially care check stock.",
+  "id": "02cb2e87-bab6-4791-9df5-8ae3bf98f124"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

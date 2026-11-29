@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Veronica",
+  "lastName": "Abbott",
+  "phone": "0510802073",
+  "email": "user_b96aa0561b@example.com",
+  "address": "3229 Kenneth Dale, Saunderston, WI 97761",
+  "description": "Word Mr blood manager."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a7c2ab10-d08e-40a8-a0c7-0cf998947628"
+}

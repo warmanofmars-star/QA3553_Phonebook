@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Preston",
+  "phone": "0530516089",
+  "email": "user_8db43e46e2@example.com",
+  "address": "12345",
+  "description": "System site dark direction."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ff5c2258-6787-4ee2-b2d9-ef69cca0434c"
+}

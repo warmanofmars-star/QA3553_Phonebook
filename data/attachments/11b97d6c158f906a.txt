@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffery",
+  "lastName": "Jones",
+  "phone": "0559695216",
+  "email": "user_8e3b029624@example.com",
+  "address": "545 Erica Turnpike, South Catherine, OH 68742",
+  "description": "Key thus buy that response four."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cc49df53-1685-4cad-af7b-d7a58795c430"
+}

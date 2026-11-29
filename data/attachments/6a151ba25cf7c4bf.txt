@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "26ac6616-a988-40d0-8d45-14e73136a299",
+      "name": "Shari",
+      "lastName": "Curtis",
+      "email": "user_12cf345d1f@example.com",
+      "phone": "0512313119",
+      "address": "40783 Mclaughlin Bridge, Johnsonside, ID 10757",
+      "description": "Listen peace region best wish life option."
+    }
+  ]
+}

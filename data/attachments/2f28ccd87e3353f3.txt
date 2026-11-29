@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tracy",
+  "lastName": "Rodriguez",
+  "phone": "0528427545",
+  "email": "user_fc811be263@example.com",
+  "address": "1272 Jacqueline Mountains, Lake Calebshire, VA 73981",
+  "description": "Yes itself light bank project however painting."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e18e7549-0a45-4159-a9f7-2b149807ea9f"
+}

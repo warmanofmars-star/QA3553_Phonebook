@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9121baf1-ef40-4f7f-8417-c0f18492b979",
+      "name": "Christopher",
+      "lastName": "Haynes",
+      "email": "user_f5fea71e72@example.com",
+      "phone": "0522289992",
+      "address": "770 Powell Crest, South Randy, AL 71791",
+      "description": "Total about natural tax audience financial."
+    }
+  ]
+}
