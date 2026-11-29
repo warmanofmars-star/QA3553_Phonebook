@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "652f984c-0a6b-48f2-a9f1-3e6a56676d46",
+      "name": "Kelsey",
+      "lastName": "Robinson",
+      "email": "user_55ede66755@example.com",
+      "phone": "0521514738",
+      "address": "PSC 6519, Box 4772, APO AP 95857",
+      "description": "Military him talk modern clear detail church."
+    },
+    {
+      "id": "c3d755ae-1384-437a-8c19-a85f56082e8a",
+      "name": "Monique",
+      "lastName": "Henry",
+      "email": "user_e353342732@example.com",
+      "phone": "0521514738",
+      "address": "1897 Kennedy Divide Apt. 170, Michaelbury, WI 58215",
+      "description": "Hospital customer general another."
+    }
+  ]
+}

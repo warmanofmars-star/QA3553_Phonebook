@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "76717f79-481a-486d-abcd-36fe52d397cf",
+      "name": "Rebecca",
+      "lastName": "Barnes",
+      "email": "user_2bb7a69536@example.com",
+      "phone": "0529295122",
+      "address": "41155 Davies Ramp Apt. 068, Marissafurt, GU 59301",
+      "description": "Will treatment statement find stop."
+    }
+  ]
+}

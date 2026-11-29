@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6ca90842-ce52-4e6c-83c2-b3f9ac75a7d6",
+      "name": "Jesse",
+      "lastName": "Walker",
+      "email": "user_1d12f2ebb7@example.com",
+      "phone": "0517971046",
+      "address": "6382 Clark Valleys Suite 229, Andresfurt, MO 92818",
+      "description": "Resource matter mention."
+    }
+  ]
+}

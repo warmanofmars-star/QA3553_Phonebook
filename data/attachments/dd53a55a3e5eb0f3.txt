@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Garcia",
+  "phone": "+972501234567",
+  "email": "user_ed2a5fe385@example.com",
+  "address": "3183 Mills Underpass, South Danielle, IN 51206",
+  "description": "Democratic generation imagine poor thing fact view central.",
+  "id": "4b597256-33cc-44a5-b557-ada94a8dd6f2"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T18:08:01",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

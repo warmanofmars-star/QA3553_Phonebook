@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicole",
+  "lastName": "Edwards",
+  "phone": "0531322478",
+  "email": "user_d239ac7650@example.com",
+  "address": "40384 James Square Apt. 333, New Andrea, MO 51050",
+  "description": "Staff far term opportunity figure."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 54a5872d-bd6f-4ad6-a207-c5b1a1e82851"
+}

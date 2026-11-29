@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (82 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c54ecc8a-7c60-4b5e-9647-3a46d0a4eb23",
+      "name": "John",
+      "lastName": "Irwin",
+      "email": "user_d01c2c7ac6@example.com",
+      "phone": "0528179600",
+      "address": "10543 William Hills, Josephshire, NY 73982",
+      "description": "Sister inside thus."
+    },
+    {
+      "id": "b8206556-4415-47be-b35a-faca23605dd7",
+      "name": "Allen",
+      "lastName": "Green",
+      "email": "user_753f131b83@example.com",
+      "phone": "0538987555",
+      "address": "37267 Espinoza Union, Turnerport, MT 59196",
+      "description": "Morning shake whole very race trouble participant do."
+    }
+  ]
+}

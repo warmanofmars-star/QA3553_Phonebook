@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cynthia",
+  "lastName": "Ingram",
+  "phone": "0527491638",
+  "email": "user_2f4c17a9f5@example.com",
+  "address": "574 Aaron Fork, Vancetown, IN 15560",
+  "description": "Ahead open set character structure simply case seat."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5b09067e-a2c5-407a-aa11-083ba8d6cf35"
+}

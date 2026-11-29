@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Brooks",
+  "phone": "0521905490",
+  "email": "user_efccbf92d6@example.com",
+  "address": "40050 Joseph Course, New Evan, AZ 95088",
+  "description": "Campaign state appear table wall clear hand."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 49ee7103-9962-4c31-b77e-449f06c562eb"
+}

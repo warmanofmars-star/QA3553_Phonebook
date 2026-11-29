@@ -1,9 +1,0 @@
-15:58:50 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
-15:58:50 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
-15:58:50 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (230 ms)
-15:58:50 [INFO   ] API: Токен добавлен в заголовки сессии
-15:58:50 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
-15:58:51 [INFO   ] STEP: Войти как invalid_email.com
-15:58:52 [INFO   ] UI: Текст Alert: 'Wrong email or password'
-15:58:52 [INFO   ] STEP: Закрыть Alert (OK)
-15:58:55 [INFO   ] DRIVER: Видео daebaad22046462749d28d433d12d05a.mp4 прикреплено к отчёту

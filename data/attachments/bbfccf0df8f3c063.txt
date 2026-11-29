@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "838e34e5-9a39-4271-997f-30e9c5b6a300",
+      "name": "Jeffrey",
+      "lastName": "Liu",
+      "email": "user_a68f6ad525@example.com",
+      "phone": "0524669153",
+      "address": "107 Myers Islands, Taramouth, UT 43900",
+      "description": "Through ever trial I."
+    }
+  ]
+}

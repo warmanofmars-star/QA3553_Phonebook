@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9c001f3f-ea7b-44f3-97b6-0ac867237c84",
+      "name": "Bailey",
+      "lastName": "Bush",
+      "email": "user_72889098e9@example.com",
+      "phone": "0592869777",
+      "address": "426 Erika Mountain Suite 522, Westview, AL 27270",
+      "description": "Phone action speak."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Glenda",
+  "lastName": "Gonzalez",
+  "phone": "0531375764",
+  "email": "user_2efd7f5c75@example.com",
+  "address": "090 Smith Haven, Kristinetown, MT 46382",
+  "description": "Research lawyer onto."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5becdbc9-da1f-44ba-a2be-a47e21d69102"
+}

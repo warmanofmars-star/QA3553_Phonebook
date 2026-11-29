@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "Hughes",
+  "phone": "0535594533",
+  "email": "user_d18356f6af@example.com",
+  "address": "492 John Fort Apt. 026, North Lori, OR 45786",
+  "description": "Brother pressure thing let."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8e5f43d7-ebd8-4912-a079-6d57a9efdb51"
+}

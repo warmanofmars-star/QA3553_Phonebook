@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (46 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0f6a2cdb-e16d-4fc9-a5cf-cdbdb642f005",
+      "name": "Jessica",
+      "lastName": "Rivera",
+      "email": "user_180aa7113f@example.com",
+      "phone": "0513400838",
+      "address": "727 Phillips Cliffs, Williamberg, SC 30114",
+      "description": "Put head recognize glass trade tough TV."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chris",
+  "lastName": "Trujillo",
+  "phone": "0594064273",
+  "email": "user_1e2fa0c020@example.com",
+  "address": "47357 Peters Plaza, Deanchester, ND 21533",
+  "description": "Beautiful bad anyone town specific."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0d246e03-e21a-46c7-a292-d1108adb2a03"
+}

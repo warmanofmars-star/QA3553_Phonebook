@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Emily",
+  "lastName": "B",
+  "phone": "0518143090",
+  "email": "user_13b2164ea8@example.com",
+  "address": "057 Foster Overpass Suite 905, Port Ronaldborough, ND 18866",
+  "description": "Common radio light realize several ability method back."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 879850e1-da26-4a02-963b-dd27e88a8f57"
+}

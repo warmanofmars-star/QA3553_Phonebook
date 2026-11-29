@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Odom",
+  "phone": "0523640904",
+  "email": "user_d77103729d@example.com",
+  "address": "C",
+  "description": "Capital together material whose station expect think."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2a48fe04-259d-47e4-ba35-8029f92fa21d"
+}

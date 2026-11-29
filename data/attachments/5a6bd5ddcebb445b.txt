@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Young",
+  "phone": "0518859537",
+  "email": "user_191f98000c@example.com",
+  "address": "84346 Jack Lake, New Kevinstad, SD 28334",
+  "description": "House benefit Democrat commercial better."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 874a41a0-e5eb-445e-bb70-98b61e1b8795"
+}

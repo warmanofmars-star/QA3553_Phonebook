@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "41a2e2fc-3dc0-4da9-8806-f7b3b1c3d8b3",
+      "name": "!@#$%^&*()_+-=",
+      "lastName": "Wiley",
+      "email": "user_686364ccfe@example.com",
+      "phone": "0513838211",
+      "address": "4889 Stone Underpass Apt. 622, West Kaylafort, PW 83730",
+      "description": "Long voice data contain north."
+    }
+  ]
+}

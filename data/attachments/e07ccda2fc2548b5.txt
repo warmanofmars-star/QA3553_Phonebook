@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Linda",
+  "lastName": "Jackson",
+  "phone": "0532432295",
+  "email": "user_a213e0a6e7@example.com",
+  "address": "657 Roy Wall Suite 515, Port Jessicaberg, DE 20327",
+  "description": "Clear base day sometimes."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 738641e8-e10f-441d-b8ab-d0069ca845d1"
+}

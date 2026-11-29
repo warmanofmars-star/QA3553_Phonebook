@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "926f8168-2133-42dd-9141-a3627dabccb4",
+      "name": "James",
+      "lastName": "Mcgrath",
+      "email": "user_a000eb90b3@example.com",
+      "phone": "0523905881",
+      "address": "331 Bright Branch Apt. 169, West Lindaton, IN 55910",
+      "description": "Traditional identify according data thank late choose know."
+    }
+  ]
+}

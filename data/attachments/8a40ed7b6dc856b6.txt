@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Judy",
+  "lastName": "Wright",
+  "phone": "0530710325",
+  "email": "user_fc0515a9f7@example.com",
+  "address": "1776 Lori Dale Suite 287, Jacksonchester, NH 88184",
+  "description": "Whether finish only."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1bf6921d-bf3b-4148-9099-78790cf96ed8"
+}

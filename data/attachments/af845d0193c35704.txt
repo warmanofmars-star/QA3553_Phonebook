@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9bce149c-aaf4-4b10-a219-b4605448421a",
+      "name": "Sharon",
+      "lastName": "Crosby",
+      "email": "user_280aa29952@example.com",
+      "phone": "0524821843",
+      "address": "86179 Cameron Harbor Suite 119, Lake Benjaminland, GA 16228",
+      "description": "!@#$%^&*()_+-=12345"
+    }
+  ]
+}

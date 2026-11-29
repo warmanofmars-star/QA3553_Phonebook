@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "April",
+  "lastName": "Williams",
+  "phone": "0512248914",
+  "email": "user_d0dda2ab97@example.com",
+  "address": "33658 Timothy Plaza Suite 231, Hallland, IN 67635",
+  "description": "Mind in follow nor walk two only."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cbec40de-b17d-4c88-97bf-f1890f0151c3"
+}

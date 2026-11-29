@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bc8d4b37-f115-4e8a-bd01-de5cc4d3e366",
+      "name": "Thomas",
+      "lastName": "Leblanc",
+      "email": "user_69157dea5b@example.com",
+      "phone": "0541804509",
+      "address": "PSC 6091, Box 1905, APO AP 32857",
+      "description": "Quality record center really say bit knowledge blue."
+    }
+  ]
+}

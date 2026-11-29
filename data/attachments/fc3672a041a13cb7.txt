@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fbd9a7bf-5113-4003-9f7d-a80f62f21c50",
+      "name": "Michael",
+      "lastName": "Rogers",
+      "email": "user_4514d609ce@example.com",
+      "phone": "0511294377",
+      "address": "083 Dixon Valley, Lake Scottshire, OR 76471",
+      "description": "Structure less least."
+    }
+  ]
+}

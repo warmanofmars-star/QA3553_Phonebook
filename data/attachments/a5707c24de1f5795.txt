@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Thomas",
+  "lastName": "Daugherty",
+  "phone": "0583113869",
+  "email": "user_c55d299abe@example.com",
+  "address": "Unit 6870 Box 0084, DPO AE 95985",
+  "description": "Center loss answer Democrat soldier newspaper center check."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e5c7155d-2e74-4d94-8597-4f72939e7745"
+}

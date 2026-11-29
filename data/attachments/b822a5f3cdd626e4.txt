@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Grant",
+  "phone": "0519292660",
+  "email": "user_31e100b0cc@example.com",
+  "address": "72212 Rachel Plains, New Kathleen, ME 95688",
+  "description": "Beat discussion method rock."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 71cd0316-4a5c-4089-94be-ae81da99ff16"
+}

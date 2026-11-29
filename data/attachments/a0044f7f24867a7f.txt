@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d9285b94-67ec-41e9-9d69-3f543ba84560",
+      "name": "Roberto",
+      "lastName": "Bryant",
+      "email": "user_1bbf4b0497@example.com",
+      "phone": "0519119975",
+      "address": "807 Tracy Well Apt. 261, Garciaview, RI 75416",
+      "description": "12345"
+    }
+  ]
+}

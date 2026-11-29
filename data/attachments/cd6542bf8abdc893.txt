@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Zachary",
+  "lastName": "Cruz",
+  "phone": "0547042195",
+  "email": "user_93374c7b10@example.com",
+  "address": "3626 Bridget Stream Apt. 406, Leeport, VI 86277",
+  "description": "Season suffer future sea protect dog."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e3bba329-0ac0-47ac-b494-90426702eae7"
+}

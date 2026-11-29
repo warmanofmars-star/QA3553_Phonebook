@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "King",
+  "phone": "0515432001",
+  "email": "user_d0ae8cf761@example.com",
+  "address": "621 Hart Meadow Apt. 438, Monroeside, CO 97090",
+  "description": "Career admit early computer health."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5e039876-19f1-4350-8306-e50a0c486021"
+}

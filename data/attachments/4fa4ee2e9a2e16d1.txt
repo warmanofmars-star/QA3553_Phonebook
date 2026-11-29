@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lauren",
+  "lastName": "Roman",
+  "phone": "0521623068",
+  "email": "user_2c6bb0b5c1@example.com",
+  "address": "7678 Wood Estate, Jenningshaven, PA 17235",
+  "description": "Be result son million argue candidate without available."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c1f4d8f8-d800-444b-a8c6-1d6c0bc06601"
+}

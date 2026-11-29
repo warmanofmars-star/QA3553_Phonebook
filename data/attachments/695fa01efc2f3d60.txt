@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andre",
+  "lastName": "Tucker",
+  "phone": "0539500368",
+  "email": "user@mail@example.com",
+  "address": "USNV Bates, FPO AE 20034",
+  "description": "Too strategy tax."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T18:07:57",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

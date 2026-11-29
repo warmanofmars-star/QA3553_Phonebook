@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fda8227a-d73f-42b4-8e8f-f6e9fdbccd59",
+      "name": "George",
+      "lastName": "Smith",
+      "email": "user_9edca63f0c@example.com",
+      "phone": "0517194718",
+      "address": "77018 Stephanie Inlet Suite 122, Anthonyfort, MT 56883",
+      "description": "Money pull box push exist avoid our evidence."
+    }
+  ]
+}

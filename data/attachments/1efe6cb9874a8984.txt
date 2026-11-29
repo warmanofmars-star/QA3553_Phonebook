@@ -1,0 +1,15 @@
+18:09:10 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+18:09:10 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+18:09:11 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (350 ms)
+18:09:11 [INFO   ] API: Токен добавлен в заголовки сессии
+18:09:11 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+18:09:11 [INFO   ] STEP: Войти как user_817474a836@example.com
+18:09:12 [INFO   ] API: POST /v1/contacts -> 200 (86 ms)
+18:09:12 [INFO   ] API: GET /v1/contacts -> 200 (83 ms)
+18:09:12 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+18:09:12 [INFO   ] STEP: Открыть карточку контакта 0516269934
+18:09:13 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+18:09:13 [INFO   ] STEP: Изменить поля формы редактирования
+18:09:13 [INFO   ] STEP: Изменить поле description на 'Plant religious central tough computer cell.'
+18:09:18 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Plant religious central tough computer cell.', фактически '[object Undefined]'
+18:09:21 [INFO   ] DRIVER: Видео c344ef2272c4c306f8a04a7622b36018.mp4 прикреплено к отчёту

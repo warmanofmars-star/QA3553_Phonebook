@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Lewis",
+  "phone": "0523087197",
+  "email": "user_2a1e25b815@example.com",
+  "address": "!@#$%^&*()_+-=",
+  "description": "Benefit common write together modern."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 65e089c5-ecae-49bd-8a18-56f42795cf1e"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nancy",
+  "lastName": "Newman",
+  "phone": "0547667399",
+  "email": "user_b34d430740@example.com",
+  "address": "88508 Bonnie Harbors, Kurtberg, FM 78871",
+  "description": "Environment owner account."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0e0592ba-8ce6-46f5-993d-0a1f49e9971a"
+}

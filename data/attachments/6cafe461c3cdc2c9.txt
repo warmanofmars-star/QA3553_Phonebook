@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Lee",
+  "phone": "0529993530",
+  "email": "user_9f3d13f831@example.com",
+  "address": "9301 Mitchell Curve, West Kimberly, MD 33514",
+  "description": "Fear tend brother amount indeed."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 44b5237a-81be-4cc4-b04c-aaabb6c12384"
+}

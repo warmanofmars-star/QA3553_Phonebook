@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (88 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joshua",
+  "lastName": "Escobar",
+  "phone": "0516164061",
+  "email": "user_189c0b6d8f@example.com",
+  "address": "3068 Cameron Ford Suite 427, West Timothybury, NM 69472",
+  "description": "Treatment event without conference apply identify drive."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ec954435-89c8-41e1-8a15-0439e541ef95"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carl",
+  "lastName": "Chan",
+  "phone": "0513597986",
+  "email": "user_91d9027e9e@example.com",
+  "address": "8844 White Place Apt. 618, Port Loretta, AR 30485",
+  "description": "Run rich against late door certainly this."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 027f1e8b-8d0a-4761-a916-b339bed201d9"
+}

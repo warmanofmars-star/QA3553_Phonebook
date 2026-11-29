@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Boone",
+  "phone": "0523947455",
+  "email": "user_3f2d0f1f0d@example.com",
+  "address": "USS Ruiz, FPO AE 92952",
+  "description": "Difficult history fight item treatment will."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 65d2709e-f58f-4b2e-9226-ab2f2fbbe0f8"
+}

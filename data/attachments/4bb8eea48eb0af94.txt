@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Reed",
+  "phone": "0515114286",
+  "email": "user_45aeda6b4b@example.com",
+  "address": "15168 Gibbs Views, Mcintyrefort, RI 18468",
+  "description": "Worry population traditional court thing receive."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 732ae08a-9f48-49ea-9a5c-26cec8cea60c"
+}

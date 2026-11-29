@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "31d5b143-62c3-47c8-b799-5758fcd80090",
+      "name": "Lauren",
+      "lastName": "Cook",
+      "email": "user_49699d0f04@example.com",
+      "phone": "0585624686",
+      "address": "499 Bell Fork Suite 234, Lake Rebecca, NM 21965",
+      "description": "Better game for future consumer."
+    }
+  ]
+}

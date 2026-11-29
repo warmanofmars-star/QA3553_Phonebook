@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lauren",
+  "lastName": "Cook",
+  "phone": "0585624686",
+  "email": "user_49699d0f04@example.com",
+  "address": "499 Bell Fork Suite 234, Lake Rebecca, NM 21965",
+  "description": "Better game for future consumer."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 31d5b143-62c3-47c8-b799-5758fcd80090"
+}

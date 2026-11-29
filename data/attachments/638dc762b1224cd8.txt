@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Vanessa",
+  "lastName": "Molina",
+  "phone": "0530608556",
+  "email": "user_448a29f771@example.com",
+  "address": "3966 Charles Prairie Suite 211, New Andrewton, NY 13540",
+  "description": "Administration brother hundred decade more heart."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3cc5c642-4773-425f-a841-5f2da013f70a"
+}

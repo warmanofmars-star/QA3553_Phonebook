@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Schmitt",
+  "phone": "0518861586",
+  "email": "пользователь@example.com",
+  "address": "USCGC Hart, FPO AE 85830",
+  "description": "Sound material task section red.",
+  "id": "eb7c6093-b77b-44a8-88a5-98525b780c5c"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Maria",
+  "lastName": "Dixon",
+  "email": "user_4ccb9ab144@example.com",
+  "address": "98038 Herman Overpass, New Brianview, AR 46902",
+  "description": "Leave morning garden everyone image reveal hospital agreement."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 374e2abc-c80f-4073-af9a-d79b1e9d1143"
+}

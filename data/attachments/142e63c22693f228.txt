@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Paul",
+  "lastName": "Mitchell",
+  "phone": "0533974051",
+  "email": "user_57229ea3bc@example.com",
+  "address": "1500 Henderson Court Apt. 628, New Josephport, LA 50447",
+  "description": "Painting life senior real reality team."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e53bbd95-1a60-4028-8427-3658258bddd4"
+}

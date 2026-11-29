@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": "   ",
+  "lastName": "Reed",
+  "phone": "0515114286",
+  "email": "user_45aeda6b4b@example.com",
+  "address": "15168 Gibbs Views, Mcintyrefort, RI 18468",
+  "description": "Worry population traditional court thing receive.",
+  "id": "732ae08a-9f48-49ea-9a5c-26cec8cea60c"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T18:08:02",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": "",
+  "lastName": "Medina",
+  "phone": "0548383746",
+  "email": "user_bab78fe359@example.com",
+  "address": "53842 Spencer Dam Suite 280, Clarkside, NV 97374",
+  "description": "Short system book smile nice middle."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T18:08:09",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

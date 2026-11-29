@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Adkins",
+  "phone": "0516738061",
+  "email": "user_0c7d6e75cd@example.com",
+  "address": "Unit 9132 Box 5087, DPO AP 37885",
+  "description": "Attention military suffer behind."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bb29f753-f5c3-44a3-b369-92936958ed43"
+}

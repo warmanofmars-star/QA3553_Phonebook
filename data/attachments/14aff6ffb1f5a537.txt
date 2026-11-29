@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c9e8a61f-414f-4504-b000-25ff7b027834",
+      "name": "Laura",
+      "lastName": "Hernandez",
+      "email": "user_3584771758@example.com",
+      "phone": "0520764108",
+      "address": "84187 Eric Haven Suite 044, North Zacharyhaven, AZ 49203",
+      "description": "Set about civil provide."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0dfe6c6b-c82c-488d-99d8-6ff065db7c53",
+      "name": "Michelle",
+      "lastName": "Harris",
+      "email": "user_a53acd0373@example.com",
+      "phone": "0513652532",
+      "address": "565 Cervantes Center, Shannonfort, GU 17790",
+      "description": "Billion put manage everything partner toward allow."
+    },
+    {
+      "id": "622142d1-605d-4095-8be5-26eb57d66341",
+      "name": "William",
+      "lastName": "Bennett",
+      "email": "user_58f559fd9c@example.com",
+      "phone": "0513680951",
+      "address": "40658 Ryan Wells, Lake Julieland, CO 78278",
+      "description": "Experience develop line full billion state."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeremiah",
+  "lastName": "Moore",
+  "phone": "0513945676",
+  "email": "user_7ce326efe7@example.com",
+  "address": "4698 Robin Park, Lake Robertoview, MD 11740",
+  "description": "Now word economy concern nor rule."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c58375ea-8160-4008-9bf0-def78e18af56"
+}

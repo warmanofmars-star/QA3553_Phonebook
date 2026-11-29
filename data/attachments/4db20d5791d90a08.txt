@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cd420e7d-19c6-42ce-8a3f-ec33d87fc97e",
+      "name": "Robert",
+      "lastName": "Alvarez",
+      "email": "user_e2de276518@example.com",
+      "phone": "0526882089",
+      "address": "178 Perry Harbors, Loriburgh, WI 32530",
+      "description": "Turn interesting coach play opportunity."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "407a6bd1-5e3c-4c09-8471-2ef0fd29ae29",
+      "name": "Kenneth",
+      "lastName": "Thomas",
+      "email": "user_c8ce57b306@example.com",
+      "phone": "0584074067",
+      "address": "445 Lin Passage, Perryberg, DC 65650",
+      "description": "Value begin left student economy determine will."
+    }
+  ]
+}

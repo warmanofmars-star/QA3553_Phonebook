@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8bdab89b-bb1a-4e4d-a7c7-0d615bd9e4c3",
+      "name": "Jonathon",
+      "lastName": "Jones",
+      "email": "user_a126323da8@example.com",
+      "phone": "0512623810",
+      "address": "76317 Kathleen Ports Apt. 136, Thomasstad, NV 27785",
+      "description": "Maybe view shoulder size modern would."
+    }
+  ]
+}

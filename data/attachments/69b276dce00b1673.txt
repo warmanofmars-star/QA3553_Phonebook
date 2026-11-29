@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathryn",
+  "lastName": "Kim",
+  "phone": "0513996007",
+  "email": "user_2acb3f753f@example.com",
+  "address": "2944 Joshua Trace, Ericaside, MS 23727",
+  "description": "Room discussion especially water likely."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: df1cffc6-86f9-4427-a932-8aa73bf08d84"
+}

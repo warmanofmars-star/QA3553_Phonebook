@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9c34cf73-7c07-49c2-bc5e-186cc9c0f3a7",
+      "name": "Cesar",
+      "lastName": "White",
+      "email": "user_3526ab97b9@example.com",
+      "phone": "0521849129",
+      "address": "50406 William Expressway, Lake Amy, KY 22548",
+      "description": "Walk difficult chance ability room visit."
+    },
+    {
+      "id": "2f645fd0-480c-466b-bda1-050c7ef472fc",
+      "name": "Karen",
+      "lastName": "Rodriguez",
+      "email": "user_c61ff45bbb@example.com",
+      "phone": "0521849129",
+      "address": "271 William Plaza Suite 673, Smithborough, VI 12529",
+      "description": "Garden arrive show across recognize well despite."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c356a97b-74d4-47f1-91be-47efa989f82e",
+      "name": "Susan",
+      "lastName": "Hall",
+      "email": null,
+      "phone": "0529970639",
+      "address": "392 Alejandro Garden, Harperborough, DC 92820",
+      "description": "Family seem many history if charge night."
+    }
+  ]
+}

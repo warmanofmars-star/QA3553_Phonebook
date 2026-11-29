@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "946bc087-3c08-4d18-91e6-601fe5737052",
+      "name": "Devon",
+      "lastName": "Robinson",
+      "email": "user_3cf12b7000@example.com",
+      "phone": "0576503157",
+      "address": "70123 Patrick Camp, Mayertown, AK 81410",
+      "description": "Party expert enough improve what attorney only."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "048b67e7-7e31-4b0f-8ee2-13a7187ac96e",
+      "name": "Jasmine",
+      "lastName": "Robinson",
+      "email": "user_c3a8b933b6@example.com",
+      "phone": "0546771874",
+      "address": "1407 Marshall Point, East Jacob, MH 71705",
+      "description": ""
+    }
+  ]
+}

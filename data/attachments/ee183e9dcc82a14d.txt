@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+{
+  "name": "Natasha",
+  "lastName": "Wilkinson",
+  "phone": "0524014457",
+  "email": "user_c2d62210d1@example.com",
+  "address": "85782 Frost Flat, East Angelashire, NM 58512",
+  "description": "World left put police water test."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5658f3be-6bde-49ab-b43d-28b955ec0f8b"
+}

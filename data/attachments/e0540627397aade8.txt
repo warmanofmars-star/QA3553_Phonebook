@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Vickie",
+  "lastName": "Harper",
+  "phone": "0525908914",
+  "email": "user_0311d3f2ef@example.com",
+  "address": "5602 Martinez Viaduct, Kimberlytown, DC 70225",
+  "description": "Back compare receive bank next article number explain."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f2bfd995-3b77-46d9-882e-1ca2e9cda936"
+}

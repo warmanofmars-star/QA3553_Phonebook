@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1dbb7b77-4f3f-4272-ac08-5556deef08c8",
+      "name": "Eric",
+      "lastName": "Graham",
+      "email": "user_a5352d4f87@example.com",
+      "phone": "0532840206",
+      "address": "250 Howard Brooks, West Rhonda, NC 74178",
+      "description": "Actually quality free human half effort."
+    }
+  ]
+}

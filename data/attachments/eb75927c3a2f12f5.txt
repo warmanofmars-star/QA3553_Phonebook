@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8379b3bc-4d60-4568-9dfd-f4c8d28d31b1",
+      "name": "Edward",
+      "lastName": "Hall",
+      "email": "user_4e6e515a70@example.com",
+      "phone": "0511053155",
+      "address": "90699 Rodgers Extensions Apt. 724, Port Destiny, PA 71565",
+      "description": "Use wife identify shoulder power third officer."
+    }
+  ]
+}

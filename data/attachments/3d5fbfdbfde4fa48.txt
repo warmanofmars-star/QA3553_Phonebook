@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+{
+  "name": "Allison",
+  "lastName": "Farmer",
+  "phone": "0526871127",
+  "email": "user_5efc6bd90f@example.com",
+  "address": "11846 Joseph Key, Sarahhaven, DC 21048",
+  "description": "Board cold use yeah them personal produce."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e47f20ae-e476-46ec-9ce5-b689a68b5088"
+}

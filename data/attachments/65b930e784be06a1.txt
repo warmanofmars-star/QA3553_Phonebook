@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Martinez",
+  "phone": "0524436889",
+  "email": "user_0337487203@example.com",
+  "address": "9704 Norma Route Apt. 613, Sweeneystad, GU 10233",
+  "description": "Spend major wonder smile matter."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 48767fc7-be30-46a7-8634-a3fbb4739c10"
+}

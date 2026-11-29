@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Heather",
+  "lastName": "Rodriguez",
+  "phone": "0522248706",
+  "email": "user_c9915e7e3a@example.com",
+  "address": "68956 Liu Loaf Suite 313, Mitchellland, ME 61363",
+  "description": "Their study candidate character specific guess though build."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 977a559f-a2dc-471f-80fa-1215c61e3044"
+}

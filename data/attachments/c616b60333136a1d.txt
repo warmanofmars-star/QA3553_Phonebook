@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lee",
+  "lastName": "Johnson",
+  "phone": "0524166462",
+  "email": "user_cf3bd465ca@example.com",
+  "address": "768 Castillo Haven Suite 515, Lake Shawn, MS 98088",
+  "description": "Agent indicate matter management sign return claim."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b7433446-554a-47d6-87f8-84a20f70fa58"
+}

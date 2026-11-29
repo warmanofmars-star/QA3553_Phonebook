@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (82 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "edc2c78a-bc74-48d8-aea6-bec6d26a4c56",
+      "name": "Alexander",
+      "lastName": "Waters",
+      "email": "user_6ec9be4733@example.com",
+      "phone": "0513046256",
+      "address": "54635 Sean Centers, Lake Teresaborough, UT 31154",
+      "description": "Group firm rest."
+    }
+  ]
+}

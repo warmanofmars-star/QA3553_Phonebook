@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Bailey",
+  "lastName": "Bush",
+  "phone": "0592869777",
+  "email": "user_72889098e9@example.com",
+  "address": "426 Erika Mountain Suite 522, Westview, AL 27270",
+  "description": "Phone action speak."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9c001f3f-ea7b-44f3-97b6-0ac867237c84"
+}

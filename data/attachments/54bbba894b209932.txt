@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e47f20ae-e476-46ec-9ce5-b689a68b5088",
+      "name": "Allison",
+      "lastName": "Farmer",
+      "email": "user_5efc6bd90f@example.com",
+      "phone": "0526871127",
+      "address": "11846 Joseph Key, Sarahhaven, DC 21048",
+      "description": "Board cold use yeah them personal produce."
+    },
+    {
+      "id": "8bceeada-4289-4bef-9267-823dec254f78",
+      "name": "Sharon",
+      "lastName": "Brown",
+      "email": "user_1d27b1f118@example.com",
+      "phone": "0565122067",
+      "address": "75297 Watson Turnpike, East Mary, MO 08831",
+      "description": "Professional image control run exist thousand official."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rachel",
+  "lastName": "Simmons",
+  "phone": "0530132454",
+  "email": "user_7925d0c145@example.com",
+  "address": "247 Brown Views, Samanthamouth, MS 41823",
+  "description": "Color level artist per around shake officer."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 364ce583-4007-4775-8d93-d1ec563a9d77"
+}

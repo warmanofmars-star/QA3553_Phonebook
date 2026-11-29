@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ca1c53fb-eb80-4cb3-b2f8-f4a53a1f8294",
+      "name": "Daniel",
+      "lastName": "Butler",
+      "email": "user_a2d2d4d0b3@example.com",
+      "phone": "0556533103",
+      "address": "96260 Frazier Isle Apt. 647, East Carl, ND 62764",
+      "description": "Subject range music institution section."
+    }
+  ]
+}

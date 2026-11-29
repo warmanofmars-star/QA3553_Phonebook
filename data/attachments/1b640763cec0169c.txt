@@ -1,0 +1,17 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicole",
+  "lastName": "Mendoza",
+  "phone": "0590444600",
+  "email": "user_62a349dba8@example.com",
+  "address": "USNS Harris, FPO AP 65675",
+  "id": "0ddb2ee2-5453-472c-a12a-8b78fc3ff64e"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

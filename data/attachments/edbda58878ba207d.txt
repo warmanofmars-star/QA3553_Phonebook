@@ -1,0 +1,14 @@
+DELETE https://contactapp-telran-backend.herokuapp.com/v1/contacts/ed5620a6-52eb-4236-ba4e-4038fd5f0070
+Статус: 400 (51 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T18:08:13",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: ed5620a6-52eb-4236-ba4e-4038fd5f0070 not found in your contacts!",
+  "path": "/v1/contacts/ed5620a6-52eb-4236-ba4e-4038fd5f0070"
+}

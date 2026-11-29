@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kayla",
+  "lastName": "Johnson",
+  "phone": "0516918054",
+  "email": null,
+  "address": "1242 Kayla Common Suite 483, Bellland, IA 71996",
+  "description": "Month method statement.",
+  "id": "002b1509-0e1d-40e1-8f8c-65cf588136a3"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

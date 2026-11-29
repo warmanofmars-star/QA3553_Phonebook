@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "58c10d47-659a-4aef-8c81-84cb9acdcf1c",
+      "name": "Natasha",
+      "lastName": "Reyes",
+      "email": "user_329f89fa2e@example.com",
+      "phone": "0544213762",
+      "address": "40115 Vazquez Radial, West Brentton, NC 57920",
+      "description": "Claim build summer fire head."
+    }
+  ]
+}

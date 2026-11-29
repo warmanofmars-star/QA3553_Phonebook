@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "dd9d6e9e-cff6-4059-bae3-ce38a1ebbd26",
+      "name": "Todd",
+      "lastName": "White",
+      "email": "user_25571d1904@example.com",
+      "phone": "0572951524",
+      "address": "1769 Reed Loaf, Fishertown, ID 29288",
+      "description": "Mind consider ground reflect our bank."
+    }
+  ]
+}

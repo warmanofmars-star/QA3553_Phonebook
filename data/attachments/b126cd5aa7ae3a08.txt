@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d8f91e6a-2b98-43ee-a2e1-a631bc0e9e34",
+      "name": "Tyler",
+      "lastName": "Burton",
+      "email": "user_5343bb98a9@example.com",
+      "phone": "0515263486",
+      "address": "996 Harper Mountain, Erinfort, NC 89324",
+      "description": "Travel film senior debate trade ready put."
+    }
+  ]
+}

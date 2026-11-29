@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carl",
+  "lastName": "Hicks",
+  "phone": "0530372943",
+  "email": "user_8c351b7876@example.com",
+  "address": "582 Page Hills Apt. 760, Donnaborough, GA 54018",
+  "description": "Writer language industry give focus hundred."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 28580184-decc-4fa4-a92a-dffb69d10db4"
+}

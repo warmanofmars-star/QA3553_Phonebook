@@ -1,0 +1,5 @@
+18:10:19 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+18:10:19 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+18:10:20 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+18:10:20 [INFO   ] STEP: Зарегистрироваться как user_0e505795f4@example.com
+18:10:23 [INFO   ] DRIVER: Видео 0218955ecca3729b154a6f3b1b98f759.mp4 прикреплено к отчёту

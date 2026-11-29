@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f935d351-4e10-401a-af9e-dbad0740f410",
+      "name": "Alex",
+      "lastName": "Daniels",
+      "email": "user_0beeb90f30@example.com",
+      "phone": "0521278482",
+      "address": "Unit 5977 Box 4905, DPO AP 36220",
+      "description": "Reveal growth drop over seat."
+    }
+  ]
+}

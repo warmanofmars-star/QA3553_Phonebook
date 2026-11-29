@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+{
+  "name": "Monique",
+  "lastName": "Henry",
+  "phone": "0523437723",
+  "email": "user_e353342732@example.com",
+  "address": "1897 Kennedy Divide Apt. 170, Michaelbury, WI 58215",
+  "description": "Hospital customer general another."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c3d755ae-1384-437a-8c19-a85f56082e8a"
+}

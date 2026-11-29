@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "56182cab-a7a6-4559-8d26-eb056a5ea259",
+      "name": "Christopher",
+      "lastName": "Sanders",
+      "email": "user_7f94930cf4@example.com",
+      "phone": "0539154988",
+      "address": "44207 Jacob Crossing, New Katherine, HI 93931",
+      "description": "Perhaps enjoy of."
+    }
+  ]
+}

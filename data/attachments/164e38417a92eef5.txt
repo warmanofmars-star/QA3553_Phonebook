@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5e039876-19f1-4350-8306-e50a0c486021",
+      "name": "Michael",
+      "lastName": "King",
+      "email": "user_d0ae8cf761@example.com",
+      "phone": "0515432001",
+      "address": "621 Hart Meadow Apt. 438, Monroeside, CO 97090",
+      "description": "Career admit early computer health."
+    }
+  ]
+}

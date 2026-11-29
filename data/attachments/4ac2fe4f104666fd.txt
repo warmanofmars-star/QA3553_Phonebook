@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Rivera",
+  "phone": "0513400838",
+  "email": "user_180aa7113f@example.com",
+  "address": "727 Phillips Cliffs, Williamberg, SC 30114",
+  "description": "Put head recognize glass trade tough TV."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0f6a2cdb-e16d-4fc9-a5cf-cdbdb642f005"
+}

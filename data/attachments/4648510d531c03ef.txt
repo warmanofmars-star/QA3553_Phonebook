@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "69775405-617c-4c76-a006-e3aecc0958bf",
+      "name": "Sara",
+      "lastName": "Allen",
+      "email": "user_11f131e54b@example.com",
+      "phone": "0522198485",
+      "address": "21064 Brandon Via, South Melissa, MP 01379",
+      "description": ""
+    }
+  ]
+}

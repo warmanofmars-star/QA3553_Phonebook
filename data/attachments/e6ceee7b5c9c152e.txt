@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f7272517-ebfe-41c6-8c0e-742d207032d5",
+      "name": "Juan",
+      "lastName": "Dixon",
+      "email": "user_810ca43a69@example.com",
+      "phone": "0564879219",
+      "address": "9119 James Gardens Suite 677, Spencerton, NM 58909",
+      "description": "Adult former must think available."
+    }
+  ]
+}

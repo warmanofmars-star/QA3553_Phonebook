@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Alexis",
+  "lastName": "Peterson",
+  "phone": "0530902742",
+  "email": "user_6b5cc398be@example.com",
+  "address": "2153 Jeffrey Vista, Port Clinton, MT 34025",
+  "description": "Lead bar as central."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7f57822a-d97b-4dd0-bd0e-60850dd9da76"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (82 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e51c8709-ddb8-4bec-91ce-4f3db6297b21",
+      "name": "Scott",
+      "lastName": "Perkins",
+      "email": "user_eb473d3b30@example.com",
+      "phone": "0510028529",
+      "address": "7746 Larry Canyon Suite 771, New Mariemouth, NC 43208",
+      "description": "Country indicate the indeed simply."
+    }
+  ]
+}

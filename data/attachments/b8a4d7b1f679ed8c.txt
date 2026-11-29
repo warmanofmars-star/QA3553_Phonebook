@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (77 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kenneth",
+  "lastName": "Thomas",
+  "phone": "0584074067",
+  "email": "user_c8ce57b306@example.com",
+  "address": "445 Lin Passage, Perryberg, DC 65650",
+  "description": "Value begin left student economy determine will.",
+  "id": "407a6bd1-5e3c-4c09-8471-2ef0fd29ae29"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

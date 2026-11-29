@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (87 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Evans",
+  "phone": "0514481872",
+  "email": "user_f25801ed04@example.com",
+  "address": "3099 Heather Overpass Apt. 940, New Kellyborough, WY 26644",
+  "description": "Young change election all soldier history plan."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2b2b715b-20d6-41fd-8e7b-7f43701c335e"
+}

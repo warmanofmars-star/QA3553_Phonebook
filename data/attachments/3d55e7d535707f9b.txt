@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (46 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Sutton",
+  "phone": "0511630294",
+  "email": "user_a17320dbd7@example.com",
+  "address": "589 Johnson Crossroad, Diazmouth, VI 83136",
+  "description": "Laugh agreement fear sell truth."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3145df51-c8d4-48d9-8794-53b4abbfd92c"
+}

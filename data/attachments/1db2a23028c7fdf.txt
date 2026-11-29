@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Webster",
+  "phone": "0528894334",
+  "email": "user_5945d2edf5@example.com",
+  "address": "83545 Stone Springs Apt. 666, South Stevenbury, OH 90477",
+  "description": "Rule floor wide foot newspaper."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cfcbc57b-2b95-42aa-9fac-d22471a22cad"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amber",
+  "lastName": "Li",
+  "phone": "0527375172",
+  "email": "user_96714d3b5d@example.com",
+  "address": "78461 Taylor Rue, West Susan, SC 11232",
+  "description": "Item behind southern suffer environmental structure also debate."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ca0c84be-61b0-43e9-8894-288c778255ee"
+}

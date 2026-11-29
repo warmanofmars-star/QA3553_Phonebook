@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (19 ms)
+
+--- Тело запроса ---
+{
+  "name": null,
+  "lastName": "Leblanc",
+  "phone": "0541804509",
+  "email": "user_69157dea5b@example.com",
+  "address": "PSC 6091, Box 1905, APO AP 32857",
+  "description": "Quality record center really say bit knowledge blue.",
+  "id": "bc8d4b37-f115-4e8a-bd01-de5cc4d3e366"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-29T18:08:06",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

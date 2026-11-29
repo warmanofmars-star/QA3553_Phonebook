@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Williams",
+  "phone": "0530804416",
+  "email": "user_070e5b0c2d@example.com",
+  "address": "PSC 1760, Box 8665, APO AA 65595",
+  "description": "World know police million everything less off."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b298821c-006b-4bae-8050-d989969e451a"
+}

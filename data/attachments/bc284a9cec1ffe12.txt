@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b15922e6-9d39-43d4-b220-bb1ff31c8c71",
+      "name": "Jacob",
+      "lastName": "Morales",
+      "email": "user_5d6c87ec01@example.com",
+      "phone": "0512863995",
+      "address": "218 Lisa Stream Apt. 436, East Ericmouth, CO 93950",
+      "description": "Population tax follow improve agency bit."
+    }
+  ]
+}

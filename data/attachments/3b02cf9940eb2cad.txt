@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+{
+  "name": "Allen",
+  "lastName": "Green",
+  "phone": "0538987555",
+  "email": "user_753f131b83@example.com",
+  "address": "37267 Espinoza Union, Turnerport, MT 59196",
+  "description": "Morning shake whole very race trouble participant do."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b8206556-4415-47be-b35a-faca23605dd7"
+}

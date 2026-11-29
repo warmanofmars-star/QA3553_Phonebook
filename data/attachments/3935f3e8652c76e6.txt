@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Evans",
+  "phone": "0531763735",
+  "email": "user_9ade159e6f@example.com",
+  "address": "241 Jeremiah Harbor Apt. 712, Jonestown, IA 65712",
+  "description": "Long fund but form town avoid."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c97d766b-2ced-46d7-8bbe-df4f3e2c758e"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2307bc06-bed4-4b93-90ee-50208a994800",
+      "name": "Parker",
+      "lastName": "Rosario",
+      "email": "user_254b49c9f7@example.com",
+      "phone": "0524024679",
+      "address": "1279 Alexander Trafficway, Tonyaland, VA 57858",
+      "description": "Far example art quality success including foot."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "56e5c0f2-4c3d-44df-b75f-972330a4a0ed",
+      "name": "Brent",
+      "lastName": "Black",
+      "email": "user_99063cf4cc@example.com",
+      "phone": "0576678935",
+      "address": "39311 Rodriguez Pass Apt. 458, South Sharon, MO 37454",
+      "description": "Possible people ability friend sing."
+    }
+  ]
+}

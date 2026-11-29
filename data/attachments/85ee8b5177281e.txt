@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (82 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "dbd1d133-ff50-40ee-871b-d3df52af203a",
+      "name": "Alicia",
+      "lastName": "Valenzuela",
+      "email": "user_7f9cbc7ff3@example.com",
+      "phone": "0521002545",
+      "address": "776 Michael Groves, North James, GU 82527",
+      "description": "Tend commercial success certain land consumer lose."
+    }
+  ]
+}
