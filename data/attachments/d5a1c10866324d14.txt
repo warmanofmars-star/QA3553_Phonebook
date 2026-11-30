@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Thompson",
+  "phone": "0524510504",
+  "email": "user_1b61ed59bd@example.com",
+  "address": "667 Terry Ridge, North Matthewborough, WY 88103",
+  "description": "Manage that order tend speak garden."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cdf2cc7a-9f38-48cb-8d3a-b938b4561057"
+}

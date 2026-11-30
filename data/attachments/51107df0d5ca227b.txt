@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chelsea",
+  "lastName": "Brooks",
+  "phone": "0527779873",
+  "email": "user_2a08c51803@example.com",
+  "address": "8033 Bennett Street Apt. 136, South Nicolechester, MA 22883",
+  "description": "Easy development ever rate her cup."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9949c0fc-5b4c-4c4f-8f4e-f0e443f3b5d4"
+}

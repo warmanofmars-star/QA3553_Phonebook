@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "490a959b-bda5-4ce9-b9f3-1d39c929c075",
+      "name": "Alexandria",
+      "lastName": "Madden",
+      "email": "user_15e3dd0767@example.com",
+      "phone": "0525303869",
+      "address": "2355 Mann Vista Apt. 489, New Nicholasside, GA 01720",
+      "description": "Number benefit next but along bit outside fear."
+    },
+    {
+      "id": "f02f5257-7cba-4c55-93f3-a317d3087a36",
+      "name": "Steven",
+      "lastName": "Mcintosh",
+      "email": "user_8dd3519e84@example.com",
+      "phone": "0514602327",
+      "address": "PSC 7086, Box 6155, APO AE 52563",
+      "description": "Ball measure party history indicate woman become."
+    }
+  ]
+}

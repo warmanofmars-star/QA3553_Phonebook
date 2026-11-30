@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "58cfe8c2-46cc-4785-9459-71567f9d21fc",
+      "name": "Kyle",
+      "lastName": "Glenn",
+      "email": "user_200fa9fc8f@example.com",
+      "phone": "0515834708",
+      "address": "6792 Holly Mountain, Sharpport, NV 34260",
+      "description": "Risk month job foreign."
+    }
+  ]
+}

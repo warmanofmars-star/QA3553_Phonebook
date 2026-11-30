@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ac9b6c7b-96c8-4865-b7c8-d6880b702a15",
+      "name": "Jordan",
+      "lastName": "Lopez",
+      "email": "user_0578d7946e@example.com",
+      "phone": "0513343454",
+      "address": "301 Richard Islands Apt. 406, South Carolhaven, WA 02995",
+      "description": "On water both forward."
+    }
+  ]
+}

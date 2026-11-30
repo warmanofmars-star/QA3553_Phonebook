@@ -1,0 +1,14 @@
+DELETE https://contactapp-telran-backend.herokuapp.com/v1/contacts/7273df40-2175-4251-8486-c17c9635ad7f
+Статус: 400 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:39",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: 7273df40-2175-4251-8486-c17c9635ad7f not found in your contacts!",
+  "path": "/v1/contacts/7273df40-2175-4251-8486-c17c9635ad7f"
+}

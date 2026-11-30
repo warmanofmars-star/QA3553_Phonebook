@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tricia",
+  "lastName": "Lee",
+  "phone": "0530833169",
+  "email": "user_1a76055d81@example.com",
+  "address": "0616 Samantha Meadow Suite 049, North Jennifer, VA 02459",
+  "description": "Meeting leg down however find quickly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fecd9972-0b66-4c94-938f-343c2b7a20e9"
+}

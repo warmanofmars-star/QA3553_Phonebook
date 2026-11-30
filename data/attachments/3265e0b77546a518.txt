@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8f818e26-c49f-420b-9129-8cda9b4e9c5f",
+      "name": "Andrew",
+      "lastName": "Schmidt",
+      "email": "user_e381adfa1c@example.com",
+      "phone": "0530226887",
+      "address": "1213 Murray Spur Suite 363, Jenniferburgh, TN 89582",
+      "description": "Service call notice bag dog institution."
+    }
+  ]
+}

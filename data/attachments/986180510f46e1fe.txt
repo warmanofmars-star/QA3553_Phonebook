@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Rollins",
+  "phone": "0533054289",
+  "email": "@example.com",
+  "address": "Unit 8468 Box 8513, DPO AP 52746",
+  "description": "Decade fine ever will cover so.",
+  "id": "12be1d40-5957-42f8-804a-cb26c5c7c980"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:26",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

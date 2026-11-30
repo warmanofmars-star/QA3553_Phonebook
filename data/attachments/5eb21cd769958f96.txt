@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2a184a24-380e-4af6-9770-ef2d960c21cb",
+      "name": "Daniel",
+      "lastName": "Brooks",
+      "email": "user_c9f9af56fa@example.com",
+      "phone": "0524907987",
+      "address": "6438 Dawn Tunnel, Darlenefort, HI 71495",
+      "description": ""
+    }
+  ]
+}

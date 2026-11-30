@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christina",
+  "lastName": "Oneal",
+  "phone": "0526592080",
+  "email": "user_dff63b613d@example.com",
+  "address": "USNV Stephenson, FPO AP 41985",
+  "description": "Understand arm protect chance stand."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7a2138f6-b33f-4190-a820-a58d8d7d85bd"
+}

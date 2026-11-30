@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Devin",
+  "lastName": "Thompson",
+  "phone": "0523289634",
+  "email": "user_372d0923b4@example.com",
+  "address": "58448 Perez Fords Suite 822, New Jasonburgh, PR 41406",
+  "description": "Administration rather work support."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: db24a1fd-462c-423b-b3ab-e6b1dc48313b"
+}

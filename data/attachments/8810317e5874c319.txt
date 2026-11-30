@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "95411500-22ba-4e78-a7fd-5ba91c73f4a8",
+      "name": "Mary",
+      "lastName": "Martinez",
+      "email": "user_588686613b@example.com",
+      "phone": "0522109977",
+      "address": "8124 Coleman Junction Apt. 117, New Reneemouth, PR 17585",
+      "description": "Interest well evidence involve."
+    }
+  ]
+}

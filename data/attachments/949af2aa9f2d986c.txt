@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "   ",
+  "lastName": "Saunders",
+  "phone": "0519038452",
+  "email": "user_dba26aaf4c@example.com",
+  "address": "9371 Andrew Well, Annashire, SD 71474",
+  "description": "Born author it support."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:19",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

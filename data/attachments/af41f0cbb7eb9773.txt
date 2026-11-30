@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "758f6a88-6ee1-4f5b-b722-70af7e61340d",
+      "name": "Richard",
+      "lastName": "Martinez",
+      "email": "user_45e842c4d4@example.com",
+      "phone": "0532252090",
+      "address": "7599 Lindsey Loaf, Port Mariaburgh, IA 90798",
+      "description": "Old could describe same wish most firm culture."
+    }
+  ]
+}

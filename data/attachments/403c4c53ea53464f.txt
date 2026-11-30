@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Daugherty",
+  "phone": "0519944060",
+  "email": "user_2cd71cbc95@example.com",
+  "address": "93483 Mckinney Squares Apt. 712, West Lisamouth, CT 96274",
+  "description": "Prove financial nearly Republican almost inside future."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 97569024-601a-4869-b26b-ba7b1cf21cc1"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carol",
+  "lastName": "Bennett",
+  "phone": "0527615417",
+  "email": "user_148c9a73c7@example.com",
+  "address": "50736 Caroline Land, Deniseville, CA 86230",
+  "description": "Feel pattern born among say happen already common."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cee1e08b-f09e-49d9-9676-320cef7ef460"
+}

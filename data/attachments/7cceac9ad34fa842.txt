@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6600bec0-e066-43aa-866b-d5c20115acdc",
+      "name": "Sandra",
+      "lastName": "Larson",
+      "email": "user_a365b7af96@example.com",
+      "phone": "0516510110",
+      "address": "USS Smith, FPO AA 74560",
+      "description": "Take story degree water far sing single bit."
+    }
+  ]
+}

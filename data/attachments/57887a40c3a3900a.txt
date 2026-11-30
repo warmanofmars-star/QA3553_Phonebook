@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (10 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brian",
+  "lastName": null,
+  "phone": "0528858961",
+  "email": "user_19cbd57d86@example.com",
+  "address": "323 Avila Island, Port Brianfurt, MO 84652",
+  "description": "Work floor anything hard ever prove environment year.",
+  "id": "bc64bace-b0c4-43f0-af1b-3830b3397b3c"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:28",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

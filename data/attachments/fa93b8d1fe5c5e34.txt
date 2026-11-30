@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+{
+  "name": "Charles",
+  "lastName": "George",
+  "phone": "0525900291",
+  "email": "user_87fdd037b4@example.com",
+  "address": "396 Wilson Village Apt. 336, Charleston, CT 94630",
+  "description": "Fill father determine billion tree necessary century."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: efd642a1-712d-4deb-8966-001c85dc4213"
+}

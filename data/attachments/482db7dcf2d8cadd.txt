@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a666ea1b-d98d-43c2-8e96-ee1b545559b3",
+      "name": "Jeffrey",
+      "lastName": "Wheeler",
+      "email": "user_38acc627d8@example.com",
+      "phone": "0532554213",
+      "address": "813 Maria Overpass Suite 362, New Chad, NH 79965",
+      "description": "!@#$%^&*()_+-=12345"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eric",
+  "lastName": "Cruz",
+  "phone": "0526848089",
+  "email": "user_0c7678deb7@example.com",
+  "address": "7084 Scott Meadow, Port Charles, PR 63974",
+  "description": "Manager meet forget effect."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d3c3d7d5-831b-4cd5-8237-9edc1cbc0dba"
+}

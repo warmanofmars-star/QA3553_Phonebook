@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mary",
+  "lastName": "Rose",
+  "phone": "0572887390",
+  "email": "user_05f60d8e5f@example.com",
+  "address": "4122 Douglas Rue, Thompsonborough, AR 28365",
+  "description": "Note green piece store."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fed709da-9fb7-44cf-a876-ad57b841d045"
+}

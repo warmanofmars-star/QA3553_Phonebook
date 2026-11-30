@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Wheeler",
+  "phone": "0532554213",
+  "email": "user_38acc627d8@example.com",
+  "address": "813 Maria Overpass Suite 362, New Chad, NH 79965",
+  "description": "!@#$%^&*()_+-=12345"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a666ea1b-d98d-43c2-8e96-ee1b545559b3"
+}

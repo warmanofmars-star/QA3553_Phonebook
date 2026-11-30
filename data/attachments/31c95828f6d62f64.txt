@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (88 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cdf2cc7a-9f38-48cb-8d3a-b938b4561057",
+      "name": "Ashley",
+      "lastName": "Thompson",
+      "email": "user_1b61ed59bd@example.com",
+      "phone": "0524510504",
+      "address": "667 Terry Ridge, North Matthewborough, WY 88103",
+      "description": "Manage that order tend speak garden."
+    }
+  ]
+}

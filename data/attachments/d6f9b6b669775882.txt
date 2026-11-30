@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "84dfc71a-f03a-4bfe-ae8c-86081e1cacdd",
+      "name": "Alexa",
+      "lastName": "Edwards",
+      "email": "user_0d85f1658c@example.com",
+      "phone": "0518513250",
+      "address": "694 Kimberly Groves Apt. 768, South Anthonyshire, CA 56661",
+      "description": "Be house wall nature he show."
+    }
+  ]
+}

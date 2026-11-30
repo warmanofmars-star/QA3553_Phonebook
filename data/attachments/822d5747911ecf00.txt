@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melissa",
+  "lastName": "Morrow",
+  "phone": "0518300061",
+  "email": "user_1a04907601@example.com",
+  "address": "76569 Mcguire Course Suite 034, West Jessica, MT 24637",
+  "description": "Form girl know there right current benefit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 12307e43-597b-429c-8f46-3068540d8a44"
+}

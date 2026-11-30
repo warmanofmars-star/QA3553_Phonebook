@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (69 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "65014aa7-9790-441d-9cb4-8d0ee5abf314",
+      "name": "Kristin",
+      "lastName": "Gallagher",
+      "email": "user_c9ae7c4a50@example.com",
+      "phone": "0589721674",
+      "address": "7883 Church Green, New Jennifer, MP 77913",
+      "description": "Would record money nothing listen in sometimes."
+    },
+    {
+      "id": "6736696c-b1b0-4d34-9546-322f0cd7952c",
+      "name": "Walter",
+      "lastName": "Carrillo",
+      "email": "user_4f6db146f6@example.com",
+      "phone": "0510182725",
+      "address": "83769 Tracy Way, Berryton, NH 70142",
+      "description": "Fire decision interest."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebecca",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0564940443",
+  "email": "user_f77814ac01@example.com",
+  "address": "8598 Christine Fords Suite 369, Victorborough, PA 86994",
+  "description": "Service prevent direction glass traditional serve memory.",
+  "id": "5d4140cc-e2d8-4693-9159-cd83c6ed646b"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

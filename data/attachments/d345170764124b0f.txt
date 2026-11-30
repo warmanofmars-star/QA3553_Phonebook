@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5ad564a5-da7c-40d8-bb00-62cdc70f8394",
+      "name": "Gavin",
+      "lastName": "Rose",
+      "email": "user_51593ced93@example.com",
+      "phone": "0512684280",
+      "address": "7187 Clark Greens Suite 298, New Roberthaven, MT 19150",
+      "description": "Wear power of tough draw require shake."
+    }
+  ]
+}

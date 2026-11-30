@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ryan",
+  "lastName": "Garcia",
+  "phone": "0582138753",
+  "email": "user_b289b1f904@example.com",
+  "address": "834 Howe Port, West Stevenfort, AS 97274",
+  "description": "Seek way daughter get."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bdf9248c-6a63-42a0-8e8c-834e2b256f5d"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cee8392c-a5a5-45ad-80be-267ce9f1c39b",
+      "name": "Kelly",
+      "lastName": "Williamson",
+      "email": "user_bc6ccb2a1f@example.com",
+      "phone": "0517054379",
+      "address": "78564 Garcia Lights, Timothyburgh, MI 77111",
+      "description": "Election child together evening although stop option much."
+    },
+    {
+      "id": "f81610a1-8220-4c8d-b2bd-b215372d6af6",
+      "name": "David",
+      "lastName": "Miller",
+      "email": "user_324a80e350@example.com",
+      "phone": "0527685974",
+      "address": "6727 Greer Fords Apt. 146, Port Lisa, TX 52894",
+      "description": "Few create choice full son hit partner play."
+    }
+  ]
+}

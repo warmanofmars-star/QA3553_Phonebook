@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5bd320c1-e96a-4b9e-b844-1bced814aceb",
+      "name": "Janice",
+      "lastName": "Walsh",
+      "email": "user_da61832299@example.com",
+      "phone": "0517080924",
+      "address": "078 Harrison Island, North Debra, CO 86332",
+      "description": "Could his few citizen sort."
+    }
+  ]
+}

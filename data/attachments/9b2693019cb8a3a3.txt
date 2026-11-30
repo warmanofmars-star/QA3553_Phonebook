@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gail",
+  "lastName": "Willis",
+  "phone": "0521922819",
+  "email": "user_a9840879cd@example.com",
+  "address": "PSC 9070, Box 5212, APO AE 78029",
+  "description": "Green bar administration star position vote painting."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 48e15d1c-85dc-44ef-831c-2a2bad493599"
+}

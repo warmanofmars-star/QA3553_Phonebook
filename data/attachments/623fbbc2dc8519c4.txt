@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Camacho",
+  "phone": "0525973406",
+  "email": "user_5e3379684f@example.com",
+  "address": "2116 Swanson Meadow, Tylerhaven, PA 18066",
+  "description": "Person million wide buy necessary outside either."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cf1fb83a-6285-462d-b974-60a50eb449cc"
+}

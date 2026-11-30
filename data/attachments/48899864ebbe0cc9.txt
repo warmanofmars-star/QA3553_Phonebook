@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (88 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jenny",
+  "lastName": "Orozco",
+  "phone": "0518499086",
+  "email": "user_9f2d31feb4@example.com",
+  "address": "99177 Miller Cape, East Haley, PA 82417",
+  "description": "Night treatment computer offer west run town receive."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 08da09c6-b169-4f17-b059-c50c5c526588"
+}

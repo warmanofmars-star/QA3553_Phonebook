@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Edward",
+  "lastName": "Reyes",
+  "phone": "0526771350",
+  "email": "user_9aad02f058@example.com",
+  "address": "870 Rose Spurs, Port Nicole, SD 66066",
+  "description": "Seek whose century politics right."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f5f549e8-660b-4d11-9506-6a2f2d3eb80f"
+}

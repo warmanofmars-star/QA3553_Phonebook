@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (118 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lucas",
+  "lastName": "Gregory",
+  "phone": "0511179868",
+  "email": "user_cc7d488d99@example.com",
+  "address": "067 Rebecca Lodge, New Justin, WV 19723",
+  "description": "Source she national with behavior."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b4171c88-262d-4e9b-adca-0b2dc6339e79"
+}

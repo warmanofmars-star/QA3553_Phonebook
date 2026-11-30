@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+{
+  "name": "Julian",
+  "lastName": "James",
+  "phone": "0525378652",
+  "email": "user_02fe121edb@example.com",
+  "address": "721 Jacqueline Land Suite 156, Ortizbury, ID 53616",
+  "description": "Many pattern work join state then ready."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 23a717d6-bb51-444e-aeef-b677c68605e0"
+}

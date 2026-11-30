@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0965edd2-5bb2-4ecb-8a26-880bc59f758f",
+      "name": "Teresa",
+      "lastName": "Miller",
+      "email": "user_9d4803937f@example.com",
+      "phone": "0526584827",
+      "address": "3964 Christopher Land, South Michaelbury, AL 71838",
+      "description": "Return appear even answer."
+    },
+    {
+      "id": "bdf9248c-6a63-42a0-8e8c-834e2b256f5d",
+      "name": "Ryan",
+      "lastName": "Garcia",
+      "email": "user_b289b1f904@example.com",
+      "phone": "0582138753",
+      "address": "834 Howe Port, West Stevenfort, AS 97274",
+      "description": "Seek way daughter get."
+    }
+  ]
+}

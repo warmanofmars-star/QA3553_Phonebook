@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "   ",
+  "lastName": "Washington",
+  "phone": "0538996278",
+  "email": "user_77f14e59b4@example.com",
+  "address": "7789 Reed Station Suite 958, South Robertstad, ND 51220",
+  "description": "From positive newspaper at most.",
+  "id": "09b46e71-cea8-4150-ab9f-fa20e5b22850"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:25",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

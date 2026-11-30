@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d0ec8f90-2ebe-48f5-9e8f-d47828a35ac4",
+      "name": "Whitney",
+      "lastName": "Young",
+      "email": "user_200f7a55bf@example.com",
+      "phone": "0569423676",
+      "address": "4129 Stephen Plains Suite 586, Port Randy, CO 67905",
+      "description": "Answer certain they."
+    }
+  ]
+}

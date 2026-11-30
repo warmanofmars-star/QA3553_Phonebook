@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "58cfe8c2-46cc-4785-9459-71567f9d21fc",
+      "name": "Kyle",
+      "lastName": "Glenn",
+      "email": "user_200fa9fc8f@example.com",
+      "phone": "0515834708",
+      "address": "6792 Holly Mountain, Sharpport, NV 34260",
+      "description": "Risk month job foreign."
+    },
+    {
+      "id": "6aedfa60-f4fd-40b2-8cbe-c667d1bf1104",
+      "name": "Beth",
+      "lastName": "Petty",
+      "email": "user_d38a1af775@example.com",
+      "phone": "0510124205",
+      "address": "908 Maurice Light, Ellenfort, NH 30844",
+      "description": "Herself southern happen let."
+    },
+    {
+      "id": "a30fb363-9200-466a-8863-84556ef3f67f",
+      "name": "Jeffrey",
+      "lastName": "Williams",
+      "email": "user_01b7a7dde3@example.com",
+      "phone": "0526166913",
+      "address": "399 Flores Villages, South Kellyton, TX 71042",
+      "description": "Investment dog civil firm get government beat."
+    }
+  ]
+}

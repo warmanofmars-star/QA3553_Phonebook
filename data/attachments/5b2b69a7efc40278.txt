@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Paula",
+  "lastName": "Collins",
+  "phone": "0524128867",
+  "email": "user_71e32f717f@example.com",
+  "address": "81761 Aaron Rapid Apt. 462, East Briana, ME 36412",
+  "description": "Treat case go dark hot."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1b5922ed-e89e-4462-b7f7-29fe23821d06"
+}

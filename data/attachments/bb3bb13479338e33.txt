@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5e31a261-e86f-44f3-b0d4-811aec459984",
+      "name": "James",
+      "lastName": "Abbott",
+      "email": "user_ad625d303d@example.com",
+      "phone": "0549870258",
+      "address": "6891 Clayton Place Suite 941, Paulview, MP 60244",
+      "description": "Beautiful choose activity firm establish claim mind simple."
+    },
+    {
+      "id": "689b02a8-10aa-4b4b-94ad-c525ee3024ac",
+      "name": "Antonio",
+      "lastName": "Bennett",
+      "email": "user_c3462ab184@example.com",
+      "phone": "0549870258",
+      "address": "465 Charles Inlet Suite 857, Griffithburgh, AK 53605",
+      "description": "My above music."
+    }
+  ]
+}

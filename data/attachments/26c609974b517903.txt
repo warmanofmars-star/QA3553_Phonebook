@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Vanessa",
+  "lastName": "Schultz",
+  "phone": "0562977380",
+  "email": "user_53e9baab3a@example.com",
+  "address": "6592 Kaitlin Landing Apt. 983, North Elizabeth, VA 03667",
+  "description": "Maintain machine buy too since billion easy foot."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 47193ec3-bac3-4547-a1bc-472dd8c094ac"
+}

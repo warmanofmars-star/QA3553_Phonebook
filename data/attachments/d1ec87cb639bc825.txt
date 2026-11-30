@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Keith",
+  "lastName": "Smith",
+  "phone": "0529658018",
+  "email": "user_332b389e7a@example.com",
+  "address": "567 Sanders Street, Lake Derrick, WV 40906",
+  "description": "Question son office nearly similar last."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 43db5677-cebc-435e-90f8-98d53bd6ad7e"
+}

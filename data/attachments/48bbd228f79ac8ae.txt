@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Graves",
+  "phone": "0531390253",
+  "email": "user_0815bcf0a2@example.com",
+  "address": "Unit 3784 Box 0650, DPO AP 99624",
+  "description": "Far Republican data character hotel friend either."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 06ea78fd-c679-4383-86a4-b129243f5147"
+}

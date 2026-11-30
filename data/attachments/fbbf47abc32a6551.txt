@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Jones",
+  "phone": "0564423168",
+  "email": "user_40a948178a@example.com",
+  "address": "8417 Jones Orchard Suite 944, Joshuamouth, GA 88155",
+  "description": "Box rest although exist wife."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 122ff255-0628-422e-84d0-3b97bdd78ef1"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (87 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0359fc2d-a40e-48d6-a9bc-7bc13a9ef976",
+      "name": "Ann",
+      "lastName": "Chapman",
+      "email": "user_a8897bd744@example.com",
+      "phone": "0551755932",
+      "address": "86692 Arroyo Isle, Kathleenville, CA 81175",
+      "description": "Star product any continue together."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Taylor",
+  "lastName": "Reyes",
+  "phone": "0531087198",
+  "email": "user_ebc1f459a6@example.com",
+  "address": "28696 Mark Ridges Suite 070, Matthewshire, CO 39664",
+  "description": "Turn physical region relate."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c1d5c1a9-00c8-48e4-8b89-ce2c20902d49"
+}

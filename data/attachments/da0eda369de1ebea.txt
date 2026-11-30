@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Robles",
+  "phone": "0512482598",
+  "email": "user_987438728f@example.com",
+  "address": "38916 Saunders Brook Suite 178, Port Lisaburgh, NY 76227",
+  "description": "Interesting though board candidate particularly author."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d7c1936c-422d-4774-8405-8afd7245f7c1"
+}

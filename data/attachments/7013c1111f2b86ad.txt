@@ -1,0 +1,4 @@
+07:44:16 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+07:44:16 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+07:44:18 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+07:44:22 [INFO   ] DRIVER: Видео 0260e176-7830-489d-87cf-85616c0c3ba8.mp4 прикреплено к отчёту

@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Megan",
+  "lastName": "Mckinney",
+  "phone": "0511403634",
+  "email": "пользователь@example.com",
+  "address": "191 Willie Junction, South William, MI 58474",
+  "description": "Everything nice there he from up.",
+  "id": "036fa4bd-f0f6-46fb-b61c-45b59b83fe7d"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

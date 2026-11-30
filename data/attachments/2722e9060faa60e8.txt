@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Russell",
+  "phone": "0524846749",
+  "email": "user_5a935c085f@example.com",
+  "address": "USCGC Garza, FPO AA 65720",
+  "description": "Story lead democratic explain reach key character."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d0e5d6fd-3516-42cd-bdac-69cd61638eca"
+}

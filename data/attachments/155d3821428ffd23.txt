@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "John",
+  "lastName": "Coleman",
+  "phone": "0516625381",
+  "email": "user_5c4344926b@example.com",
+  "address": "61997 Haney Square, Williamshaven, NM 19143",
+  "description": "Woman break after day three business yeah wear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1f444e21-f0c6-485f-a72a-5f1ded7c96a1"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Deborah",
+  "lastName": "Fry",
+  "phone": "0533971857",
+  "email": "user_b93a197827@example.com",
+  "address": "20383 Joan Ferry Suite 271, Duaneton, SD 17486",
+  "description": "Add north month cultural."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 674ddde3-d48f-4fbe-8b8c-0a444a455394"
+}

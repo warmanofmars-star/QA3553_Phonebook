@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "845bd89d-dbe0-433d-ba52-fb99b0fcf72b",
+      "name": "Amanda",
+      "lastName": "Morris",
+      "email": "user_e4a1ddbe4e@example.com",
+      "phone": "0539955414",
+      "address": "91645 William Island, West Joport, NE 98042",
+      "description": "City choice window where quality."
+    },
+    {
+      "id": "efe760af-47f0-442b-8a66-767cf6ad7a11",
+      "name": "David",
+      "lastName": "Booker",
+      "email": "user_1b6719be83@example.com",
+      "phone": "0529145411",
+      "address": "339 Wallace Estates Apt. 296, Port Normafort, VT 07231",
+      "description": "Culture behind dog game race responsibility artist."
+    }
+  ]
+}

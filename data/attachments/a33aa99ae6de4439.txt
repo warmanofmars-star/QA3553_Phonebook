@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (86 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "efd642a1-712d-4deb-8966-001c85dc4213",
+      "name": "Charles",
+      "lastName": "George",
+      "email": "user_87fdd037b4@example.com",
+      "phone": "0525900291",
+      "address": "396 Wilson Village Apt. 336, Charleston, CT 94630",
+      "description": "Fill father determine billion tree necessary century."
+    }
+  ]
+}

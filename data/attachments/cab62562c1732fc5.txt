@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": null,
+  "lastName": "Barton",
+  "phone": "0520344773",
+  "email": "user_4dfe2f8b8f@example.com",
+  "address": "9800 Danielle Shoals, South Trevor, AZ 15720",
+  "description": "Their notice who election on.",
+  "id": "4bdf20fe-5285-4b9c-aa63-55d17a6caa53"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:30",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

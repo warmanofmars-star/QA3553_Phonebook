@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephen",
+  "lastName": "Jackson",
+  "phone": "0512544284",
+  "email": "пользователь@example.com",
+  "address": "096 Miller Heights Suite 343, Glovertown, LA 82325",
+  "description": "Figure I plan score."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 206de762-7e89-41ca-813f-7287826af083"
+}

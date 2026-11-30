@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Garcia",
+  "phone": "0512014438",
+  "email": null,
+  "address": "0885 Monica Estates Suite 339, South Derekfurt, ID 56556",
+  "description": "Drop official art like create."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0715b4f8-d798-4093-b397-64129c8cfa67"
+}

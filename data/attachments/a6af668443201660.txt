@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "08b6dbe3-8122-4b7b-8f2a-900ba777dcf4",
+      "name": "Leah",
+      "lastName": "Saunders",
+      "email": "user_e8e0a40471@example.com",
+      "phone": "0515515151",
+      "address": "1063 Rivera Expressway, South Leonardtown, ID 15815",
+      "description": "Investment world popular vote deep player continue."
+    },
+    {
+      "id": "3aa911b6-9f38-45f5-9bd0-8079b4cdb2e4",
+      "name": "Jeffrey",
+      "lastName": "Lopez",
+      "email": "user_e8e0a40471@example.com",
+      "phone": "0525433241",
+      "address": "0813 Wolfe Manors Suite 596, Brownberg, NM 58587",
+      "description": "Near material tend group."
+    }
+  ]
+}

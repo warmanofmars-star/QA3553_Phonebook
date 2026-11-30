@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Devin",
+  "lastName": "Thompson",
+  "phone": "0523289634",
+  "email": "user@",
+  "address": "58448 Perez Fords Suite 822, New Jasonburgh, PR 41406",
+  "description": "Administration rather work support.",
+  "id": "db24a1fd-462c-423b-b3ab-e6b1dc48313b"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:26",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

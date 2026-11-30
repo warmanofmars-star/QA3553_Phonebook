@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cindy",
+  "lastName": "Wu",
+  "phone": "0531101683",
+  "email": "user_5422cd476c@example.com",
+  "address": "60542 Jason Locks Suite 337, Lawsonburgh, MA 24860",
+  "description": "Present know collection month."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1a2e0876-b435-47b4-b602-1b7385ef0e06"
+}

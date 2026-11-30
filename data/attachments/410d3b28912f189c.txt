@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tonya",
+  "lastName": "Ho",
+  "phone": "0531960790",
+  "email": "user_ee29ab0413@example.com",
+  "address": "20656 Stephanie Valley, Lake Nicoleland, NY 86037",
+  "description": "Arm prepare various draw point."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 05533bbe-bc01-44cd-a010-067c6c3ffd65"
+}

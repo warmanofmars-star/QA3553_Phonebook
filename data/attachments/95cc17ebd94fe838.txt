@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (87 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ae9b1dd6-fddf-4b99-93e7-db6eb692742d",
+      "name": "Zachary",
+      "lastName": "Nguyen",
+      "email": "user_1bf2bb7968@example.com",
+      "phone": "0592223340",
+      "address": "57455 Drake Cliff Suite 086, Autumnfurt, NE 75366",
+      "description": "Gun who offer throw pattern summer father."
+    }
+  ]
+}

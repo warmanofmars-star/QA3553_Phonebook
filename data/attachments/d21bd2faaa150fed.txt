@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrew",
+  "lastName": "Evans",
+  "phone": "0522638130",
+  "email": "user_4254a1afcf@example.com",
+  "address": "4578 Arnold Square Suite 156, Mendeztown, DC 50079",
+  "description": "Her family drive add he travel federal here."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 792f201b-d499-4cf9-9d76-7100ffa51a37"
+}

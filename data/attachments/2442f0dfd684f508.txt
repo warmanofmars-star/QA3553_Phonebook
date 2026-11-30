@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4bdf20fe-5285-4b9c-aa63-55d17a6caa53",
+      "name": "Brian",
+      "lastName": "Barton",
+      "email": "user_4dfe2f8b8f@example.com",
+      "phone": "0520344773",
+      "address": "9800 Danielle Shoals, South Trevor, AZ 15720",
+      "description": "Their notice who election on."
+    }
+  ]
+}

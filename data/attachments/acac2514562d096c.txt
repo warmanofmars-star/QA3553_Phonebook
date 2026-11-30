@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Angela",
+  "lastName": "Gillespie",
+  "phone": "0575509936",
+  "email": "user_0eb394f74c@example.com",
+  "address": "08696 Harmon Fall, Mackenziefort, LA 56321",
+  "description": "Point small true situation trouble."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5fcd3c51-ac36-49f5-b70d-0f4d4a81da6b"
+}

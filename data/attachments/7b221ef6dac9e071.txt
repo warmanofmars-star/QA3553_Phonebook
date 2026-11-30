@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "06de154d-26a6-478b-8b89-cd708d8117d4",
+      "name": "David",
+      "lastName": "Murillo",
+      "email": "user_edea09c895@example.com",
+      "phone": "0519110219",
+      "address": "12577 Cuevas Lodge, Port Breannafurt, DE 74277",
+      "description": "Knowledge physical set beautiful family four factor."
+    }
+  ]
+}

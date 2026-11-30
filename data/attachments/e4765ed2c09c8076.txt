@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Lopez",
+  "phone": "0525433241",
+  "email": "user_e8e0a40471@example.com",
+  "address": "0813 Wolfe Manors Suite 596, Brownberg, NM 58587",
+  "description": "Near material tend group."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3aa911b6-9f38-45f5-9bd0-8079b4cdb2e4"
+}

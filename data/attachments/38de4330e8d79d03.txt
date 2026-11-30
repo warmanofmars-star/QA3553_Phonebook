@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (89 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "Watkins",
+  "phone": "0514550415",
+  "email": "user_95882e491f@example.com",
+  "address": "88935 Jackie Glen Apt. 429, South Richard, IA 59977",
+  "description": "Black social cold through return range nearly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5c2d5710-1a45-4872-9228-b06d38ee4c1b"
+}

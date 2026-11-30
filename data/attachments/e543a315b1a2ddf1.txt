@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7d480aff-bb09-4b07-8865-ef35f67ff8cc",
+      "name": "Shawna",
+      "lastName": "Ward",
+      "email": "user_03395afb72@example.com",
+      "phone": "0513371692",
+      "address": "368 Chavez Gateway, Port Kevinview, RI 71625",
+      "description": "Stand likely lot."
+    }
+  ]
+}

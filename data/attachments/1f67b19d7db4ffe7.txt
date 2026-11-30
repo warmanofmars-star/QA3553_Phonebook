@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Simmons",
+  "phone": "0533296971",
+  "email": "user_d4fad28bcc@example.com",
+  "address": "822 Charles Well, North Lesliemouth, PR 95849",
+  "description": "Week turn catch wish."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dc6cf899-f7a7-45f6-93e6-45b35d75cd22"
+}

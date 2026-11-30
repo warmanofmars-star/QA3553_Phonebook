@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jacqueline",
+  "lastName": "Fox",
+  "phone": "0535226624",
+  "email": "user_82f647615a@example.com",
+  "address": "081 Hill Roads Apt. 823, West Michelleburgh, RI 60735",
+  "description": "Produce friend right owner."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cd5195e9-0a76-4ae1-9e41-34ca67fa1ba1"
+}

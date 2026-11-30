@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a3e5691e-4a09-42d8-b126-80933c9bbde3",
+      "name": "Trevor",
+      "lastName": "Garcia",
+      "email": "user_97567ec419@example.com",
+      "phone": "0531576664",
+      "address": "051 Holmes Loop Apt. 856, Port Willieborough, WY 87551",
+      "description": "Vote building scientist anyone."
+    }
+  ]
+}

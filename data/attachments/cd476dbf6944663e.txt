@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Adam",
+  "lastName": "Jacobs",
+  "phone": "0541319275",
+  "email": "user_cc1f7677a6@example.com",
+  "address": "1187 Anthony Pines, West Amandaton, RI 90166",
+  "description": "At open house sell decide."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1c0320c6-501f-42cc-b1fe-1cfe124247d7"
+}

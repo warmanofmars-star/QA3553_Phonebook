@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5db53ea2-e94c-4b2f-b814-03eca79385de",
+      "name": "James",
+      "lastName": "Nelson",
+      "email": null,
+      "phone": "0562707792",
+      "address": "27596 Jenkins Squares, West Wayneborough, MI 61931",
+      "description": "Start Mrs herself."
+    }
+  ]
+}

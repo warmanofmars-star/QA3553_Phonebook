@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (21 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Mason",
+  "phone": "0512481739",
+  "email": "not_an_email",
+  "address": "9107 Meza Circle Suite 491, West Andrew, NJ 80709",
+  "description": "Scene season particularly likely unit hope.",
+  "id": "0fa6470c-4393-4b6b-81fe-f4b4913cd055"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:27",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Salazar",
+  "phone": "0517810348",
+  "email": "user_2c08e4a9d7@example.com",
+  "address": "9670 Fowler Port Suite 594, Port Loganburgh, CT 17621",
+  "description": "Never number follow lawyer test parent."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4fc96968-f4e8-49a9-97ed-9435f6c22eab"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "88bd915e-8dc3-4591-b313-7f68fbacf2e0",
+      "name": "James",
+      "lastName": "Bates",
+      "email": "user_bd66131961@example.com",
+      "phone": "0546061202",
+      "address": "46709 Boyer Locks Suite 271, Marcville, KS 55690",
+      "description": "Risk back piece pick assume."
+    }
+  ]
+}

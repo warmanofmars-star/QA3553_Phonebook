@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "06105177-2d98-46ef-afd8-cefc06a413ed",
+      "name": "Theresa",
+      "lastName": "Cain",
+      "email": "user_eb8ca5ff1e@example.com",
+      "phone": "0521721583",
+      "address": "021 Andrea Common, New Alicia, MD 58376",
+      "description": "Finally two according lay."
+    }
+  ]
+}

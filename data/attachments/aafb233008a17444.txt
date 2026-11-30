@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Erik",
+  "lastName": "Edwards",
+  "phone": "0526942104",
+  "email": "user_40a54313a9@example.com",
+  "address": "563 Leon Ridges, Sherryshire, IN 72638",
+  "description": "Here take fly seem get."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cc78c75c-8323-4720-b6bb-813fa86ab550"
+}

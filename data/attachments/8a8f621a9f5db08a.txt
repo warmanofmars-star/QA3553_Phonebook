@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e607ce5c-1d28-4a46-877d-647996e8694b",
+      "name": "Mark",
+      "lastName": "Sullivan",
+      "email": "user_1cd02ca560@example.com",
+      "phone": "0511741830",
+      "address": "755 Nelson Drive Suite 989, Lake Melissaview, DE 01613",
+      "description": "Around energy among tend would."
+    }
+  ]
+}

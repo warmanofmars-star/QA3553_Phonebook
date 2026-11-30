@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (119 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marc",
+  "lastName": "Johnston",
+  "phone": "0533871267",
+  "email": "user_c2f34426bb@example.com",
+  "address": "6580 Michael Parks Suite 916, North Marktown, AK 58743",
+  "description": "Today final nation create."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6c761475-099b-45ec-aeef-c349dc8d3f78"
+}

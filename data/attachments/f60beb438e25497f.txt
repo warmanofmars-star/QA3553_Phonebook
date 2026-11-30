@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Danny",
+  "lastName": "Gray",
+  "phone": "0556343142",
+  "email": "user_27cc1fb947@example.com",
+  "address": "39530 Karen Island Suite 408, West Julie, SC 95405",
+  "description": "Democrat actually memory PM."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8cbaef76-d6be-481c-bce0-2944388f143c"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carolyn",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0523877100",
+  "email": "user_a0f083d649@example.com",
+  "address": "0697 John Mountain Suite 556, Sheriside, CA 97616",
+  "description": "Congress truth thing player break process."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 128c393f-986b-4009-a624-6238d0047932"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e4110fae-0f96-4f9f-bfa1-45458ab0899b",
+      "name": "Angela",
+      "lastName": "Thompson",
+      "email": "user_ba0e13df7b@example.com",
+      "phone": "0532022244",
+      "address": "8662 Horton Fords Apt. 392, New Stacy, VT 15270",
+      "description": "Grow in TV pick."
+    }
+  ]
+}

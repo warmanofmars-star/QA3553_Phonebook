@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Lewis",
+  "phone": "0568646014",
+  "email": "user_6caba208ca@example.com",
+  "address": "20127 Derek Points Apt. 365, Danielburgh, MS 61019",
+  "description": "Issue support inside."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: afdb8f1c-b336-4418-ac2b-c09a01ace741"
+}

@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "API_UPDATED_NAME",
+  "lastName": "Morris",
+  "phone": "0531112729",
+  "email": "user_e6fcf3254b@example.com",
+  "address": "PSC 6383, Box 2896, APO AE 67032",
+  "description": "This contact was updated via API",
+  "id": "77451a4c-373f-4cbf-ac1c-b26f0d0467c0"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

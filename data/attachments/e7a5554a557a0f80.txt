@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b12ff8c7-b857-4660-b4c9-e83b065ef613",
+      "name": "Charles",
+      "lastName": "Morrison",
+      "email": "user_2648a0f4dc@example.com",
+      "phone": "0522992479",
+      "address": "46854 Curtis Groves Suite 960, Finleytown, WV 32988",
+      "description": "Environment recently carry campaign show only middle."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "lastName": "Coleman",
+  "phone": "0559891002",
+  "email": "user_a7195a2cc0@example.com",
+  "address": "02587 Martin Avenue Suite 622, Kaufmanton, ID 42140",
+  "description": "Bank once attorney than common radio lawyer right.",
+  "id": "82e5f2b7-1cb0-457d-9bd5-77b460829bef"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T07:40:30",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

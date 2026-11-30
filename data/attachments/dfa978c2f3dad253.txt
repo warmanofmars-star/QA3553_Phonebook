@@ -1,0 +1,18 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+{
+  "name": "Diane",
+  "lastName": "Martin",
+  "phone": "0590649569",
+  "email": "user_fa9e9cfc55@example.com",
+  "address": "224 Kimberly Squares Apt. 497, Samuelborough, VI 07672",
+  "description": "Special majority affect out.",
+  "id": "49ae6077-337d-4fdc-acbc-1ed06eee596e"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 67f53737-b17e-4b3e-8ab8-efb69a938e60"
+}

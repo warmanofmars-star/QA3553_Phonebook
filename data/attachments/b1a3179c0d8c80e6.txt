@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lee",
+  "lastName": "Wilkinson",
+  "phone": "0522790436",
+  "email": "user_2d4950c196@example.com",
+  "address": "9773 Nathan Squares Suite 307, Port Jeanettemouth, PR 88894",
+  "description": "Article soon suddenly who reach hand."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2c0c3d0d-6845-4644-8e04-c941532ace78"
+}
