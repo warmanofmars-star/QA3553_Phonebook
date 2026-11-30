@@ -252,7 +252,9 @@ Failed tests fail the pipeline; the report is generated anyway.
 **Jenkins** ([`Jenkinsfile`](Jenkinsfile)) runs in a local Docker container
 ([`docker-compose.jenkins.yml`](docker-compose.jenkins.yml)) and is triggered by a GitHub webhook through
 an ngrok tunnel. Parameters: browser and pytest markers. Failed tests mark the build `UNSTABLE`,
-infrastructure errors mark it `FAILURE`; the Allure plugin keeps the trend history.
+infrastructure errors mark it `FAILURE`; the Allure plugin keeps the trend history. Both CI systems send the Telegram
+notification with the same script, [`ci/notify_telegram.sh`](ci/notify_telegram.sh), which reports a rejected delivery
+instead of ignoring it. How to set up this Jenkins from scratch: [`docs/jenkins.md`](docs/jenkins.md).
 
 ## Code quality
 
