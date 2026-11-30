@@ -100,7 +100,10 @@
 `docker compose down -v --remove-orphans`
 
 **Очистить диск от безымянных (dangling) слоев образов:**
-`docker image prune -f`
+`docker image prune -f` — удаляет висячие образы ВСЕХ проектов на машине, не только этого.
+
+**Только висячие образы одного compose-проекта** (метку ставит compose при сборке через buildx):
+`docker image prune -f --filter "label=com.docker.compose.project=<проект>"`
 
 ---
 

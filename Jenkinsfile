@@ -121,7 +121,11 @@ pipeline {
             // Уборка. Благодаря COMPOSE_PROJECT_NAME --remove-orphans трогает
             // только контейнеры этой сборки, но не сам Jenkins
             sh 'docker compose down -v --remove-orphans || true'
-            sh 'docker image prune -f || true'
+            // Только висячие образы своего compose-проекта: машина общая (на ней и IlCarro),
+            // а prune без фильтра удалил бы чужие. Метку com.docker.compose.project ставит
+            // compose при сборке через buildx. На containerd-хранилище висячих может не быть
+            // вовсе, но на overlay2 они остаются — фильтр оставляем как страховку.
+            sh 'docker image prune -f --filter "label=com.docker.compose.project=${COMPOSE_PROJECT_NAME}" || true'
         }
     }
 }

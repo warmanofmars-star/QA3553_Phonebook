@@ -16,7 +16,7 @@ The main CI is GitHub Actions; Jenkins shows the same suite in a second CI syste
 
 The machine is shared: the same Jenkins also has the job `IlCarro_Docker_Tests` of another project.
 That is why the compose commands of the pipeline (`up`, `down -v --remove-orphans`) are limited to this
-project's compose project `phonebook-jenkins`; the image cleanup is not yet — see
+project's compose project `phonebook-jenkins`, and so is the image cleanup — see
 [Build result and cleanup](#build-result-and-cleanup).
 
 ## Requirements
@@ -41,8 +41,9 @@ docker logs jenkins-master                              # the initial admin pass
   `restart: unless-stopped` brings it back after Docker Desktop restarts.
 - The container runs as `root` and mounts `/var/run/docker.sock` — needed to run `docker compose`
   (see the comment in `Dockerfile.jenkins` for why this is acceptable only locally).
-- The image adds the Docker CLI and the compose plugin to `jenkins/jenkins`. It has `sh` (dash) and `curl`,
-  but no Python and no `docker buildx`.
+- The image adds the Docker CLI with the compose and buildx plugins to `jenkins/jenkins`. It has `sh` (dash)
+  and `curl`, but no Python. With buildx compose builds through BuildKit, the same way as locally and in
+  GitHub Actions (without it compose falls back to the deprecated classic builder).
 
 Open `http://localhost:8080`, enter the initial password, install plugins and create the admin user.
 The instance has 2 executors (`numExecutors`).
@@ -74,6 +75,10 @@ The Allure plugin generates the report with Allure Commandline configured as a J
 
 `Jenkinsfile` does not name an installation (`allure([...])` has no `commandline` argument), so a single
 installation is enough.
+
+The console of a build shows `Using Allure CLI 3.16.0 from installation 'Allure'`: Jenkins uses Allure 3,
+while GitHub Actions uses Allure 2.46.1, so the reports of the two CI systems look different.
+The report is generated in the job workspace (`allure-report`).
 
 ## Credentials
 
@@ -148,11 +153,12 @@ after `parameters` change (and the very first build of a new job) runs with the 
 - `post { always }`: Allure report, Telegram notification, then
   `docker compose down -v --remove-orphans` — scoped to the compose project `phonebook-jenkins`
   (`COMPOSE_PROJECT_NAME`), so it never touches Jenkins itself or other projects' containers —
-  and `docker image prune -f`.
+  `docker image prune -f --filter "label=com.docker.compose.project=${COMPOSE_PROJECT_NAME}"` —
+  dangling images of this compose project only.
 
-`docker image prune -f` removes dangling images of **every** project on the machine, not only this one.
-Filtering by the compose project label would not help yet: images built by this Jenkins (compose v5.7.0,
-classic builder, no buildx in the image) carry no `com.docker.compose.project` label.
+Compose sets the `com.docker.compose.project` label when it builds through buildx, which is why the image
+has buildx. On a Docker daemon with the containerd image store a rebuild may leave no dangling images at all;
+on the classic overlay2 store it does, so the filtered prune stays as a safeguard.
 
 ## Updating Jenkins
 
