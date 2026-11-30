@@ -15,13 +15,17 @@ It is a learning setup, not a production one: see [Known limitations](../README.
 The main CI is GitHub Actions; Jenkins shows the same suite in a second CI system.
 
 The machine is shared: the same Jenkins also has the job `IlCarro_Docker_Tests` of another project.
-That is why every Docker command in the pipeline is scoped to this project's compose project.
+That is why the compose commands of the pipeline (`up`, `down -v --remove-orphans`) are limited to this
+project's compose project `phonebook-jenkins`; the image cleanup is not yet — see
+[Build result and cleanup](#build-result-and-cleanup).
 
 ## Requirements
 
 - Docker with Docker Compose (Docker Desktop on Windows).
 - ngrok account and the `ngrok` CLI — only for the GitHub webhook.
-- A Telegram bot token and chat id — optional, only for notifications.
+- A Telegram bot token and chat id — required as Jenkins credentials (see [Credentials](#credentials)).
+  If notifications are not needed, create the credentials with any values: the build will not fail,
+  and the script will print a failed-delivery warning to the build log.
 
 ## First start
 
@@ -80,7 +84,8 @@ Two **Secret text** credentials in the global store. Their IDs must match `Jenki
 | `TG_BOT_TOKEN` | Telegram bot token |
 | `TG_CHAT_ID` | Telegram chat id |
 
-Both are referenced in the `environment` block, so they must exist even if notifications are not needed.
+Both are referenced in the `environment` block, so they must exist even if notifications are not needed:
+without them the build fails at once, before any tests run.
 The message is sent by [`ci/notify_telegram.sh`](../ci/notify_telegram.sh), shared with GitHub Actions:
 it never fails the build, but a rejected delivery (expired token, wrong chat id) is printed to the build log
 as `ВНИМАНИЕ: Telegram: ...` with the HTTP code and Telegram's reason.
