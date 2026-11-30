@@ -132,7 +132,9 @@ The coverage matrix lists observations in a separate section; they do not count 
 
 - **A fresh user for every test.** The `temp_user` fixture registers a new user via API, so tests are
   isolated from each other and from any real data, and run safely in parallel (`pytest-xdist`).
-  No permanent account credentials are needed to run the suite.
+  No permanent account credentials are needed to run the suite. The backend is a shared training
+  instance, so after each test its user's contacts are deleted via API, one by one. The user itself
+  stays: the API has no endpoint for deleting users.
 - **API for preconditions and verification, UI for the action.** The `create_contact` / `created_contact`
   fixtures prepare data via API; UI tests then check the saved state via API instead of trusting what the
   page shows. This is how the tests catch the `EDIT_DESCRIPTION_BROKEN` bug: the backend stores
