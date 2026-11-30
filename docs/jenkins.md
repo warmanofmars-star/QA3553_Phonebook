@@ -16,7 +16,7 @@ The main CI is GitHub Actions; Jenkins shows the same suite in a second CI syste
 
 The machine is shared: the same Jenkins also has the job `IlCarro_Docker_Tests` of another project.
 That is why the compose commands of the pipeline (`up`, `down -v --remove-orphans`) are limited to this
-project's compose project `phonebook-jenkins`; the image cleanup is not yet — see
+project's compose project `phonebook-jenkins`, and so is the image cleanup — see
 [Build result and cleanup](#build-result-and-cleanup).
 
 ## Requirements
@@ -153,11 +153,12 @@ after `parameters` change (and the very first build of a new job) runs with the 
 - `post { always }`: Allure report, Telegram notification, then
   `docker compose down -v --remove-orphans` — scoped to the compose project `phonebook-jenkins`
   (`COMPOSE_PROJECT_NAME`), so it never touches Jenkins itself or other projects' containers —
-  and `docker image prune -f`.
+  `docker image prune -f --filter "label=com.docker.compose.project=${COMPOSE_PROJECT_NAME}"` —
+  dangling images of this compose project only.
 
-`docker image prune -f` removes dangling images of **every** project on the machine, not only this one.
-Filtering by the compose project label would not help yet: images built by this Jenkins (compose v5.7.0,
-classic builder, no buildx in the image) carry no `com.docker.compose.project` label.
+Compose sets the `com.docker.compose.project` label when it builds through buildx, which is why the image
+has buildx. On a Docker daemon with the containerd image store a rebuild may leave no dangling images at all;
+on the classic overlay2 store it does, so the filtered prune stays as a safeguard.
 
 ## Updating Jenkins
 

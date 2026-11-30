@@ -85,6 +85,10 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   (`repo: local`, `language: system`) и те же шаги job Lint. Образы `selenium/*` в `docker-compose*.yml`
   — на одном теге Grid 4 `4.x.y-<дата>` (`ci/check_selenium_images.py`: хук и шаг job Lint); мажор
   Selenium меняется вручную вместе с правилом `ignore` в `dependabot.yml`.
+- **`docker image prune` в пайплайнах — только с фильтром по метке своего compose-проекта**
+  (`--filter "label=com.docker.compose.project=<проект>"`). Почему: машина общая, без фильтра удаляются
+  висячие образы всех проектов. Метку ставит compose при сборке через buildx — без buildx её нет
+  (поэтому buildx есть в `Dockerfile.jenkins`).
 - **Уведомления в Telegram — только через `ci/notify_telegram.sh`** (GitHub Actions и Jenkins;
   вход — `TG_BOT_TOKEN`, `TG_CHAT_ID`, `TG_TEXT`). Почему: `curl ... > /dev/null || true` считает
   HTTP 401/400 успехом, и протухший токен проходил молча. Скрипт — строго POSIX sh (в Jenkins — dash,
