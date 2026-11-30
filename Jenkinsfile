@@ -109,15 +109,12 @@ pipeline {
 Статус: ${status}
 Отчёт: ${env.BUILD_URL}allure/"""
 
-                // Текст передаём через переменную окружения, а curl кодирует его сам
-                // (--data-urlencode): переводы строк, эмодзи и спецсимволы не ломают запрос.
-                // Ошибка отправки не должна ронять сборку — отсюда "|| true"
+                // Текст передаём через переменную окружения, а не вклеиваем в команду sh.
+                // Отправляет общий с GitHub Actions скрипт: сборку он не роняет, но отказ
+                // Telegram (протухший токен, неверный chat_id) печатает в лог с причиной.
+                // Вызов через `sh <файл>`: бит исполнения не нужен (репозиторий правится на Windows)
                 withEnv(["TG_TEXT=${text}"]) {
-                    sh '''
-                        curl -sS -X POST "https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage" \
-                            --data-urlencode "chat_id=${TG_CHAT_ID}" \
-                            --data-urlencode "text=${TG_TEXT}" > /dev/null || true
-                    '''
+                    sh 'sh ci/notify_telegram.sh'
                 }
             }
 
