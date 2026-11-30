@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dakota",
+  "lastName": "Mcconnell",
+  "phone": "0530927720",
+  "email": "user_7d85d44763@example.com",
+  "address": "9426 Matthew Key Suite 426, Kirbyfurt, ND 84653",
+  "description": "Collection policy various American pattern."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 29f7ff49-b81b-4dcf-9478-2337a46433e7"
+}

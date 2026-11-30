@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "58c31109-422d-47f2-9a4a-8b17c909da1a",
+      "name": "Tammy",
+      "lastName": "Taylor",
+      "email": "user_59f5b3fd01@example.com",
+      "phone": "0524420461",
+      "address": "81587 Theodore Circles Suite 001, Martinhaven, DC 24280",
+      "description": "Audience writer message."
+    },
+    {
+      "id": "7a8097b8-5941-4f87-81b2-a07050ec4a5a",
+      "name": "Jacqueline",
+      "lastName": "Davenport",
+      "email": "user_59f5b3fd01@example.com",
+      "phone": "0512343654",
+      "address": "0767 Carrie Land Apt. 952, Bentleyton, MP 45798",
+      "description": "Not knowledge beyond food base enter per."
+    }
+  ]
+}

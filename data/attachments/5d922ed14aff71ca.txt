@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Adriana",
+  "lastName": "Johnson",
+  "phone": "0511472711",
+  "email": "user_1af07429ea@example.com",
+  "address": "36060 Haynes Orchard, South Brandi, WI 53498",
+  "description": "So break score finish network."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 56c6baef-fa3b-4d0f-b654-01f6f9fc605b"
+}

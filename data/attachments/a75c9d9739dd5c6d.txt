@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amy",
+  "lastName": "Mccoy",
+  "phone": "0517992281",
+  "email": "user_88e15e8ee7@example.com",
+  "address": "69515 John Plains, Lake Ashley, LA 59484",
+  "description": "They painting well public toward."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cd13d242-e153-4c63-80e6-ec835f723bee"
+}

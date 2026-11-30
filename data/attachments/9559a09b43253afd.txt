@@ -1,0 +1,14 @@
+DELETE https://contactapp-telran-backend.herokuapp.com/v1/contacts/b818ed40-5593-4dbb-b83e-f6e6544f4e28
+Статус: 400 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:37",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: b818ed40-5593-4dbb-b83e-f6e6544f4e28 not found in your contacts!",
+  "path": "/v1/contacts/b818ed40-5593-4dbb-b83e-f6e6544f4e28"
+}

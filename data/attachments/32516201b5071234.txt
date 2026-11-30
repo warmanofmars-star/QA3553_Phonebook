@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "59fee13a-113c-4be2-8027-ef037c8b5b01",
+      "name": "Gregory",
+      "lastName": "Grimes",
+      "email": "user_adce563b14@example.com",
+      "phone": "0518263074",
+      "address": "28504 Edwin Islands, South Aaron, KY 06142",
+      "description": "Middle into administration within."
+    }
+  ]
+}

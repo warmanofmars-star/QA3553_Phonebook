@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Allison",
+  "lastName": "Watts",
+  "phone": "0544703559",
+  "email": "user_f01598e986@example.com",
+  "address": "12345",
+  "description": "Board oil develop child number tree."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6d59123b-5bc2-44ec-82d5-84ef76a41d2e"
+}

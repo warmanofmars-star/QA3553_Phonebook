@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (46 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b8679bf9-9bd7-49e3-a380-01adbc632c6a",
+      "name": "Michael",
+      "lastName": "Montoya",
+      "email": "user_6b88793415@example.com",
+      "phone": "0520488247",
+      "address": "62284 John Manors, East Johnland, MT 67001",
+      "description": "Take big author even mother artist start degree."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+15:47:28 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+15:47:28 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+15:47:30 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (201 ms)
+15:47:30 [INFO   ] API: Токен добавлен в заголовки сессии
+15:47:30 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:47:31 [INFO   ] STEP: Войти как user_b3f747041a@example.com
+15:47:32 [INFO   ] API: POST /v1/contacts -> 200 (43 ms)
+15:47:32 [INFO   ] API: GET /v1/contacts -> 200 (40 ms)
+15:47:32 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+15:47:32 [INFO   ] STEP: Открыть карточку контакта 0590514079
+15:47:33 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+15:47:33 [INFO   ] STEP: Изменить поля формы редактирования
+15:47:33 [INFO   ] STEP: Изменить поле description на 'Popular education almost.'
+15:47:38 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Popular education almost.', фактически '[object Undefined]'
+15:47:39 [INFO   ] API: GET /v1/contacts -> 200 (40 ms)
+15:47:39 [INFO   ] API: DELETE /v1/contacts/7aef6daa-c8a9-4303-921f-a30bf24a7a29 -> 200 (42 ms)
+15:47:42 [INFO   ] DRIVER: Видео 0ede7740-3fd4-41ec-b2d1-4370cb62ed55.mp4 прикреплено к отчёту

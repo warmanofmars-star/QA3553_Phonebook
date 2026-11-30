@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "21329dde-19f5-42e8-ba13-76a7a7afbd0f",
+      "name": "Krystal",
+      "lastName": "Smith",
+      "email": "user_46ba626508@example.com",
+      "phone": "0526961498",
+      "address": "442 Moore Mount Apt. 453, Josephport, WA 57863",
+      "description": "National main like including agreement education challenge."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Wesley",
+  "lastName": "Duarte",
+  "phone": "0523393302",
+  "email": "user_a02d80ce14@example.com",
+  "address": "06926 Jones Oval Suite 552, East Rachelshire, VI 52839",
+  "description": "Nice want develop."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1db291dd-a8b7-4af2-9863-462bb642b1c8"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a6e24eac-d644-4561-9154-b583db075fca",
+      "name": "Angela",
+      "lastName": "Cook",
+      "email": "user_9384a711d0@example.com",
+      "phone": "0544137840",
+      "address": "4467 Theodore Locks, Wrightburgh, NH 16652",
+      "description": "Career five pick thousand thing feeling."
+    }
+  ]
+}

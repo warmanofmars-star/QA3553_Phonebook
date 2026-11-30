@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Walter",
+  "lastName": "Washington",
+  "phone": "0526305791",
+  "email": "user_d086647bf9@example.com",
+  "address": "4733 Veronica Camp, East Evelyn, SD 94865",
+  "description": "12345"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c25f4dab-438e-4858-bede-b596b50ea188"
+}

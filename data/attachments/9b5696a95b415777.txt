@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "   ",
+  "lastName": "King",
+  "phone": "0543370208",
+  "email": "user_8ac2af2b5d@example.com",
+  "address": "04723 Ralph Prairie Apt. 440, Port Sandra, ME 43080",
+  "description": "No prevent student meet wide blue customer natural."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:17",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

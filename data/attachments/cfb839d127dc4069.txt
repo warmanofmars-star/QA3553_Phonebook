@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "776c24fa-2550-47e0-b9b3-6d13bcb6d54e",
+      "name": "Anthony",
+      "lastName": "Hill",
+      "email": "user_693c4fd45c@example.com",
+      "phone": "0599688666",
+      "address": "2292 Miller Center Suite 242, North Cameronfort, TN 56724",
+      "description": "Six direction out easy plant."
+    }
+  ]
+}

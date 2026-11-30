@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Catherine",
+  "lastName": "Wilcox",
+  "phone": "0513697521",
+  "email": "user_e10d3d9248@example.com",
+  "address": "5198 Johnson Well Suite 252, Pamelahaven, MS 06711",
+  "description": "Owner wife term low board throw current."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 450aa381-45eb-45cf-a322-d2863c77ab73"
+}

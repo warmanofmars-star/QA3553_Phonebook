@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (19 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "   ",
+  "phone": "0570310675",
+  "email": "user_a48114b4b8@example.com",
+  "address": "7514 Rachel Isle, Wilsonmouth, KS 14748",
+  "description": "Doctor home executive similar member."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:13",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

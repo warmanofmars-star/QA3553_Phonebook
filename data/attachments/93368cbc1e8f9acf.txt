@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "24905367-6d98-4a43-a249-3bf4e835ae38",
+      "name": "Mary",
+      "lastName": "Richardson",
+      "email": "user_ac288f9c97@example.com",
+      "phone": "0511825058",
+      "address": "9601 Jones Brooks Suite 696, South Kennethmouth, MS 44331",
+      "description": "Picture husband president field nor."
+    },
+    {
+      "id": "6f7541f6-171f-46e9-86fd-70ac8a724226",
+      "name": "Paul",
+      "lastName": "Dodson",
+      "email": "user_40feab4cba@example.com",
+      "phone": "0517205665",
+      "address": "139 Timothy Cliff, Fergusonchester, AS 25764",
+      "description": "Once record leave church notice example leg at."
+    }
+  ]
+}

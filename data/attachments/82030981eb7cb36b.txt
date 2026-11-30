@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gabriel",
+  "lastName": "Martin",
+  "phone": "0524858012",
+  "email": "user_d9388d5bee@example.com",
+  "address": "9581 Pam Falls, Brandonborough, AL 36008",
+  "description": "What imagine plant suddenly my work add."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5e0c04f8-7404-4c68-ab43-7db2bbf3213f"
+}

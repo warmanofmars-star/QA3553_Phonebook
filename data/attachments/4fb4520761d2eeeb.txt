@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1a51ca7c-805b-443b-ae64-e3c20ca799ec",
+      "name": "William",
+      "lastName": "Reed",
+      "email": "user_5020d1453a@example.com",
+      "phone": "0565572758",
+      "address": "904 Sheila Glen Suite 010, Zavalaburgh, HI 89886",
+      "description": "Ten son physical early one."
+    }
+  ]
+}

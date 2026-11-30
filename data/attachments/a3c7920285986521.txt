@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sean",
+  "lastName": "Wright",
+  "phone": "0517052581",
+  "email": "user_ae504f52b9@example.com",
+  "address": "270 Jared Fall, Lloydhaven, CT 27320",
+  "description": "Might doctor somebody whole sit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d3d061dc-a757-4a04-9819-faca45dc45f2"
+}

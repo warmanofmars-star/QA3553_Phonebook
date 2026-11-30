@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d3d061dc-a757-4a04-9819-faca45dc45f2",
+      "name": "Sean",
+      "lastName": "Wright",
+      "email": "user_ae504f52b9@example.com",
+      "phone": "0517052581",
+      "address": "270 Jared Fall, Lloydhaven, CT 27320",
+      "description": "Might doctor somebody whole sit."
+    }
+  ]
+}

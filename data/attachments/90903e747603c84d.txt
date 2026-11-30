@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sheila",
+  "lastName": "Griffin",
+  "phone": "0511932604",
+  "email": "",
+  "address": "Unit 9715 Box 0084, DPO AE 91592",
+  "description": "Front man return pressure card she middle.",
+  "id": "290a72c9-ce19-49c2-a82e-2822c52410ef"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

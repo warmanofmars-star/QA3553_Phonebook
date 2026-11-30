@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cbb65bb0-dbbf-4ada-8b5b-0b96d1d51482",
+      "name": "Emma",
+      "lastName": "Malone",
+      "email": "user_9046fae9a8@example.com",
+      "phone": "0517759126",
+      "address": "893 Sarah Isle, Josephview, OR 18815",
+      "description": "Who against morning well anything show green."
+    }
+  ]
+}

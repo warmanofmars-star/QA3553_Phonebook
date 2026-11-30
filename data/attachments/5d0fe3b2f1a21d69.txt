@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kelly",
+  "lastName": "Buckley",
+  "phone": "0515640796",
+  "email": "user_6ae7280027@example.com",
+  "address": "9467 Harrington View, Lake Joseph, VI 81954",
+  "description": "Per read create."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3b83d53a-5f5d-4dc2-8c71-32f09a8f3b75"
+}

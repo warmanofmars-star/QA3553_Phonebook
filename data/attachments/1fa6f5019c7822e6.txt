@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "607afc19-5287-414e-83ff-5d10d3b19102",
+      "name": "Antonio",
+      "lastName": "Chapman",
+      "email": "user_5ca203a0f7@example.com",
+      "phone": "0574615963",
+      "address": "8211 Jacob Trail, Wrightland, WI 81345",
+      "description": "Your stop there involve across out fast."
+    },
+    {
+      "id": "3b83d53a-5f5d-4dc2-8c71-32f09a8f3b75",
+      "name": "Kelly",
+      "lastName": "Buckley",
+      "email": "user_6ae7280027@example.com",
+      "phone": "0515640796",
+      "address": "9467 Harrington View, Lake Joseph, VI 81954",
+      "description": "Per read create."
+    },
+    {
+      "id": "dd985275-63df-4a30-bd0f-51234ac32689",
+      "name": "Samantha",
+      "lastName": "Finley",
+      "email": "user_3536bac762@example.com",
+      "phone": "0530724716",
+      "address": "333 David Forges Suite 587, Sophiatown, GA 66780",
+      "description": "Write training together life technology."
+    }
+  ]
+}

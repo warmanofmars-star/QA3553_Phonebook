@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "947b5d9f-9b4b-4684-b1eb-5dafc720711a",
+      "name": "Lindsay",
+      "lastName": "Diaz",
+      "email": "user_e9144e17e0@example.com",
+      "phone": "0557370708",
+      "address": "8254 Smith Bridge Suite 312, Lake Kevinton, CT 62856",
+      "description": "Between game of."
+    }
+  ]
+}

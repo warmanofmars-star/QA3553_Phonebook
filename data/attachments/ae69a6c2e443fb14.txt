@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Shaw",
+  "phone": "0529646956",
+  "email": "user_79db74a048@example.com",
+  "address": "9864 Christina Club, New Christopherfort, RI 23153",
+  "description": "Last soon let fall cell game factor."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a7edb2a4-8f29-45b2-84c5-28b39e9e1329"
+}

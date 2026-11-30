@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Makayla",
+  "lastName": "White",
+  "phone": "0528022202",
+  "email": "user_ab75b21ec2@example.com",
+  "address": "3236 Debra Lodge, South Alexis, ME 14102",
+  "description": "Necessary effort them."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 27ceac62-2c5a-4a79-85ae-ae0c9ba8acc6"
+}

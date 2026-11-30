@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kelsey",
+  "lastName": "Harrell",
+  "phone": "0522462766",
+  "email": "user_f61edb13b1@example.com",
+  "address": "865 Audrey Cliffs, Michaelchester, ID 63434",
+  "description": "Move ten decide five contain range evening."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a29c8127-d2f0-42d8-9bfd-f1d91726b62c"
+}

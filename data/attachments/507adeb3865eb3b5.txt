@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1f99f408-d693-4067-9e1d-49f18803c668",
+      "name": "Judy",
+      "lastName": "Hunter",
+      "email": "user_99bcdb5e8e@example.com",
+      "phone": "0527366678",
+      "address": "5454 Phillips Key, Donnaport, NV 46787",
+      "description": "Plan plan check they player."
+    }
+  ]
+}

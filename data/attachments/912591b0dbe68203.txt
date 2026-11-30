@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (19 ms)
+
+--- Тело запроса ---
+{
+  "name": "Aaron",
+  "lastName": "Santiago",
+  "phone": "0516692393",
+  "email": "not_an_email",
+  "address": "3170 White Station, Ariasville, AS 81737",
+  "description": "Knowledge think stand still window six together."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:31",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

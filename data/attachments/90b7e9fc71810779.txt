@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": "",
+  "lastName": "Carter",
+  "phone": "0531403314",
+  "email": "user_8567ae6b2f@example.com",
+  "address": "2281 May Club, Darrylchester, NE 74316",
+  "description": "Why happy teacher I production teacher."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:29",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

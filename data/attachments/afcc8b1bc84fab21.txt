@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (66 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Gonzales",
+  "phone": "0529995293",
+  "email": "user_185221283d@example.com",
+  "address": "56153 King Stream Suite 864, Cindybury, AS 03315",
+  "description": "People term start career."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7efb06a3-b9b9-4913-bd09-93a2b41145fb"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Williams",
+  "phone": "0510753310",
+  "email": "user@mail@example.com",
+  "address": "4575 Shannon Drives Apt. 064, Lake Susanport, NE 78751",
+  "description": "Organization control season door."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:16",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Brown",
+  "phone": "0558373635",
+  "email": "user@",
+  "address": "6594 Cuevas Valley, South Mikeborough, MH 34389",
+  "description": "You can late."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:17",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

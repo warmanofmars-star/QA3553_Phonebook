@@ -1,0 +1,22 @@
+15:47:20 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+15:47:20 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+15:47:21 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (237 ms)
+15:47:21 [INFO   ] API: Токен добавлен в заголовки сессии
+15:47:21 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:47:22 [INFO   ] STEP: Войти как user_c26cd330c7@example.com
+15:47:23 [INFO   ] API: POST /v1/contacts -> 200 (47 ms)
+15:47:23 [INFO   ] API: GET /v1/contacts -> 200 (42 ms)
+15:47:23 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+15:47:23 [INFO   ] STEP: Открыть карточку контакта 0513697521
+15:47:24 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+15:47:24 [INFO   ] STEP: Изменить поля формы редактирования
+15:47:24 [INFO   ] STEP: Изменить поле name на 'Joshua'
+15:47:25 [INFO   ] STEP: Изменить поле last_name на 'Liu'
+15:47:25 [INFO   ] STEP: Изменить поле phone на '0530482912'
+15:47:25 [INFO   ] STEP: Изменить поле email на 'user_6d2aae08c5@example.com'
+15:47:25 [INFO   ] STEP: Изменить поле address на 'Unit 2904 Box 6368, DPO AA 39011'
+15:47:25 [INFO   ] STEP: Изменить поле description на 'Certain Mr beyond walk.'
+15:47:31 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Certain Mr beyond walk.', фактически '[object Undefined]'
+15:47:31 [INFO   ] API: GET /v1/contacts -> 200 (43 ms)
+15:47:31 [INFO   ] API: DELETE /v1/contacts/450aa381-45eb-45cf-a322-d2863c77ab73 -> 200 (45 ms)
+15:47:34 [INFO   ] DRIVER: Видео 84f6a649572aa42d43ca7a9ecdf35e56.mp4 прикреплено к отчёту

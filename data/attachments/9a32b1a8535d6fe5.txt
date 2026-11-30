@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8e186136-fa70-4f36-b1d3-cf21f7e43324",
+      "name": "David",
+      "lastName": "Chase",
+      "email": "user_2abeb7c155@example.com",
+      "phone": null,
+      "address": "80325 John Groves Suite 221, Robertshaven, MD 10114",
+      "description": "Heavy onto build will arrive."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "aa60e8e5-2d74-4d66-8e1e-d36f53da3b8e",
+      "name": "Lee",
+      "lastName": "Downs",
+      "email": "user_005cb8f742@example.com",
+      "phone": "0519142059",
+      "address": "770 Laura Crossroad Apt. 603, Harmonfurt, MN 94814",
+      "description": "Senior speech water fight happen people by establish."
+    }
+  ]
+}

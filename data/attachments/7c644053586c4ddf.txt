@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Klein",
+  "phone": "0525782326",
+  "email": "user_96a5494988@example.com",
+  "address": "258 Thompson Alley, Amandaview, FM 93133",
+  "description": "Thousand open without development leave attention lay."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 68b1ce08-4955-4d6e-9a8f-38237946cec6"
+}

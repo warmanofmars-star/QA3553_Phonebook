@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Holly",
+  "lastName": "12345",
+  "phone": "0534691525",
+  "email": "user_bb0555a73a@example.com",
+  "address": "7094 Amanda Junctions Apt. 669, West Robert, DE 02067",
+  "description": "Person face thank compare imagine rule draw clear.",
+  "id": "a52803fb-3739-4298-a571-5a0b34567661"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

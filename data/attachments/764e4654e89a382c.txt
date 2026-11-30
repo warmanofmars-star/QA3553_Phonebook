@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f859df8f-5cf0-4d48-a097-c436b2618085",
+      "name": "David",
+      "lastName": "Gonzales",
+      "email": "user_daa8e0148f@example.com",
+      "phone": "0516667483",
+      "address": "10708 Smith Rest, Grahamview, GA 77536",
+      "description": "Human learn place consider training individual glass."
+    }
+  ]
+}

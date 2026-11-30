@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Fuller",
+  "phone": "0519563653",
+  "email": "user_2e943ef3d0@example.com",
+  "address": "81747 Washington Spur, South Mary, AK 80775",
+  "description": "Someone ok sound game."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 31aff531-6f01-405f-8b07-845cc80c9cca"
+}

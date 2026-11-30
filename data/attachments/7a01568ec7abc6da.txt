@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "777b448a-8fba-4d1e-a07a-b015e6ff23bd",
+      "name": "Angel",
+      "lastName": "Robinson",
+      "email": "user_ae64286f78@example.com",
+      "phone": "0520848917",
+      "address": "676 Thomas Springs, East Barbara, WY 07529",
+      "description": "Treat debate discussion."
+    }
+  ]
+}

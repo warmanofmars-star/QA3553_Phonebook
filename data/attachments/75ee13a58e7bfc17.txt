@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Taylor",
+  "phone": "0524420461",
+  "email": "user_59f5b3fd01@example.com",
+  "address": "81587 Theodore Circles Suite 001, Martinhaven, DC 24280",
+  "description": "Audience writer message."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 58c31109-422d-47f2-9a4a-8b17c909da1a"
+}

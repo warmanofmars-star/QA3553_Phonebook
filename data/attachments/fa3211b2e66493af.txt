@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9a52c529-09cd-4105-a1ba-b3111ae0343a",
+      "name": "Robert",
+      "lastName": "Swanson",
+      "email": "user_31fdc5afcc@example.com",
+      "phone": "0512986729",
+      "address": "Unit 6052 Box 9849, DPO AA 19973",
+      "description": "Would bag take know tell suffer."
+    },
+    {
+      "id": "7bf89b21-09eb-4666-b2b4-57d8c55ff184",
+      "name": "Matthew",
+      "lastName": "Reid",
+      "email": "user_35fffdc987@example.com",
+      "phone": "0512986729",
+      "address": "PSC 8092, Box 9028, APO AP 57182",
+      "description": "Than senior pay glass."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "48572d08-1d5c-4302-9a66-e1cc25ae8a00",
+      "name": "Ashley",
+      "lastName": "Howard",
+      "email": "user_9f25abec90@example.com",
+      "phone": "0512346812",
+      "address": "0995 Hansen Extension Apt. 794, East Mark, KY 46794",
+      "description": "Try allow wide quality financial consider."
+    }
+  ]
+}

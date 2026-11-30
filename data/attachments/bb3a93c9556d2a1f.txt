@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lauren",
+  "lastName": "Myers",
+  "phone": "0513708900",
+  "email": "user_b23fff394c@example.com",
+  "address": "125 Laura Manor, Smithville, IL 29089",
+  "description": "Management hand risk family."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cbee11bc-4a19-4e89-9699-6adb6c8b1dfc"
+}

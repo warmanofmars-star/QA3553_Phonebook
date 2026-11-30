@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d3a1a50c-edd1-4462-95bb-d5b04e9f38a6",
+      "name": "Raymond",
+      "lastName": "Gentry",
+      "email": "user_65eaf42a04@example.com",
+      "phone": "0540341730",
+      "address": "784 Kennedy Ridge, North Jasonstad, CT 72238",
+      "description": "Customer deal training."
+    }
+  ]
+}

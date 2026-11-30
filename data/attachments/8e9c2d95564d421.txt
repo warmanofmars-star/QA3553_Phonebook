@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e323e746-e173-4a04-9e14-dd2272f171ab",
+      "name": "Rachel",
+      "lastName": "Peters",
+      "email": "user_f80d6350e0@example.com",
+      "phone": "0516097713",
+      "address": "5616 Mcdonald Crossing, Olsonstad, ME 40803",
+      "description": "Once cultural watch simple drive return."
+    }
+  ]
+}

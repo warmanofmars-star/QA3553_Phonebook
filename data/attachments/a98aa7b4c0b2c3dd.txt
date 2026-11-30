@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joshua",
+  "lastName": "Willis",
+  "phone": "0523013383",
+  "email": "",
+  "address": "879 Roberts Village Suite 359, New Ralph, FM 18019",
+  "description": "Me no then despite cause mean."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0fae384e-20ae-4188-8c23-8f64c2781e98"
+}

@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Colon",
+  "email": "user_5d8da17fbd@example.com",
+  "address": "135 Michael Glen, Howellland, NH 66807",
+  "description": "Country deal whose drop."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 25a95ac2-8c89-4f90-afa6-39e35dc4ea32"
+}

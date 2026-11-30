@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "75d02845-d8a1-4589-bc58-9ba5fcc7ab97",
+      "name": "API_UPDATED_NAME",
+      "lastName": "Hall",
+      "email": "user_f779838292@example.com",
+      "phone": "0559593824",
+      "address": "733 Dunn Inlet, West Louisburgh, AZ 31694",
+      "description": "This contact was updated via API"
+    }
+  ]
+}

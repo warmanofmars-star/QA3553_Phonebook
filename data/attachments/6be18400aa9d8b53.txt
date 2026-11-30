@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (46 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "924f71ab-8e2b-4bf3-850b-053953c1f7a4",
+      "name": "Robin",
+      "lastName": "Howard",
+      "email": "user_3230be8852@example.com",
+      "phone": "0510339360",
+      "address": "4137 Torres Knoll Apt. 227, New Judyburgh, NH 43110",
+      "description": "Else manager capital under push bag."
+    }
+  ]
+}

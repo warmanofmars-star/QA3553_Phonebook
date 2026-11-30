@@ -1,0 +1,12 @@
+15:45:41 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (227 ms)
+15:45:41 [INFO   ] API: Токен добавлен в заголовки сессии
+15:45:41 [INFO   ] API: POST /v1/contacts -> 200 (49 ms)
+15:45:41 [INFO   ] API: GET /v1/contacts -> 200 (49 ms)
+15:45:41 [INFO   ] PW: Переход по ссылке: https://telranedu.pages.dev/login
+15:45:41 [INFO   ] PW: Ввод данных в поле формы...
+15:45:41 [INFO   ] PW: Ввод данных в поле формы...
+15:45:41 [INFO   ] PW: Клик по элементу: 'Login'
+15:45:41 [INFO   ] STEP: Дождаться перехода на страницу контактов
+15:45:42 [INFO   ] STEP: Проверить: видно сообщение о пустом списке
+15:45:42 [INFO   ] API: GET /v1/contacts -> 200 (47 ms)
+15:45:42 [INFO   ] API: DELETE /v1/contacts/88223c6d-23bd-4237-bdc1-58b588d32fd5 -> 200 (49 ms)

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joe",
+  "lastName": "Smith",
+  "phone": "0511944472",
+  "email": "user_2c77032534@example.com",
+  "address": "4061 Carter Plain Apt. 348, Port John, NM 28686",
+  "description": "People describe identify throughout environmental run hundred."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 98e5a525-58b0-4da8-a650-65273edfa597"
+}

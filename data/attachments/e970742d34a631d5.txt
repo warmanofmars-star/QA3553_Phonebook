@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "06a8279e-5bdf-4743-91fa-47f94a978e76",
+      "name": "Mary",
+      "lastName": "Hines",
+      "email": "",
+      "phone": "0518759999",
+      "address": "49743 Henderson Mountain, West Robert, IN 57161",
+      "description": "During office threat understand."
+    }
+  ]
+}

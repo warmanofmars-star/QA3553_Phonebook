@@ -1,0 +1,17 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (71 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kevin",
+  "lastName": "Cline",
+  "email": "user_3a5037ae08@example.com",
+  "address": "614 Garcia Field, New Valerie, IL 10151",
+  "description": "Professor fill should avoid improve court situation.",
+  "id": "27e45059-d226-44d7-8008-4562a8d882b5"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

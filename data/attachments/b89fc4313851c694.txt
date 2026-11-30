@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a3dd9c5d-9008-48e4-b99b-60043919cfc9",
+      "name": "Sharon",
+      "lastName": "Sutton",
+      "email": "user_ec0c32e1ed@example.com",
+      "phone": "0528734204",
+      "address": "5315 Atkinson Shore, West Cynthia, FL 08026",
+      "description": "Bit spring third I finish."
+    }
+  ]
+}

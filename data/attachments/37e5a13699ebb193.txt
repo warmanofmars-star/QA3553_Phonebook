@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (8 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tina",
+  "lastName": "Collins",
+  "phone": "0599758317572280",
+  "email": "user_5ca71bf2f2@example.com",
+  "address": "8775 Andrea Knolls Suite 755, Ramirezbury, DE 43430",
+  "description": "Mouth goal group policy."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:15",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Fox",
+  "phone": "0514159401",
+  "email": "user_976bfababd@example.com",
+  "address": "44121 King Mount, Romeroview, MO 49275",
+  "description": "Huge protect mouth event rock while."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 07038467-c551-47ed-9b82-6adb3eaffcb5"
+}

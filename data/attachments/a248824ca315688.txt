@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "William",
+  "lastName": "Reed",
+  "phone": "0565572758",
+  "email": "user_5020d1453a@example.com",
+  "address": "904 Sheila Glen Suite 010, Zavalaburgh, HI 89886",
+  "description": "Ten son physical early one."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1a51ca7c-805b-443b-ae64-e3c20ca799ec"
+}

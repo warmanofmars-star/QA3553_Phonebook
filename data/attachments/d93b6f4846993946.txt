@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "12345",
+  "lastName": "Allen",
+  "phone": "0531029561",
+  "email": "user_80eed62163@example.com",
+  "address": "788 Jasmin Drive, Port Johnberg, VA 54775",
+  "description": "Article have skill mouth phone."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f8264b83-e398-46fb-bed9-23cc055291b6"
+}

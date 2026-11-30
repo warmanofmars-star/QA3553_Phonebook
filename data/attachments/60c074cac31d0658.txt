@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Lewis",
+  "phone": "0571183838",
+  "email": "user_14d3870b3f@example.com",
+  "address": "89208 Carr Brooks, Hotown, NH 02808",
+  "description": "Ten seem study century yard fly one."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: af3bf7bb-3c81-4c20-9e7c-a7935bb030ef"
+}

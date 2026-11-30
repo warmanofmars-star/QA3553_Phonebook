@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (20 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicole",
+  "lastName": "Harvey",
+  "phone": "0515611633",
+  "email": "user@mail@example.com",
+  "address": "7417 Griffith Spur Apt. 600, Vaughanfurt, MA 08868",
+  "description": "Reason open even bag security water pressure.",
+  "id": "da71cf3f-f59e-488f-9ba4-d2bcb0f5341d"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:23",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

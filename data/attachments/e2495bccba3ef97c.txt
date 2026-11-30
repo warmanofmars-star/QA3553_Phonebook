@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1da5bb6d-cf95-4a55-85d6-90f7cf1cb686",
+      "name": "John",
+      "lastName": "Chavez",
+      "email": "user_f57a97810e@example.com",
+      "phone": "0518543289",
+      "address": "8702 Newman Hill Suite 159, Jacksonberg, MS 99220",
+      "description": "Increase rest strong country data."
+    }
+  ]
+}

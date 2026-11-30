@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Adam",
+  "lastName": "Waters",
+  "phone": "0520499149",
+  "email": "user_6ef6e61b6d@example.com",
+  "address": "586 Mark Heights Suite 129, New Michaelland, GA 59259",
+  "description": "Natural visit might economy doctor."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: acf01450-b057-4036-88f3-802bc8d73444"
+}

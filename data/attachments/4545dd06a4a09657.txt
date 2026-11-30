@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "63409b4e-472d-497b-981c-7a52e2775d48",
+      "name": "Briana",
+      "lastName": "Ryan",
+      "email": "user_48d790efc3@example.com",
+      "phone": "0526802811",
+      "address": "51580 Curtis Underpass, West Justinhaven, TX 92192",
+      "description": "Police budget then knowledge."
+    }
+  ]
+}

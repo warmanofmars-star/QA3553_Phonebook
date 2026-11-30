@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "28ce793c-a47f-4f76-8d53-debbf997e91a",
+      "name": "Barbara",
+      "lastName": "Chapman",
+      "email": "user_968eac49ae@example.com",
+      "phone": "0518531511",
+      "address": "0884 Dennis Forge, Lake Ericberg, IN 31279",
+      "description": "Lay stop statement sport father manage plan happy."
+    }
+  ]
+}

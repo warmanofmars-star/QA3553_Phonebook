@@ -1,0 +1,19 @@
+15:47:19 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+15:47:19 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+15:47:21 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (198 ms)
+15:47:21 [INFO   ] API: Токен добавлен в заголовки сессии
+15:47:21 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:47:22 [INFO   ] STEP: Войти как user_710ac46a01@example.com
+15:47:23 [INFO   ] API: POST /v1/contacts -> 200 (43 ms)
+15:47:23 [INFO   ] API: GET /v1/contacts -> 200 (39 ms)
+15:47:23 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+15:47:23 [INFO   ] STEP: Открыть карточку контакта 0520995599
+15:47:24 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+15:47:24 [INFO   ] STEP: Изменить поля формы редактирования
+15:47:24 [INFO   ] STEP: Изменить поле address на '730 Orozco Causeway, Ariaschester, CO 96418'
+15:47:24 [INFO   ] STEP: Нажать Save в форме редактирования
+15:47:25 [INFO   ] API: GET /v1/contacts -> 200 (36 ms)
+15:47:25 [INFO   ] API: GET /v1/contacts -> 200 (36 ms)
+15:47:25 [INFO   ] API: GET /v1/contacts -> 200 (37 ms)
+15:47:25 [INFO   ] API: DELETE /v1/contacts/d8a10422-e165-4f80-9157-926f670b73d2 -> 200 (42 ms)
+15:47:28 [INFO   ] DRIVER: Видео bd0512ec-d6f4-4c0e-8c97-06843f1f669d.mp4 прикреплено к отчёту

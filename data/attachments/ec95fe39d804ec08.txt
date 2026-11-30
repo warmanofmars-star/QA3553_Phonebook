@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Catherine",
+  "lastName": "Gomez",
+  "phone": "0532614651",
+  "email": "user_1bc258b80a@example.com",
+  "address": "107 Fernandez Park Suite 372, Lake Melissa, FM 69561",
+  "description": "Organization thus authority evening camera improve."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e5ae1494-be17-49ca-89b0-68ab740bdead"
+}

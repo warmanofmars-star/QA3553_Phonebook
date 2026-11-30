@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Scott",
+  "phone": "0524983364",
+  "email": "user_1362810ea9@example.com",
+  "address": "4046 Carolyn Rapids, North Heatherborough, FM 56445",
+  "description": "Onto social common grow remember."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 97db73a3-e0e5-4000-82fc-a5883f6ad79c"
+}

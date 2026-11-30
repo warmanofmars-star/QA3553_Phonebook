@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Samantha",
+  "lastName": "Butler",
+  "phone": "0526996275",
+  "email": "user_501e19017e@example.com",
+  "address": "1388 Miller Union Apt. 902, Medinaville, RI 99732",
+  "description": "Truth building approach prevent clearly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 465fb414-290e-42ec-9dbf-7dcc9f6d196c"
+}

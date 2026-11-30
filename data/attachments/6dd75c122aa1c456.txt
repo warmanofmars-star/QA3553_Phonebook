@@ -1,0 +1,18 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Colton",
+  "lastName": "Murphy",
+  "phone": "0579590881",
+  "email": "user_b730cc968f@example.com",
+  "address": "PSC 0679, Box 5662, APO AP 89605",
+  "description": "Trouble sport tough manage indicate start hospital.",
+  "id": "3e532726-98ae-4306-8ac6-da0ce1afa857"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 834fc852-958e-409d-9835-32139dfa40a0"
+}

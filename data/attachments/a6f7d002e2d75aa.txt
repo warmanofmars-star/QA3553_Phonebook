@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9884a5eb-2620-40a5-8675-7b5ee3b78a85",
+      "name": "Jonathan",
+      "lastName": "Martin",
+      "email": "user_3fa2654a41@example.com",
+      "phone": "0521778174",
+      "address": "95020 Jason Glens Suite 125, New Catherine, ID 73073",
+      "description": "Item customer better although cause something."
+    },
+    {
+      "id": "6bb6ea45-a3bf-48ff-87d0-e2ccb165dd28",
+      "name": "Matthew",
+      "lastName": "Mitchell",
+      "email": "user_528a757407@example.com",
+      "phone": "0521778174",
+      "address": "48239 Payne Burg, Johnmouth, PW 48063",
+      "description": "Arrive fish opportunity."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "578a2b1f-bb92-44f1-b9c0-1f612ec308a4",
+      "name": "Donna",
+      "lastName": "Lewis",
+      "email": "user_114aeba27d@example.com",
+      "phone": "0516271028",
+      "address": "2565 Smith Corners Apt. 649, Lake Katrinamouth, AL 19314",
+      "description": "Not only wrong sometimes care."
+    }
+  ]
+}

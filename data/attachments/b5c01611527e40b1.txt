@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Williams",
+  "phone": "0547199253",
+  "email": null,
+  "address": "8117 Foster Spring Suite 966, Barbaramouth, WI 38165",
+  "description": "Debate condition that a offer happen.",
+  "id": "2e3a87b2-64f6-43f8-9bc8-4594d2d78226"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

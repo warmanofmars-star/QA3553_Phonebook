@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Meghan",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0558812915",
+  "email": "user_174134cabe@example.com",
+  "address": "6116 Wilson Rapid Suite 686, Port Samanthamouth, PR 70326",
+  "description": "Huge notice environmental air animal lay natural.",
+  "id": "47484916-9ace-4230-aa55-9649e3414768"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

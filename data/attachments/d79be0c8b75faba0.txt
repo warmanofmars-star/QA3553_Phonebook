@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ana",
+  "lastName": "Navarro",
+  "phone": "0510507529",
+  "email": "user_78af845f64@example.com",
+  "address": "7710 Makayla Lodge Suite 598, Fergusonburgh, TN 84102",
+  "description": "Evidence subject physical yes establish debate."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 31ebe0cc-78c9-48d3-ac7d-59ecf341f65c"
+}

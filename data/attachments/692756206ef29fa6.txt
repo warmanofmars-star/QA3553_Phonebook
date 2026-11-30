@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Lewis",
+  "phone": "0514050261",
+  "email": "user_df81ae6457@example.com",
+  "address": "!@#$%^&*()_+-=",
+  "description": "Property reality worry represent magazine oil hour."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4112871f-dcd9-4a33-bf5a-9b9d0e9d1a67"
+}

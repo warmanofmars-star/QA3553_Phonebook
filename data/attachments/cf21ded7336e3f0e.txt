@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "41f40c0c-01b2-4406-b1f6-e5b3100fb74a",
+      "name": "Stacey",
+      "lastName": "Evans",
+      "email": "user_7cede1e6c1@example.com",
+      "phone": "0515862915",
+      "address": "USNS Morales, FPO AP 11951",
+      "description": "Science professor rule billion easy."
+    },
+    {
+      "id": "1f56987f-1726-4121-8cac-1019dc92c12a",
+      "name": "Jesse",
+      "lastName": "Lynch",
+      "email": "user_94d59e86ff@example.com",
+      "phone": "0526295318",
+      "address": "328 David Course, New Robertton, NY 43386",
+      "description": "Fund evening along national sea."
+    }
+  ]
+}

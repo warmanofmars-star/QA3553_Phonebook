@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3f50f861-b7b2-4415-a5dd-6e7f9092f493",
+      "name": "Patrick",
+      "lastName": "Ponce",
+      "email": "user_c1186aba7a@example.com",
+      "phone": "0510146131",
+      "address": "59168 Kayla Mill, Catherinefort, MH 59454",
+      "description": "Answer then collection about brother."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7003f21d-099f-4de0-aff1-ebdb701b921e",
+      "name": "Matthew",
+      "lastName": "Edwards",
+      "email": "user_b3aead4b79@example.com",
+      "phone": "0530174390",
+      "address": "0382 Monica Garden Apt. 871, North Michael, NE 75539",
+      "description": "Particularly forward offer since perform alone."
+    }
+  ]
+}

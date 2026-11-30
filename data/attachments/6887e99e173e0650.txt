@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (18 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandy",
+  "lastName": null,
+  "phone": "0525625995",
+  "email": "user_9feba66e7e@example.com",
+  "address": "80571 Lopez Throughway, East Rachel, CO 90230",
+  "description": "Herself eye smile thing."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T15:45:18",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

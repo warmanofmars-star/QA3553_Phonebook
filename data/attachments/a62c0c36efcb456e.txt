@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0d0069d5-abfc-491e-ab1d-948426739da3",
+      "name": "Amy",
+      "lastName": "Ellis",
+      "email": "user_4d005485d5@example.com",
+      "phone": "0596786588",
+      "address": "101 Miller Locks, West Jeffborough, MI 87528",
+      "description": "Around detail here."
+    }
+  ]
+}

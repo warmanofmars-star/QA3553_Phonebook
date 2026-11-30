@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Regina",
+  "lastName": "Lawrence",
+  "phone": "0516359161",
+  "email": "user_3610fb8d07@example.com",
+  "address": "Unit 9723 Box 7282, DPO AP 81183",
+  "description": "President those music media close effort trouble."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d2db0e75-27ff-4994-8fb7-8125e73ae2d2"
+}

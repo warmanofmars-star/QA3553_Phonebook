@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sean",
+  "lastName": "Maddox",
+  "phone": "0586989800",
+  "email": "user_9a32428b0e@example.com",
+  "address": "3481 Mary Ridge, West Charlesview, PR 55419",
+  "description": "Argue rule civil."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 866374d5-69c5-4cd8-b157-b226dfecf10a"
+}

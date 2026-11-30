@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nathaniel",
+  "lastName": "Holt",
+  "phone": "0516344761",
+  "email": "user_6af1c005bf@example.com",
+  "address": "USNS Potter, FPO AA 75814",
+  "description": "Oil always theory physical full report."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b3c392b7-67ab-4cc3-ab1f-ddf7f9c71f51"
+}

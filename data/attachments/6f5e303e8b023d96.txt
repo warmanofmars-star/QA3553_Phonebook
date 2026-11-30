@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Samantha",
+  "lastName": "Jimenez",
+  "phone": "0512529766",
+  "email": "user_21ea58115f@example.com",
+  "address": "90542 Brown Shoal, West Susan, VA 93852",
+  "description": "Hair there program act above spend guy dream."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b0091443-efd6-4c07-b0df-4e6197106ee2"
+}

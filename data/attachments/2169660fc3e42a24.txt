@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shannon",
+  "lastName": "Hopkins",
+  "phone": "0537221093",
+  "email": "user_4d6b6a865d@example.com",
+  "address": "73747 Tiffany Squares, Danielshire, AR 85608",
+  "description": "After represent onto end."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 51b7b1fd-3db7-4f6d-8e27-1d0c7f476e92"
+}

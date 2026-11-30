@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (66 ms)
+
+--- Тело запроса ---
+{
+  "name": "Emma",
+  "lastName": "Malone",
+  "phone": "0517759126",
+  "email": "user_9046fae9a8@example.com",
+  "address": "893 Sarah Isle, Josephview, OR 18815",
+  "description": "Who against morning well anything show green."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cbb65bb0-dbbf-4ada-8b5b-0b96d1d51482"
+}

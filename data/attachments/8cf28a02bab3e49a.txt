@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4c8f91bf-5fe4-4e49-811d-4eb1b795b241",
+      "name": "Jason",
+      "lastName": "Carr",
+      "email": "user_e34de21b31@example.com",
+      "phone": "0522503091",
+      "address": "64444 Cooper Forges Suite 393, Port Melanie, PR 73492",
+      "description": "Their film thus half fund business."
+    }
+  ]
+}

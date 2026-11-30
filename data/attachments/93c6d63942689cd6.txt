@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "27ceac62-2c5a-4a79-85ae-ae0c9ba8acc6",
+      "name": "Makayla",
+      "lastName": "White",
+      "email": "user_ab75b21ec2@example.com",
+      "phone": "0528022202",
+      "address": "3236 Debra Lodge, South Alexis, ME 14102",
+      "description": "Necessary effort them."
+    },
+    {
+      "id": "2915f2d5-d424-4245-8366-2691889b829a",
+      "name": "Jon",
+      "lastName": "Jackson",
+      "email": "user_5e0ed28fe2@example.com",
+      "phone": "0528022202",
+      "address": "91113 James Spur, South Lukeside, FM 75211",
+      "description": "Your music western your."
+    }
+  ]
+}

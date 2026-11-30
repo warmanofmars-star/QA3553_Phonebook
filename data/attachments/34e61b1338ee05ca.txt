@@ -1,0 +1,19 @@
+15:46:52 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+15:46:52 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+15:46:53 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (285 ms)
+15:46:53 [INFO   ] API: Токен добавлен в заголовки сессии
+15:46:53 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+15:46:54 [INFO   ] STEP: Войти как user_607c0142bb@example.com
+15:46:55 [INFO   ] API: POST /v1/contacts -> 200 (67 ms)
+15:46:55 [INFO   ] API: GET /v1/contacts -> 200 (66 ms)
+15:46:55 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+15:46:55 [INFO   ] STEP: Открыть карточку контакта 0517901511
+15:46:56 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+15:46:56 [INFO   ] STEP: Изменить поля формы редактирования
+15:46:56 [INFO   ] STEP: Изменить поле last_name на 'Rogers'
+15:46:56 [INFO   ] STEP: Нажать Save в форме редактирования
+15:46:57 [INFO   ] API: GET /v1/contacts -> 200 (66 ms)
+15:46:57 [INFO   ] API: GET /v1/contacts -> 200 (65 ms)
+15:46:57 [INFO   ] API: GET /v1/contacts -> 200 (65 ms)
+15:46:57 [INFO   ] API: DELETE /v1/contacts/94ed0480-f4a5-4401-b9a2-c5240dcfa9f7 -> 200 (66 ms)
+15:47:00 [INFO   ] DRIVER: Видео 0c57a7b98a697d11fa2ecbc72004f79c.mp4 прикреплено к отчёту

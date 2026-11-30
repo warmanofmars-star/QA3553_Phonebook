@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Abigail",
+  "lastName": "Lee",
+  "phone": "0511389066",
+  "email": "user_a5f9a757c0@example.com",
+  "address": "1794 Ashley Roads, Robertsonside, AL 56874",
+  "description": "Physical resource service."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0c0d33bd-a2e4-41f7-bf9a-62091834d080"
+}

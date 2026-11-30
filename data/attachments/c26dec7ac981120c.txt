@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (69 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rachel",
+  "lastName": "Thomas",
+  "phone": "0519254747",
+  "email": "user_05e65cbeab@example.com",
+  "address": "56861 Brandy Stravenue, New Miguelport, AR 50418",
+  "description": "Day get coach home."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4a3ae7d3-f6f0-4ddb-a465-fab61144299c"
+}

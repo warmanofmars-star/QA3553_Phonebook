@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+{
+  "name": "Antonio",
+  "lastName": "Chapman",
+  "phone": "0574615963",
+  "email": "user_5ca203a0f7@example.com",
+  "address": "8211 Jacob Trail, Wrightland, WI 81345",
+  "description": "Your stop there involve across out fast."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 607afc19-5287-414e-83ff-5d10d3b19102"
+}

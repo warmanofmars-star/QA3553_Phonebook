@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Howard",
+  "phone": "0512346812",
+  "email": "user_9f25abec90@example.com",
+  "address": "0995 Hansen Extension Apt. 794, East Mark, KY 46794",
+  "description": "Try allow wide quality financial consider."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 48572d08-1d5c-4302-9a66-e1cc25ae8a00"
+}

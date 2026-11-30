@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d4cf0954-12de-44a7-8cb9-8d1d99939ea4",
+      "name": "Richard",
+      "lastName": "Beck",
+      "email": "user_0d059847fd@example.com",
+      "phone": "0512824938",
+      "address": "7906 Kevin Way Suite 480, Lake Jamesfort, NY 37236",
+      "description": "Trouble rest edge involve plan local whole."
+    }
+  ]
+}

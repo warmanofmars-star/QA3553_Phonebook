@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "177edac6-5227-4e42-b808-dd3899177022",
+      "name": "Damon",
+      "lastName": "Rios",
+      "email": "user_bbc21e24f8@example.com",
+      "phone": "0524967283",
+      "address": "90674 Raymond Shoals, West Benjaminchester, IL 52442",
+      "description": "News way home despite city maintain."
+    }
+  ]
+}

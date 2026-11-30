@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathy",
+  "lastName": "Dyer",
+  "phone": "0521817044",
+  "email": "user_c0ed403856@example.com",
+  "address": "843 Johnson Trace Apt. 281, North David, IL 50635",
+  "description": "Be financial identify thus stand fund."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cad6e88e-ca6a-4820-ac2c-634e73b99bc5"
+}

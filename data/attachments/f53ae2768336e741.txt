@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Hughes",
+  "phone": "0514315610",
+  "email": "user_c9202f13be@example.com",
+  "address": "728 Jones Pine, Port Roberthaven, PR 03750",
+  "description": "Street war many action yet Mrs hit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 80b0b969-19cb-4487-9aac-8df783458ef7"
+}

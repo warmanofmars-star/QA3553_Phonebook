@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Conley",
+  "phone": "0512276680",
+  "email": "user_3d9657e1d9@example.com",
+  "address": "46249 Hanson Square, South Karen, DC 94702",
+  "description": "Agency prevent property western decide camera art."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 015a52c6-44cb-4e6a-aa58-fd3312f4576e"
+}

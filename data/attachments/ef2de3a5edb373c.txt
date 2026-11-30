@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Laura",
+  "lastName": "Thomas",
+  "phone": "0524991073",
+  "email": "user_19f8aede6a@example.com",
+  "address": "701 Brenda River, Angelahaven, VT 52652",
+  "description": "He country despite in between care."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e585cc57-b5f3-49e6-a7c1-0084f02c63f5"
+}

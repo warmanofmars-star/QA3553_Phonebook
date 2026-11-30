@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c5e31e6f-1be4-4f85-9a9f-f84e81c171ba",
+      "name": "Amber",
+      "lastName": "Randall",
+      "email": null,
+      "phone": "0531014014",
+      "address": "812 Hall Mountains, Port Michele, CT 08416",
+      "description": "Clear surface surface chair environment better defense week."
+    }
+  ]
+}

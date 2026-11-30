@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Jacobs",
+  "phone": "0517210028",
+  "email": "user_7a4722cd34@example.com",
+  "address": "058 Alvarado Walks, Lake Kellymouth, SC 03035",
+  "description": "Set newspaper TV."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ed7b3b55-a2fc-4a45-b76f-bd78cdf24eec"
+}

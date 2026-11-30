@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Fred",
+  "lastName": "Herrera",
+  "phone": "0522293588",
+  "email": "user_2fed2a17ad@example.com",
+  "address": "49802 Wilkinson Shores Apt. 777, Coxland, IL 68168",
+  "description": "Out yet research serious force about."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4649995e-b082-4361-b22f-f767c74ed9ab"
+}

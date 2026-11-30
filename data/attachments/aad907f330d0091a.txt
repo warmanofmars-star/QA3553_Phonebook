@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/user/registration/usernamepassword
+Статус: 400 (51 ms)
+
+--- Тело запроса ---
+{
+  "username": "user_8d73f7f459@example.com",
+  "password": "********"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": 1796053535008,
+  "status": 400,
+  "error": "Bad Request",
+  "path": "/v1/user/registration/usernamepassword"
+}

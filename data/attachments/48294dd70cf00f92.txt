@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Ward",
+  "phone": "0567703504",
+  "email": "user_24b4c3b3a4@example.com",
+  "address": "102 Walters Estates, Toniport, NM 21318",
+  "description": "Magazine central reveal member together fast hard."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d1b1e93b-f570-4d5a-8f0d-75efa80b2497"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lee",
+  "lastName": "Downs",
+  "phone": "0519142059",
+  "email": "user_005cb8f742@example.com",
+  "address": "770 Laura Crossroad Apt. 603, Harmonfurt, MN 94814",
+  "description": "Senior speech water fight happen people by establish."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: aa60e8e5-2d74-4d66-8e1e-d36f53da3b8e"
+}

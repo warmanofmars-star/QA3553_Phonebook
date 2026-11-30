@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a3165a0f-abdb-4a19-842c-eb759c65422f",
+      "name": "Martin",
+      "lastName": "Cline",
+      "email": "user_9ae0dd7ed7@example.com",
+      "phone": "0521342830",
+      "address": "PSC 6898, Box 0063, APO AA 39953",
+      "description": "Stop state cost enter top international."
+    },
+    {
+      "id": "62ccfc03-60d1-4a8a-9747-a4f92f688fcd",
+      "name": "Kristen",
+      "lastName": "Fuentes",
+      "email": "user_6576c6ca53@example.com",
+      "phone": "0513583519",
+      "address": "697 Kenneth Pike Suite 228, Petersonshire, MT 77943",
+      "description": "Walk at let training society."
+    }
+  ]
+}
