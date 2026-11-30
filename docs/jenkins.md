@@ -41,8 +41,9 @@ docker logs jenkins-master                              # the initial admin pass
   `restart: unless-stopped` brings it back after Docker Desktop restarts.
 - The container runs as `root` and mounts `/var/run/docker.sock` — needed to run `docker compose`
   (see the comment in `Dockerfile.jenkins` for why this is acceptable only locally).
-- The image adds the Docker CLI and the compose plugin to `jenkins/jenkins`. It has `sh` (dash) and `curl`,
-  but no Python and no `docker buildx`.
+- The image adds the Docker CLI with the compose and buildx plugins to `jenkins/jenkins`. It has `sh` (dash)
+  and `curl`, but no Python. With buildx compose builds through BuildKit, the same way as locally and in
+  GitHub Actions (without it compose falls back to the deprecated classic builder).
 
 Open `http://localhost:8080`, enter the initial password, install plugins and create the admin user.
 The instance has 2 executors (`numExecutors`).
@@ -74,6 +75,10 @@ The Allure plugin generates the report with Allure Commandline configured as a J
 
 `Jenkinsfile` does not name an installation (`allure([...])` has no `commandline` argument), so a single
 installation is enough.
+
+The console of a build shows `Using Allure CLI 3.16.0 from installation 'Allure'`: Jenkins uses Allure 3,
+while GitHub Actions uses Allure 2.46.1, so the reports of the two CI systems look different.
+The report is generated in the job workspace (`allure-report`).
 
 ## Credentials
 

@@ -11,7 +11,10 @@ FROM jenkins/jenkins:2.580.2-lts-jdk21
 
 USER root
 
-# Docker CLI и плагин compose из официального репозитория Docker.
+# Docker CLI, плагины compose и buildx из официального репозитория Docker.
+# buildx нужен compose для сборки через BuildKit: без него compose собирает
+# классическим сборщиком — тот устарел, не ставит метку com.docker.compose.project
+# и оставляет висячие образы. С buildx Jenkins собирает так же, как локально и в CI.
 # Одним RUN-слоем и с очисткой кэша apt — образ получается меньше.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl \
@@ -21,7 +24,7 @@ RUN apt-get update \
     && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian $(. /etc/os-release && echo "$VERSION_CODENAME") stable" \
        > /etc/apt/sources.list.d/docker.list \
     && apt-get update \
-    && apt-get install -y --no-install-recommends docker-ce-cli docker-compose-plugin \
+    && apt-get install -y --no-install-recommends docker-ce-cli docker-compose-plugin docker-buildx-plugin \
     && rm -rf /var/lib/apt/lists/*
 
 # Образ по умолчанию работает от пользователя jenkins. Но docker-compose.jenkins.yml
