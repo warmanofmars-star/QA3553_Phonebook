@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christina",
+  "lastName": "Le",
+  "phone": "0513370829",
+  "email": "user_8c1449cec6@example.com",
+  "address": "4466 Charles Roads, Alexandrafort, SD 38614",
+  "description": "Traditional situation people stay though real."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 509d1397-1973-49ab-949b-40c29413fe43"
+}

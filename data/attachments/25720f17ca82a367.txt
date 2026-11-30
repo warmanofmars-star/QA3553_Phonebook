@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Holly",
+  "lastName": "Best",
+  "phone": "0520569808",
+  "email": "user_0cd2a580fa@example.com",
+  "address": "Unit 9137 Box 7038, DPO AE 33445",
+  "description": "Measure rich prove place."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3fbf0723-5dbd-419a-a11a-1c031c4b0959"
+}

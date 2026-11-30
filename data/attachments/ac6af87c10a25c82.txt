@@ -1,0 +1,19 @@
+13:48:31 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+13:48:31 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+13:48:32 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (370 ms)
+13:48:32 [INFO   ] API: Токен добавлен в заголовки сессии
+13:48:32 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+13:48:32 [INFO   ] STEP: Войти как user_d97f62ea87@example.com
+13:48:33 [INFO   ] API: POST /v1/contacts -> 200 (92 ms)
+13:48:33 [INFO   ] API: GET /v1/contacts -> 200 (91 ms)
+13:48:33 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+13:48:33 [INFO   ] STEP: Открыть карточку контакта 0524997948
+13:48:34 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+13:48:34 [INFO   ] STEP: Изменить поля формы редактирования
+13:48:34 [INFO   ] STEP: Изменить поле address на '580 Harrison Glens Suite 219, Lake Ashleyland, HI 25003'
+13:48:34 [INFO   ] STEP: Нажать Save в форме редактирования
+13:48:35 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:48:36 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:48:36 [INFO   ] API: GET /v1/contacts -> 200 (89 ms)
+13:48:36 [INFO   ] API: DELETE /v1/contacts/10bf1867-0501-43cd-b47d-c38da8df4f93 -> 200 (91 ms)
+13:48:38 [INFO   ] DRIVER: Видео 305710ac35bc35ce1d88590e9aef242a.mp4 прикреплено к отчёту

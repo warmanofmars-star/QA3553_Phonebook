@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ee42440f-5f67-4566-afaa-07eef93730aa",
+      "name": "Ashley",
+      "lastName": "White",
+      "email": "user_d975e86255@example.com",
+      "phone": "0540479643",
+      "address": "9688 Villegas Tunnel, North William, IA 43299",
+      "description": "!@#$%^&*()_+-=12345"
+    }
+  ]
+}

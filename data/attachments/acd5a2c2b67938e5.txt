@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6194708c-df39-4b32-b43f-fd909f403d69",
+      "name": "Deanna",
+      "lastName": "Mccarthy",
+      "email": "user_7cb4d55b9d@example.com",
+      "phone": "0517902309",
+      "address": "08995 Sara Spur Suite 816, Barajaston, VA 95436",
+      "description": "Entire owner imagine operation."
+    }
+  ]
+}

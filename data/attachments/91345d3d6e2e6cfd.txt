@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dawn",
+  "lastName": "Snyder",
+  "phone": "0531524466",
+  "email": "user_354631e6de@example.com",
+  "address": "91020 Steven Courts Apt. 295, Port David, FL 03163",
+  "description": "Rock sister take television really fine together."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6e016eb6-bd6d-4f1c-b9db-60b63fad6034"
+}

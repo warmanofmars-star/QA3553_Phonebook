@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (132 ms)
+
+--- Тело запроса ---
+{
+  "name": "A",
+  "lastName": "Li",
+  "phone": "0520010341",
+  "email": "user_b7892da366@example.com",
+  "address": "69773 James Viaduct Apt. 595, Lake Kendra, IA 74920",
+  "description": "Arrive recent peace security understand agency.",
+  "id": "01bbb47f-112b-4b04-b5a7-d18ecf3cd9b1"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

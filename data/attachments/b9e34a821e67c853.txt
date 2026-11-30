@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebecca",
+  "lastName": "Moreno",
+  "phone": null,
+  "email": "user_05015af820@example.com",
+  "address": "99014 Brown River Suite 850, North John, NM 15211",
+  "description": "Artist begin summer wait beat."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0196d4c5-6e8b-4bfb-824e-8695cf9f515d"
+}

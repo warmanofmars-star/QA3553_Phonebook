@@ -1,0 +1,17 @@
+13:48:20 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+13:48:20 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+13:48:21 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (301 ms)
+13:48:21 [INFO   ] API: Токен добавлен в заголовки сессии
+13:48:21 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+13:48:21 [INFO   ] STEP: Войти как user_fca38f2d93@example.com
+13:48:22 [INFO   ] API: POST /v1/contacts -> 200 (70 ms)
+13:48:22 [INFO   ] API: GET /v1/contacts -> 200 (67 ms)
+13:48:22 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+13:48:22 [INFO   ] STEP: Открыть карточку контакта 0550085992
+13:48:23 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+13:48:23 [INFO   ] STEP: Изменить поля формы редактирования
+13:48:23 [INFO   ] STEP: Изменить поле description на 'Star but oil court stand fill few.'
+13:48:29 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Star but oil court stand fill few.', фактически '[object Undefined]'
+13:48:29 [INFO   ] API: GET /v1/contacts -> 200 (64 ms)
+13:48:29 [INFO   ] API: DELETE /v1/contacts/41aa82e2-58cd-4fbc-95c7-97eb71da672e -> 200 (65 ms)
+13:48:31 [INFO   ] DRIVER: Видео 93348306bd1e80970f58f6d8efadc502.mp4 прикреплено к отчёту

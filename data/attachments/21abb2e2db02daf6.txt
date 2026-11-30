@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brian",
+  "lastName": "Carney",
+  "phone": "0511177924",
+  "email": "user_48b1d5741e@example.com",
+  "address": "333 Acevedo Pines Suite 648, Sanchezfort, PW 95069",
+  "description": "Brother street along accept check."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d919239f-cedb-4d99-9e95-87551324a76f"
+}

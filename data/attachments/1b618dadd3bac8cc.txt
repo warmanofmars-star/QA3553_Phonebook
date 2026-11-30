@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "aaaeeef6-2ca9-406e-b936-77925fbac9b3",
+      "name": "Carol",
+      "lastName": "Hernandez",
+      "email": "user_cd80db5b9c@example.com",
+      "phone": "0525509324",
+      "address": "3254 Todd Flat Suite 526, Jacobburgh, MN 35257",
+      "description": "Reveal couple people under."
+    }
+  ]
+}

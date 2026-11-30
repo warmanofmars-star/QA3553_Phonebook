@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0c236770-1f23-43d4-929c-469a7e1839cd",
+      "name": "Lisa",
+      "lastName": "Harrison",
+      "email": "user_8330d586e1@example.com",
+      "phone": "0528973744",
+      "address": "0801 White Glens Apt. 388, Brandonland, TN 77361",
+      "description": "Star leg any success act."
+    }
+  ]
+}

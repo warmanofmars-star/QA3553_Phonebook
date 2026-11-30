@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Julie",
+  "lastName": "Williams",
+  "phone": "0512830193",
+  "email": "user_06b521e6fd@example.com",
+  "address": "44099 White Place Apt. 341, Ericstad, NM 89708",
+  "description": "Though authority knowledge base experience."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 279e3958-41ba-4322-a9d1-939765fa004c"
+}

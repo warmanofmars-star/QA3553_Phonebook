@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Patrick",
+  "lastName": "Leon",
+  "phone": "0524908356",
+  "email": "user_7fa78448bc@example.com",
+  "address": "3609 Kyle Loaf, Waltersland, WI 89839",
+  "description": "Main personal word quality."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a1e050e1-d8c3-4d7b-a835-806a6ab5f222"
+}

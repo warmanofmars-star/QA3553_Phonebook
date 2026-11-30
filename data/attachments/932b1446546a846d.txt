@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b50c2bad-0dc6-4ffc-a4e3-eabb0a7adcfa",
+      "name": "Lori",
+      "lastName": "!@#$%^&*()_+-=",
+      "email": "user_6877b254c0@example.com",
+      "phone": "0510635459",
+      "address": "568 Oconnell Junction Apt. 975, North Daniel, VT 95282",
+      "description": "Keep do onto computer late."
+    }
+  ]
+}

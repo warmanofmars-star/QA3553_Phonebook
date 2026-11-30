@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Leonard",
+  "lastName": "Henderson",
+  "phone": "0523901930",
+  "email": "user_8a5191f4aa@example.com",
+  "address": "864 Sarah Harbors, East Mathewshire, CA 00817",
+  "description": "Show east chance assume give."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e0727bd3-98c6-4c0c-9e8f-b8d64dfa9f78"
+}

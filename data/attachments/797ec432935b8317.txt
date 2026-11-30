@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c6bbf5b0-79bb-4adb-b4cf-482347ada980",
+      "name": "Daniel",
+      "lastName": "Zavala",
+      "email": "user_7bf103cefc@example.com",
+      "phone": "0521519162",
+      "address": "118 Justin Terrace Apt. 932, New John, IN 65812",
+      "description": "Economy international staff history account act."
+    }
+  ]
+}

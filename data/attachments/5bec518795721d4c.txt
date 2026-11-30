@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5be802e2-149e-44d5-9e45-ccbeb98e8a53",
+      "name": "Caitlin",
+      "lastName": "Velez",
+      "email": "user_e63bcf61a4@example.com",
+      "phone": "0532539873",
+      "address": "74674 Jeffrey Falls Suite 712, Jeffreyberg, ND 39246",
+      "description": "Air trouble world hundred civil really."
+    }
+  ]
+}

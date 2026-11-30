@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (133 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "White",
+  "phone": "0540479643",
+  "email": "user_d975e86255@example.com",
+  "address": "9688 Villegas Tunnel, North William, IA 43299",
+  "description": "!@#$%^&*()_+-=12345",
+  "id": "ee42440f-5f67-4566-afaa-07eef93730aa"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

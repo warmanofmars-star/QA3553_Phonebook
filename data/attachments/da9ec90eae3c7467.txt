@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Virginia",
+  "lastName": "Johnson",
+  "phone": "0596320332",
+  "email": "user_629588e829@example.com",
+  "address": "732 Christopher Isle Suite 882, Rogerville, GU 26482",
+  "description": "Friend environment stage."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 278d6254-4034-4e36-ac2d-b7949c82b82b"
+}

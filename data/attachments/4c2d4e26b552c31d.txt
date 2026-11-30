@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d96d7b81-c9c8-41d8-8b3a-84c292a95941",
+      "name": "Charles",
+      "lastName": "Clark",
+      "email": "user_2bc14064b8@example.com",
+      "phone": "0596964302",
+      "address": "899 Kennedy Bypass Apt. 730, Glendachester, DE 20546",
+      "description": "Get great Democrat easy crime they."
+    }
+  ]
+}

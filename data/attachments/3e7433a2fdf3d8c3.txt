@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "Deborah",
+  "lastName": "Calderon",
+  "phone": "0522794568",
+  "email": "user_3123f79a74@example.com",
+  "address": "25377 John Square, Christineland, MI 55665",
+  "description": "Live may sometimes."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4aadcb55-463c-4069-bb29-db53be695786"
+}

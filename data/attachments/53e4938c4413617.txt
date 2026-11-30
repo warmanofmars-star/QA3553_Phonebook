@@ -1,0 +1,22 @@
+13:49:59 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+13:49:59 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+13:50:02 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (386 ms)
+13:50:02 [INFO   ] API: Токен добавлен в заголовки сессии
+13:50:02 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+13:50:03 [INFO   ] STEP: Войти как user_35b34924b1@example.com
+13:50:04 [INFO   ] API: POST /v1/contacts -> 200 (100 ms)
+13:50:04 [INFO   ] API: GET /v1/contacts -> 200 (96 ms)
+13:50:04 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+13:50:04 [INFO   ] STEP: Открыть карточку контакта 0531601340
+13:50:05 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+13:50:05 [INFO   ] STEP: Изменить поля формы редактирования
+13:50:05 [INFO   ] STEP: Изменить поле name на 'Michele'
+13:50:05 [INFO   ] STEP: Изменить поле last_name на 'Gordon'
+13:50:06 [INFO   ] STEP: Изменить поле phone на '0517219425'
+13:50:06 [INFO   ] STEP: Изменить поле email на 'user_d8879d2320@example.com'
+13:50:06 [INFO   ] STEP: Изменить поле address на '5570 Sarah Highway Apt. 670, Frazierton, NM 68094'
+13:50:06 [INFO   ] STEP: Изменить поле description на 'Road large interesting executive factor expect.'
+13:50:11 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Road large interesting executive factor expect.', фактически '[object Undefined]'
+13:50:12 [INFO   ] API: GET /v1/contacts -> 200 (94 ms)
+13:50:12 [INFO   ] API: DELETE /v1/contacts/c6b8d967-1562-48b9-a810-a293700780cd -> 200 (96 ms)
+13:50:15 [INFO   ] DRIVER: Видео 4b850c62-ce5b-4ca6-8561-08d96e0cbe93.mp4 прикреплено к отчёту

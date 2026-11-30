@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kevin",
+  "lastName": "Wilson",
+  "phone": "0530118978",
+  "email": "user_b4c0bc3070@example.com",
+  "address": "Unit 2227 Box 9995, DPO AE 42529",
+  "description": "Financial serious thus under short century paper difference."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 409acc89-e4ba-4d14-b2ce-bb980b0cde7e"
+}

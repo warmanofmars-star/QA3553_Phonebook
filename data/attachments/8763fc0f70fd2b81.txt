@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Emily",
+  "lastName": "Barnes",
+  "phone": "0516094846",
+  "email": "user_0ec8ec1fac@example.com",
+  "address": "48764 Lance Lock, Williamsport, VA 53413",
+  "description": "Different activity leave subject also station per."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0d2dbece-d3ab-451e-a30f-3327ddce6aad"
+}

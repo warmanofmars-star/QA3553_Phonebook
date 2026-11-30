@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3a2aec43-381b-45c7-8fdf-b486c00bce6a",
+      "name": "Warren",
+      "lastName": "Gonzales",
+      "email": "user_5ed2c64d96@example.com",
+      "phone": "0516567809",
+      "address": "26546 Contreras Via, Cabrerahaven, WV 64225",
+      "description": "Note cold instead market."
+    },
+    {
+      "id": "a00f11ed-a322-4f2c-ab8a-3080d52b3ea6",
+      "name": "Paul",
+      "lastName": "Brown",
+      "email": "user_5ed2c64d96@example.com",
+      "phone": "0530896314",
+      "address": "527 Shaffer Haven, Johnsonhaven, VT 10812",
+      "description": "Maybe glass board toward miss."
+    }
+  ]
+}

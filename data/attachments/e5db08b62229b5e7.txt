@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "12345",
+  "lastName": "Young",
+  "phone": "0531396728",
+  "email": "user_56c56ae30f@example.com",
+  "address": "436 Miranda Crescent Suite 132, Port Amymouth, OR 04154",
+  "description": "Wonder science same through also health."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b4909999-2f61-46f4-8ccc-5ebfe95e4abf"
+}

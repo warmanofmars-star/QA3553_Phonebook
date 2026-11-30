@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (109 ms)
+
+--- Тело запроса ---
+{
+  "name": "George",
+  "lastName": "Harris",
+  "phone": "0517381805",
+  "email": "user_8d4a0e486c@example.com",
+  "address": "22861 Robert Hills Apt. 995, Perryville, WY 05011",
+  "description": "May case social instead."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 912d679c-e859-48fa-bbcd-70da085e5d62"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2690af53-8b4c-4776-a6e5-d2f574fc9708",
+      "name": "Kenneth",
+      "lastName": "Thompson",
+      "email": "user_230638d5e1@example.com",
+      "phone": "0515339483",
+      "address": "10536 Stephen Highway, Hollyport, IL 15970",
+      "description": "Fine actually much somebody view cost."
+    }
+  ]
+}

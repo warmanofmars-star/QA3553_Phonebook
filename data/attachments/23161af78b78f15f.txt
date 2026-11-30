@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lori",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0510635459",
+  "email": "user_6877b254c0@example.com",
+  "address": "568 Oconnell Junction Apt. 975, North Daniel, VT 95282",
+  "description": "Keep do onto computer late."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b50c2bad-0dc6-4ffc-a4e3-eabb0a7adcfa"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (109 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dylan",
+  "lastName": "Gibbs",
+  "phone": "0526141292",
+  "email": "user_d88ac46963@example.com",
+  "address": "Unit 7971 Box 8523, DPO AE 58236",
+  "description": "Yourself more born even back foot often attorney."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 21c95599-858f-471c-819f-6d579fba0a0a"
+}

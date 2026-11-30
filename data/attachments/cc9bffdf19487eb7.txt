@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "64e6bd79-311b-4ec7-bb46-5731f4d5eb27",
+      "name": "Jeffrey",
+      "lastName": "Rubio",
+      "email": "user_8898c3ee77@example.com",
+      "phone": "0525071906",
+      "address": "9284 Johnson Stream, Butlerstad, RI 79005",
+      "description": "Spend interesting green among."
+    }
+  ]
+}

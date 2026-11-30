@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c08fa1bc-9b3b-4cce-8116-90e3e873cab1",
+      "name": "12345",
+      "lastName": "Sanchez",
+      "email": "user_c42e2354c3@example.com",
+      "phone": "0515546000",
+      "address": "592 Buck Spurs Suite 351, North Martha, SD 34906",
+      "description": "Travel number truth."
+    }
+  ]
+}

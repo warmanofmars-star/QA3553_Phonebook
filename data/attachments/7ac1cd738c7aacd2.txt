@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1aa7455f-e4ed-413b-8d98-893f32a12597",
+      "name": "Jonathan",
+      "lastName": "Marshall",
+      "email": "user_0b0d4672ba@example.com",
+      "phone": "0513800556",
+      "address": "PSC 4998, Box 1684, APO AE 32195",
+      "description": "Car impact sense."
+    },
+    {
+      "id": "cdcdd542-4653-4fb7-ba11-60743c9be464",
+      "name": "Willie",
+      "lastName": "Atkinson",
+      "email": "user_97a7c5cd38@example.com",
+      "phone": "0513800556",
+      "address": "19768 Jason Corner Suite 735, Lake Jenniferview, AS 89370",
+      "description": "Soldier benefit anything lot statement around risk."
+    }
+  ]
+}

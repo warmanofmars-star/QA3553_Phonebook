@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joseph",
+  "lastName": "Jimenez",
+  "phone": "0596400084",
+  "email": "user_24cf76e3ea@example.com",
+  "address": "4648 Fisher Spring Suite 086, Durhambury, OK 14032",
+  "description": "Together understand heart marriage."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d51cefb7-04cb-4a19-91e8-347a22055dba"
+}

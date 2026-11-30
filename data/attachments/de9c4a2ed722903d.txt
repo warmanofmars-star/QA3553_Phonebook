@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "06150db7-c7f3-43c6-9aa1-e80f7d8e7697",
+      "name": "Douglas",
+      "lastName": "Bond",
+      "email": "user_47b28269d4@example.com",
+      "phone": "0528447047",
+      "address": "4710 Williams Rue, South Nancy, NM 79168",
+      "description": "Home Democrat have author tough hotel."
+    }
+  ]
+}

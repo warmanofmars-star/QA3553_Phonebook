@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melinda",
+  "lastName": "Cruz",
+  "phone": "0528416820",
+  "email": "user_821aa9af07@example.com",
+  "address": "0369 Gabriel Hollow, Wallacetown, WA 68310",
+  "description": "Young social physical laugh prove."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7c34abf3-9ec2-4bf0-b2f6-43ffdd1952dd"
+}

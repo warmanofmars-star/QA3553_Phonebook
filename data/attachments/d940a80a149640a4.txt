@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "40b51f14-8edd-456e-84b6-91c6c1ac8be2",
+      "name": "Anthony",
+      "lastName": "Cannon",
+      "email": "user_e5bd166544@example.com",
+      "phone": "0515034491",
+      "address": "6329 Spencer Lane Suite 762, Normanchester, OH 25168",
+      "description": "Consumer hold pay nor popular modern radio."
+    }
+  ]
+}

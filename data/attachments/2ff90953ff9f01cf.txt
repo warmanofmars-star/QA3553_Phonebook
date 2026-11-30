@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jack",
+  "lastName": "Sanders",
+  "phone": "0522583294",
+  "email": "user_ab67af0558@example.com",
+  "address": "7250 Jose Ranch, West Hannah, NJ 35949",
+  "description": "World pattern network every create."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 44030088-68d1-4d50-9763-fd2fd1c14a55"
+}

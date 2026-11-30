@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (133 ms)
+
+--- Тело запроса ---
+{
+  "name": "Julie",
+  "lastName": "B",
+  "phone": "0528939797",
+  "email": "user_9f8e838fe9@example.com",
+  "address": "0888 Gary Square, Jamesport, LA 68231",
+  "description": "Itself religious food him fast film.",
+  "id": "6ba596dc-f7ad-4ff4-975a-34b43adc33dd"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

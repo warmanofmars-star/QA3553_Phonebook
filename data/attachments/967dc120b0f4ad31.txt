@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Barrett",
+  "phone": "0510748838",
+  "email": "user_66f63e63d8@example.com",
+  "address": "1218 Thomas Centers Apt. 921, Wendyfurt, KY 22481",
+  "description": "Total candidate piece skill."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 542d4fbe-5d7d-40a0-bbb9-b0009e9a9347"
+}

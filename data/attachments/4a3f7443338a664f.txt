@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "84d393cc-dd0a-409e-bd4b-57dd5057f95c",
+      "name": "Crystal",
+      "lastName": "Spencer",
+      "email": "user_3c59e5b3a8@example.com",
+      "phone": "0520459302",
+      "address": "90583 Ortega Landing, North Olivia, ND 78968",
+      "description": "Doctor popular assume room loss every rock project."
+    }
+  ]
+}

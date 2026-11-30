@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "10bf1867-0501-43cd-b47d-c38da8df4f93",
+      "name": "Brooke",
+      "lastName": "Short",
+      "email": "user_4986721aee@example.com",
+      "phone": "0524997948",
+      "address": "580 Harrison Glens Suite 219, Lake Ashleyland, HI 25003",
+      "description": "Beat language very power be."
+    }
+  ]
+}

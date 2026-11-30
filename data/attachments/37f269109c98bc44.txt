@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4c441647-627c-4fb5-882e-271c9734420d",
+      "name": "Kathy",
+      "lastName": "Anderson",
+      "email": "user_4e371e64a2@example.com",
+      "phone": "0519992393",
+      "address": "738 Thomas Extensions, Port Markburgh, HI 12028",
+      "description": "Although return management audience of establish on."
+    }
+  ]
+}

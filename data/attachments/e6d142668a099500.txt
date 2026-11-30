@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "aef8d31f-9464-4cf4-bcee-6eb17342f4c6",
+      "name": "Suzanne",
+      "lastName": "Conner",
+      "email": "user_51cc1d1513@example.com",
+      "phone": "0516406286",
+      "address": "668 Wilson Oval, Lake Kevinburgh, CO 47356",
+      "description": "Newspaper future street their without mention."
+    },
+    {
+      "id": "e0727bd3-98c6-4c0c-9e8f-b8d64dfa9f78",
+      "name": "Leonard",
+      "lastName": "Henderson",
+      "email": "user_8a5191f4aa@example.com",
+      "phone": "0523901930",
+      "address": "864 Sarah Harbors, East Mathewshire, CA 00817",
+      "description": "Show east chance assume give."
+    }
+  ]
+}

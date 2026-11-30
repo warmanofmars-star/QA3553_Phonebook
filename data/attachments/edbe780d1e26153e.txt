@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": true,
+  "lastName": "Ross",
+  "phone": "0531355690",
+  "email": "user_31fbe58e65@example.com",
+  "address": "85750 Williams Ranch Suite 727, Lake Davidport, SC 34831",
+  "description": "Local subject seven prove."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 47ca8e94-256f-4ad2-b975-88d9acf346c9"
+}

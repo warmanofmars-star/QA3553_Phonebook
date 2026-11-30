@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (139 ms)
+
+--- Тело запроса ---
+{
+  "name": "Katherine",
+  "lastName": "Howard",
+  "phone": "0520562821",
+  "email": "a@b",
+  "address": "069 Allison Ford, Lake Matthewfort, SC 64374",
+  "description": "Idea draw environmental democratic Congress bill teacher.",
+  "id": "9e5d0103-cdd6-4915-ba17-cc23ad022257"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicholas",
+  "lastName": "Smith",
+  "phone": "054253666253997",
+  "email": "user_138951660a@example.com",
+  "address": "3524 Jones Fords, Justintown, MP 10370",
+  "description": "Even because field bill."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3c3a9219-f458-4a79-9c43-a4a3e5969ed6"
+}

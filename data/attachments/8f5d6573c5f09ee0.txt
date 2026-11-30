@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (88 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "207bb61d-3709-4568-ad73-6cb9c40e49a1",
+      "name": "Cindy",
+      "lastName": "Wilson",
+      "email": "user_15fc7db2fb@example.com",
+      "phone": "0523885129",
+      "address": "0493 Hodge Knolls, North Sarah, MH 10561",
+      "description": "Determine control ball indicate business wish."
+    }
+  ]
+}

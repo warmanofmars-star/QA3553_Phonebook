@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d3c6e4dd-5703-456c-b362-2efa68886107",
+      "name": "Sean",
+      "lastName": "Ware",
+      "email": "user_83886b8dba@example.com",
+      "phone": "0531563851",
+      "address": "08225 Dana Knoll, New Tracyhaven, CA 18469",
+      "description": "Air consider hour big identify vote beat."
+    }
+  ]
+}

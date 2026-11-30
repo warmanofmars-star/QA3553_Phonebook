@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "A",
+  "lastName": "Allen",
+  "phone": "0524871253",
+  "email": "user_01b6f4d57f@example.com",
+  "address": "030 Moore Trail Suite 531, Garciaside, MA 15076",
+  "description": "Bar across instead far official."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 79eaf15d-2105-4e1a-86ba-edcdfb1f1276"
+}

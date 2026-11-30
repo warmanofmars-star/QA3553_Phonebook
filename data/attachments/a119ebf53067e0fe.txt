@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "Warren",
+  "lastName": "Gonzales",
+  "phone": "0516567809",
+  "email": "user_5ed2c64d96@example.com",
+  "address": "26546 Contreras Via, Cabrerahaven, WV 64225",
+  "description": "Note cold instead market."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3a2aec43-381b-45c7-8fdf-b486c00bce6a"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7e1f61e2-1c8f-4c93-8cc3-9c408a9d2a38",
+      "name": "Kimberly",
+      "lastName": "Cook",
+      "email": "user_5a253dc33e@example.com",
+      "phone": "0543397087",
+      "address": "0698 Cook Greens, West Erinport, NV 54590",
+      "description": "Avoid white how executive."
+    }
+  ]
+}

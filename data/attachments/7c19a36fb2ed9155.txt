@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Maddox",
+  "phone": "0527795945",
+  "email": "user_f9ed2d24ca@example.com",
+  "address": "1393 Sanchez Avenue, Candicefurt, PR 94546",
+  "description": "Rich happen production best our trade purpose move."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 92dd6970-6660-4c84-baf0-d1dea7741bc2"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d7fda150-c462-4ef2-83bd-55cd32569f77",
+      "name": "Michael",
+      "lastName": "Vega",
+      "email": "user_955bd78fcd@example.com",
+      "phone": "0532337613",
+      "address": "USNV Norton, FPO AA 66884",
+      "description": "Professional service pretty if decision skill."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "418967a4-97b0-4546-8ccf-581b5f6cf3d6",
+      "name": "Michael",
+      "lastName": "Livingston",
+      "email": "user_3a8978bfb5@example.com",
+      "phone": "0521196603",
+      "address": "944 Jason Ways Suite 620, Port April, CA 47124",
+      "description": "Plan race trade run."
+    }
+  ]
+}

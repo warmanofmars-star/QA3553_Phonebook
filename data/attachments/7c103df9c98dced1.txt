@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chelsea",
+  "lastName": "Smith",
+  "phone": "0598169817",
+  "email": "user_232dc30afd@example.com",
+  "address": "81927 Seth Branch, Jonathanmouth, VA 86415",
+  "description": "Explain white fund manager name of."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7f69ade7-da94-4996-ac76-e38a6278cb62"
+}

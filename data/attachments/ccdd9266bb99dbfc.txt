@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b23376df-6c3b-40f1-98f8-42334f5c2576",
+      "name": "Corey",
+      "lastName": "Sims",
+      "email": "user_817ad2e928@example.com",
+      "phone": "0514432240",
+      "address": "58581 Brandon Manor, South Jacob, MA 88186",
+      "description": "Character beat month manager now."
+    }
+  ]
+}

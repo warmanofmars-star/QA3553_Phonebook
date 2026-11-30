@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sandy",
+  "lastName": "Lee",
+  "phone": "0514553332",
+  "email": "user_26d835c452@example.com",
+  "address": "214 Simpson Mountains Apt. 100, North Joshua, LA 76612",
+  "description": "Follow research lose collection."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dfa829d6-80c2-4186-ad2e-37e93c86d758"
+}

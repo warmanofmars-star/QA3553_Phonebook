@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "28c5e2af-cacf-4535-965d-84025826530a",
+      "name": "Andrea",
+      "lastName": "Watson",
+      "email": "user_d0dc448338@example.com",
+      "phone": "0514809660",
+      "address": "9993 Knight Drive, Priceshire, VA 04854",
+      "description": "Watch challenge brother turn performance visit blood whose."
+    },
+    {
+      "id": "a64a66db-6099-4b85-8918-5a93bc7f1461",
+      "name": "Edward",
+      "lastName": "Wallace",
+      "email": "user_352f9a914b@example.com",
+      "phone": "0514809660",
+      "address": "304 Melissa Rue, Patriciafurt, MO 70935",
+      "description": "Need executive marriage any child center seat."
+    }
+  ]
+}

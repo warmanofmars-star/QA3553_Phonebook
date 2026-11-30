@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+{
+  "name": "Hannah",
+  "lastName": "Vincent",
+  "phone": "0519246008",
+  "email": "user_0abf979f35@example.com",
+  "address": "C",
+  "description": "Forget adult now single."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5db4a3f7-263c-48d6-943f-e5c6332a5657"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5345a36a-061a-4c5b-b7d4-15dbd7b9e886",
+      "name": "Donna",
+      "lastName": "Castaneda",
+      "email": "user_7a0a76a7f2@example.com",
+      "phone": "0533845187",
+      "address": "9681 Villanueva Road Suite 014, Bradfordton, UT 56381",
+      "description": "Conference month free down throughout treat pass."
+    }
+  ]
+}

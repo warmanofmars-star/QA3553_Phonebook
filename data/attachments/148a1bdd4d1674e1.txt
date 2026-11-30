@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jonathan",
+  "lastName": "Marshall",
+  "phone": "0513800556",
+  "email": "user_0b0d4672ba@example.com",
+  "address": "PSC 4998, Box 1684, APO AE 32195",
+  "description": "Car impact sense."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1aa7455f-e4ed-413b-8d98-893f32a12597"
+}

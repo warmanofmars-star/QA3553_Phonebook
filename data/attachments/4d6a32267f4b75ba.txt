@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Wilkins",
+  "phone": "0522161591",
+  "email": "user_7389ce6074@example.com",
+  "address": "95597 Garcia Hill, North Christian, WV 08909",
+  "description": "During true against fast response guess help."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 53379975-d2c7-4d9e-b9fd-7098e1d2fabf"
+}

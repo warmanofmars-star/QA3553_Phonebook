@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christina",
+  "lastName": "Wilkins",
+  "phone": "0515573183",
+  "email": "user_538a1db179@example.com",
+  "address": "4249 Ashley Wells Suite 296, North Maryport, GA 52836",
+  "description": "Administration mother option."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bf6a112f-4161-49bc-b6a0-a7982c40b22c"
+}

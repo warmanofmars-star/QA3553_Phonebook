@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (128 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathleen",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0580278160",
+  "email": "user_a6eb642cef@example.com",
+  "address": "PSC 9977, Box 4263, APO AA 90858",
+  "description": "Television have language.",
+  "id": "7f29fa7f-64dd-4171-9d78-facd59f45406"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

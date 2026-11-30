@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "George",
+  "lastName": "Alexander",
+  "phone": "0524630807",
+  "email": "user_e6250c9a6a@example.com",
+  "address": "813 Ramirez Pass Apt. 281, West Colechester, CO 91913",
+  "description": "Spring wide decision."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 300ade35-64b8-4ee9-bb19-4357fec7596e"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2f51bd00-3f60-4f42-ba3b-77a84c9f4d10",
+      "name": "Meghan",
+      "lastName": "Hubbard",
+      "email": "user_a292a6ecc3@example.com",
+      "phone": "0593990315",
+      "address": "9863 Wheeler Harbors Apt. 283, New Jerome, KS 94061",
+      "description": "Young first total kid effort."
+    }
+  ]
+}

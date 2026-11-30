@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marilyn",
+  "lastName": "Pope",
+  "phone": "0518737968",
+  "email": "user@",
+  "address": "4724 Mcguire Stravenue Apt. 353, Arroyoport, ND 36062",
+  "description": "Past answer his accept result.",
+  "id": "002e43f9-b247-45db-9a6d-b59a98d74018"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T13:47:10",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

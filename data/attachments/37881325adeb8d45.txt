@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+{
+  "name": "Paul",
+  "lastName": "Griffin",
+  "phone": "0526899851",
+  "email": "user_433a6cff96@example.com",
+  "address": "80163 Johnston Lake, West Jonathan, NJ 08927",
+  "description": "Short party security soldier somebody they against like."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6de9f499-a009-46ce-93fb-db251b912a5c"
+}

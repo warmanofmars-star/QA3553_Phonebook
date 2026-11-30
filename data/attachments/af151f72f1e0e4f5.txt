@@ -1,0 +1,24 @@
+13:49:43 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+13:49:43 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+13:49:45 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (396 ms)
+13:49:45 [INFO   ] API: Токен добавлен в заголовки сессии
+13:49:45 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+13:49:45 [INFO   ] STEP: Войти как user_db94d9d9d4@example.com
+13:49:46 [INFO   ] API: POST /v1/contacts -> 200 (95 ms)
+13:49:46 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:49:46 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+13:49:46 [INFO   ] STEP: Открыть карточку контакта 0519650978
+13:49:47 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+13:49:47 [INFO   ] STEP: Изменить поля формы редактирования
+13:49:47 [INFO   ] STEP: Изменить поле address на '   '
+13:49:47 [INFO   ] STEP: Нажать Save в форме редактирования
+13:49:47 [INFO   ] API: GET /v1/contacts -> 200 (90 ms)
+13:49:49 [INFO   ] API: GET /v1/contacts -> 200 (90 ms)
+13:49:50 [INFO   ] API: GET /v1/contacts -> 200 (90 ms)
+13:49:51 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:49:52 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:49:53 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:49:53 [INFO   ] API: GET /v1/contacts -> 200 (89 ms)
+13:49:53 [INFO   ] API: GET /v1/contacts -> 200 (92 ms)
+13:49:53 [INFO   ] API: DELETE /v1/contacts/6d5c6456-c2c1-4288-961d-75a249de6c70 -> 200 (94 ms)
+13:49:56 [INFO   ] DRIVER: Видео 080f8484a4f9c2c3cdea9e1ce0f844f2.mp4 прикреплено к отчёту

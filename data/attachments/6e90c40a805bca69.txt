@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Davis",
+  "phone": "0528874358",
+  "email": "user_375c1ffbcd@example.com",
+  "address": "54739 Brooke Road Suite 234, Herreraville, FM 04835",
+  "description": "Huge example light reason media lose."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0e53450d-2066-46d8-a2a9-b88c6f959b6b"
+}

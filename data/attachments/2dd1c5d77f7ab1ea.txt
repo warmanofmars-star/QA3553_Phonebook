@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "545f5d8b-1d0f-4a66-b014-8e942b209590",
+      "name": "Sandra",
+      "lastName": "Rodriguez",
+      "email": "user_5db41938d4@example.com",
+      "phone": "0514046701",
+      "address": "786 Griffin Unions, North Walter, LA 16379",
+      "description": "Court improve wish."
+    }
+  ]
+}

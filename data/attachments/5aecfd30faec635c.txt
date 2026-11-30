@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shelby",
+  "lastName": "Hanson",
+  "phone": "0519650978",
+  "email": "user_ac4b7f2be2@example.com",
+  "address": "600 Murray Dale, Andrewberg, ND 74193",
+  "description": "Level service mention west character campaign."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6d5c6456-c2c1-4288-961d-75a249de6c70"
+}

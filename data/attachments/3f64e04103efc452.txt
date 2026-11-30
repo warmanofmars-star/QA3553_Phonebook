@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Emily",
+  "lastName": "Davis",
+  "phone": "0528879270",
+  "email": "user_1a1595718a@example.com",
+  "address": "335 Joseph Port, Perezbury, WV 81997",
+  "description": "Them determine sport movie."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 94c389c9-8c42-42a7-90d5-9db1b736a21d"
+}

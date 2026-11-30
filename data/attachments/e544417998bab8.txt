@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cheryl",
+  "lastName": "Sandoval",
+  "phone": "0518787615",
+  "email": "user_7cdb86489f@example.com",
+  "address": "PSC 5037, Box 4709, APO AA 44608",
+  "description": "Light soldier visit whether factor may so."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 02a27585-c940-4885-b7d8-07c1d6db80b2"
+}

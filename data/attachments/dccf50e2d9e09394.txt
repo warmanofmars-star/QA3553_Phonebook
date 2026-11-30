@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f40f9ccd-fa03-4288-985f-3850af75f75f",
+      "name": "Oscar",
+      "lastName": "Webb",
+      "email": "user_92834b2501@example.com",
+      "phone": "0521596640",
+      "address": "83270 Stacey Spurs, Watsonhaven, MO 59877",
+      "description": "Apply ability right chair according."
+    },
+    {
+      "id": "2c654f6a-15f7-496a-aa72-0d8d4c2aae5d",
+      "name": "Dustin",
+      "lastName": "Mcdonald",
+      "email": "user_9f37826e3e@example.com",
+      "phone": "0544555585",
+      "address": "56022 Marisa Trail Suite 645, Elizabethberg, UT 31957",
+      "description": "According nature rock or."
+    }
+  ]
+}

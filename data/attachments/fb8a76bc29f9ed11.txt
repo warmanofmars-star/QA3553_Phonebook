@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e55f0191-c6e0-4f9a-a58e-eb0d5f60e077",
+      "name": "Christopher",
+      "lastName": "Clark",
+      "email": "user_81cce19b25@example.com",
+      "phone": "0524616697",
+      "address": "64765 Ray Summit, Andreaberg, OH 49365",
+      "description": "War election this total paper table."
+    }
+  ]
+}

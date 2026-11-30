@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3c3a9219-f458-4a79-9c43-a4a3e5969ed6",
+      "name": "Nicholas",
+      "lastName": "Smith",
+      "email": "user_138951660a@example.com",
+      "phone": "054253666253997",
+      "address": "3524 Jones Fords, Justintown, MP 10370",
+      "description": "Even because field bill."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tonya",
+  "lastName": "Cox",
+  "phone": "0522534212",
+  "email": "@example.com",
+  "address": "700 Daniels Overpass, Amandamouth, SD 28233",
+  "description": "Grow area require before.",
+  "id": "cda21412-6ddf-41a6-85c2-4ecb7c2d04e4"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-11-30T13:47:33",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

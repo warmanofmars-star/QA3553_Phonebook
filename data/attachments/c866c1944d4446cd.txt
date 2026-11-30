@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Luna",
+  "phone": "0530215601",
+  "email": "user_5ac182dd82@example.com",
+  "address": "26805 Mark Loaf, Port Lindsayfurt, IL 84967",
+  "description": "Find minute offer including both."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4cfa8984-6fcb-42b8-8ee8-611d56e02df8"
+}

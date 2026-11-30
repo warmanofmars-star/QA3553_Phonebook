@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+{
+  "name": "Annette",
+  "lastName": "Campbell",
+  "phone": "0527120593",
+  "email": "user_075ca93c19@example.com",
+  "address": "3596 Jimenez Ramp, North Leslieburgh, CA 72298",
+  "description": "Store hit improve."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: af650c23-d456-4a78-b173-c5b519244830"
+}

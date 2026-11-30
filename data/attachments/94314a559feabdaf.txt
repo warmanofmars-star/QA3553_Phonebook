@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Deanna",
+  "lastName": "Garcia",
+  "phone": "0510203866",
+  "email": "user_2096607d04@example.com",
+  "address": "36032 James Expressway Apt. 637, West Julie, WI 59241",
+  "description": "Past main land task method."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 80dea7b7-c00c-4460-a4b3-e05f6dad71b2"
+}

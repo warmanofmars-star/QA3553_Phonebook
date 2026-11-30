@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrea",
+  "lastName": "Watson",
+  "phone": "0514809660",
+  "email": "user_d0dc448338@example.com",
+  "address": "9993 Knight Drive, Priceshire, VA 04854",
+  "description": "Watch challenge brother turn performance visit blood whose."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 28c5e2af-cacf-4535-965d-84025826530a"
+}

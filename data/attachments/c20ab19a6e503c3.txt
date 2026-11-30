@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "adac4db8-b80f-49ff-8c87-4fe73a96051a",
+      "name": "Glenn",
+      "lastName": "Burgess",
+      "email": "user_d6070ebaf1@example.com",
+      "phone": "0521002600",
+      "address": "97206 Angela Street, Brownshire, WY 11019",
+      "description": "Center some front tax choice rather do."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Paul",
+  "lastName": "Olsen",
+  "phone": "0560967450",
+  "email": "user_1b8f1a4168@example.com",
+  "address": "5099 Guerra Throughway Apt. 862, North David, IN 02591",
+  "description": "Organization popular strategy want seven step through."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5e2757ed-ab88-4a89-be6b-c0361f0bcef8"
+}

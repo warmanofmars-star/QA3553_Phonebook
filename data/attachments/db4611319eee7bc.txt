@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Caitlin",
+  "lastName": "Velez",
+  "phone": "0532539873",
+  "email": "user_e63bcf61a4@example.com",
+  "address": "74674 Jeffrey Falls Suite 712, Jeffreyberg, ND 39246",
+  "description": "Air trouble world hundred civil really."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5be802e2-149e-44d5-9e45-ccbeb98e8a53"
+}

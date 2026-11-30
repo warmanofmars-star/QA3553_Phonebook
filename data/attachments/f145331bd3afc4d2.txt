@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ccc4caad-a905-40d7-9b50-44358ac8c472",
+      "name": "Lacey",
+      "lastName": "Rios",
+      "email": "user_209609aeb1@example.com",
+      "phone": "0520547142",
+      "address": "40648 Jessica Brook Apt. 882, New Amy, ME 74820",
+      "description": null
+    }
+  ]
+}

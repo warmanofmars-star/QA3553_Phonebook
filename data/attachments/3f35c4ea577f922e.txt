@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (134 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebecca",
+  "lastName": "Gomez",
+  "phone": "0520742975",
+  "email": "",
+  "address": "415 Kurt Ports Apt. 477, East Christinabury, MO 76064",
+  "description": "Cut national garden.",
+  "id": "64e40610-158d-4f4c-b2e6-3b9a4a04e62f"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

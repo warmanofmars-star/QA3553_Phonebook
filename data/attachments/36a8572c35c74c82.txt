@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (141 ms)
+
+--- Тело запроса ---
+{
+  "name": "Samantha",
+  "lastName": "Rose",
+  "phone": "0525724130",
+  "email": "user_7fe05fd488@example.com",
+  "address": "940 Palmer Wells Apt. 786, Lake Danielton, CO 67537",
+  "description": "Picture why mother mean benefit.",
+  "id": "bce210c2-7b93-464e-a1d9-eb4c288869db"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

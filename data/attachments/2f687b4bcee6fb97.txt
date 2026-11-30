@@ -1,0 +1,14 @@
+13:48:01 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (398 ms)
+13:48:01 [INFO   ] API: Токен добавлен в заголовки сессии
+13:48:02 [INFO   ] API: POST /v1/contacts -> 200 (113 ms)
+13:48:02 [INFO   ] API: GET /v1/contacts -> 200 (115 ms)
+13:48:02 [INFO   ] PW: Переход по ссылке: https://telranedu.pages.dev/login
+13:48:02 [INFO   ] PW: Ввод данных в поле формы...
+13:48:02 [INFO   ] PW: Ввод данных в поле формы...
+13:48:02 [INFO   ] PW: Клик по элементу: 'Login'
+13:48:02 [INFO   ] STEP: Дождаться перехода на страницу контактов
+13:48:03 [INFO   ] STEP: Открыть форму добавления через меню ADD
+13:48:03 [INFO   ] STEP: Заполнить форму добавления контакта 0525365315
+13:48:03 [INFO   ] STEP: Нажать Save
+13:48:08 [INFO   ] API: GET /v1/contacts -> 200 (110 ms)
+13:48:08 [INFO   ] API: DELETE /v1/contacts/279e3958-41ba-4322-a9d1-939765fa004c -> 200 (113 ms)

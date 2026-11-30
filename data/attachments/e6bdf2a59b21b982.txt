@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "13eb6f52-bb8b-4bcd-a99f-e7ef70714af9",
+      "name": "Steven",
+      "lastName": "Spencer",
+      "email": "user_48f4bbf958@example.com",
+      "phone": "0530638097",
+      "address": "84727 Cory Well, East Patrick, KS 21387",
+      "description": "Director data perform onto hair can behavior where."
+    }
+  ]
+}

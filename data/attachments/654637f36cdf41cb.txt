@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0196d4c5-6e8b-4bfb-824e-8695cf9f515d",
+      "name": "Rebecca",
+      "lastName": "Moreno",
+      "email": "user_05015af820@example.com",
+      "phone": null,
+      "address": "99014 Brown River Suite 850, North John, NM 15211",
+      "description": "Artist begin summer wait beat."
+    }
+  ]
+}

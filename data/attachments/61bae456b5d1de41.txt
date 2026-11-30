@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+{
+  "name": "Crystal",
+  "lastName": "Spencer",
+  "phone": "0520459302",
+  "email": "user_3c59e5b3a8@example.com",
+  "address": "90583 Ortega Landing, North Olivia, ND 78968",
+  "description": "Doctor popular assume room loss every rock project."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 84d393cc-dd0a-409e-bd4b-57dd5057f95c"
+}

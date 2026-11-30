@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (141 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Arnold",
+  "phone": "0525560261",
+  "email": "user_94291e3dd9@example.com",
+  "address": "92476 Reynolds Trafficway, Harveyborough, HI 82908",
+  "description": "Next quite return trade station.",
+  "id": "3b3cbbcb-2e8d-48a5-bab4-dc04ea4d1843"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

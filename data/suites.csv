@@ -1,347 +1,308 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","1260","Обрыв сети: нет необработанных исключений страницы [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","319","test_api_registration_password[no-lowercase] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"","12","test_api_contact_payload_variations[phone-short] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
-"","12","test_api_contact_payload_variations[name-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"Позитивный тест: Успешная авторизация через API (Sandbox)","362","test_api_login_success [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_login (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","289","test_api_contact_field_validation[phone-space] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","135","test_api_update_contact_field_validation[last-name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","81","test_api_invalid_tokens[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...-401-Синтаксически похожий, но фейковый JWT] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","270","test_api_update_contact_field_validation[description-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","105","test_api_update_contact_field_validation[address-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Тело text/plain вместо JSON — ошибка клиента, сервер должен ответить 4xx (в идеале 415), а не падать.","10","test_api_wrong_content_type_is_client_error [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_security_logic (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","111","test_api_update_contact_field_validation[description-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","52","test_api_update_contact_field_validation[phone-letters] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","91","test_api_contact_field_validation[email-nothing-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: без email или пароля (или с пустым) пользователь не создаётся.
-
-Второе поле валидно. Состояние проверяем так:
-  * пароль не принят — тот же email потом свободен: регистрация с валидным паролем даёт 200;
-  * email не принят — входа с этим телом запроса нет (у пользователя нет логина, который
-    можно было бы занять повторной регистрацией).","272","test_api_registration_required_fields[password-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"POST -> список -> PUT -> список -> DELETE -> список.","387","test_api_contact_lifecycle [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_lifecycle (API)","",""
-"","52","test_api_contact_payload_variations[no-phone] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_payload_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","77","test_api_update_contact_field_validation[name-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Контакт, повторяющий email или телефон ранее созданного, не сохраняется,
-а сервер отвечает 409 (SRS T32, T45; Swagger: 409 Duplicate contact fields).","124","test_api_add_contact_duplicate[email] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_add_contact (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","90","test_api_contact_field_validation[name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","51","test_api_update_contact_field_validation[phone-len-9] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","118","test_api_contact_field_validation[last-name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Пользователь A не может изменить контакт пользователя B через PUT.","164","test_api_bola_cannot_update_others_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"Пользователь A не видит контакт пользователя B в своём списке.
-Отдельного GET по id в Swagger нет, поэтому чтение чужих данных возможно только через список.","139","test_api_bola_cannot_read_others_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","381","test_api_registration_password[cyrillic-letter] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_registration_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","384","test_api_registration_password[len-16] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_registration_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","318","test_api_registration_password[special-not-from-list] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","92","test_api_contact_field_validation[email-nothing-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","108","test_api_update_contact_field_validation[email-cyrillic] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","51","test_api_update_contact_field_validation[phone-dash] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","118","test_api_contact_field_validation[phone-len-10] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: без email или пароля (или с пустым) пользователь не создаётся.
-
-Второе поле валидно. Состояние проверяем так:
-  * пароль не принят — тот же email потом свободен: регистрация с валидным паролем даёт 200;
-  * email не принят — входа с этим телом запроса нет (у пользователя нет логина, который
-    можно было бы занять повторной регистрацией).","284","test_api_registration_required_fields[password-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"Swagger: DELETE /v1/contacts/{id} -> 404 'Contact not found'.
-Для пользователя A чужой контакт — тоже 'не найден'.","40","test_api_delete_missing_contact_returns_404[nonexistent] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_security_logic (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","113","test_api_update_contact_field_validation[description-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","627","test_pw_login_success[chromium] [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_login (API)","",""
-"Swagger: DELETE /v1/contacts/{id} -> 404 'Contact not found'.
-Для пользователя A чужой контакт — тоже 'не найден'.","121","test_api_delete_missing_contact_returns_404[foreign] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_security_logic (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","48","test_api_update_contact_field_validation[last-name-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","5757","Сбой действия виден пользователю: POST 500 [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"","523","Пустой список: видно сообщение о пустом списке [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","305","test_api_registration_email[nothing-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","113","test_api_update_contact_field_validation[name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","119","test_api_contact_field_validation[address-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","107","test_api_update_contact_field_validation[description-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","49","test_api_update_contact_field_validation[name-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","51","test_api_update_contact_field_validation[address-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","355","test_api_registration_password[no-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","72","test_api_update_contact_field_validation[email-no-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","5681","Сбой действия виден пользователю: POST обрыв сети [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","124","test_api_contact_field_validation[address-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","52","test_api_update_contact_field_validation[phone-plus] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","199","test_api_update_contact_field_validation[last-name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","230","test_api_invalid_tokens[Bearer invalid_token_12345-401-Абсолютно невалидный токен] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
 "В ContactDto (Swagger) есть поле id. Нельзя, чтобы клиент мог им управлять:
-создание контакта с id чужого контакта не должно перезаписать чужие данные.","221","test_api_mass_assignment_foreign_id [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","85","test_api_contact_field_validation[phone-len-9] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Тело типичной ошибки валидации (400) соответствует ErrorMessageDto из Swagger,
-а status в теле совпадает с HTTP-статусом ответа.","13","test_api_validation_error_body [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
-"","10543","401 на список: переход на страницу входа [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","123","test_api_contact_field_validation[email-cyrillic] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+создание контакта с id чужого контакта не должно перезаписать чужие данные.","559","test_api_mass_assignment_foreign_id [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","728","test_api_registration_password[no-digit] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","49","test_api_update_contact_field_validation[email-two-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","10696","Сбой списка: нет вечной загрузки [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","86","test_api_contact_field_validation[last-name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","185","test_api_update_contact_field_validation[phone-len-16] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","108","test_api_update_contact_field_validation[name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","195","test_api_update_contact_field_validation[name-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","105","test_api_update_contact_field_validation[last-name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","59","test_api_invalid_tokens[None-401-Запрос вообще без заголовка Authorization] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_auth_security (API)","",""
-"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","338","test_api_registration_email[cyrillic] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_registration_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","363","test_api_registration_email[one-char-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","155","test_api_contact_field_validation[phone-len-15] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","129","test_api_update_contact_field_validation[phone-absent] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"","1163","Двойной клик по Save: ровно один POST [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","112","test_api_contact_field_validation[email-min-a@b] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","86","test_api_contact_field_validation[phone-plus] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","107","test_api_update_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contacts (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","118","test_api_contact_field_validation[name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","86","test_api_contact_field_validation[phone-len-16] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","70","test_api_update_contact_field_validation[address-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","305","test_api_registration_password[len-7] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","97","test_api_contact_field_validation[address-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","86","test_api_contact_field_validation[phone-letters] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","351","test_api_registration_password[len-15] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"","5679","Сбой действия виден пользователю: DELETE 500 [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","340","test_api_registration_email[one-char-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"","44","test_api_contact_payload_variations[name-boolean] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_payload_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","114","test_api_update_contact_field_validation[phone-len-10] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","130","test_api_update_contact_field_validation[email-empty] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","106","test_api_update_contact_field_validation[phone-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","311","test_api_registration_password[no-digit] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","103","test_api_update_contact_field_validation[address-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","91","test_api_contact_field_validation[phone-dash] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","87","test_api_contact_field_validation[last-name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Повторный DELETE того же контакта не должен ни падать, ни рапортовать об успехе.
-Точный код ответа проверяет test_api_delete_missing_contact_returns_404.","81","test_api_delete_idempotency [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"","12","test_api_contact_payload_variations[no-name] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
-"","41","test_api_contact_payload_variations[email-empty] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_payload_validation (API)","",""
-"Ответы о контактах (создание и список) не содержат полей password/hash, токена и пароля.","79","test_api_contact_responses_do_not_expose_credentials [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","104","test_api_update_contact_field_validation[email-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"","1294","Сбой PUT: форма редактирования не закрывается, введённое не теряется [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","155","test_api_contact_field_validation[phone-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"Позитивный тест: Успешная авторизация через API (Sandbox)","160","test_api_login_success [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_login (API)","",""
-"","1482","Сбой PUT: карточка и бэкенд хранят старое значение [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","128","test_api_contact_field_validation[name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","1360","Сбой DELETE: карточка осталась, контакт на бэкенде на месте [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
-"","45","test_api_add_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_add_contact (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","120","test_api_contact_field_validation[last-name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","351","test_api_registration_email[two-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"Ответы регистрации и логина не содержат полей password/hash и самого пароля.","332","test_api_auth_responses_do_not_expose_password [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
-
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","71","test_api_update_contact_field_validation[last-name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","84","test_api_delete_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_delete (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","121","test_api_contact_field_validation[description-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","345","test_api_registration_password[no-uppercase] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"","5826","Сбой действия виден пользователю: PUT 500 [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","118","test_api_contact_field_validation[name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","1310","Сбой POST: контакт не создан, введённые данные остались в форме [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
-"Пользователь A не может удалить контакт пользователя B.","156","test_api_bola_cannot_delete_others_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","122","test_api_contact_field_validation[email-two-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","185","test_api_update_contact_field_validation[address-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "POST на эндпоинт, который принимает только DELETE, должен быть отклонён
 ошибкой клиента и не должен ничего удалить.
 Раньше тест ожидал именно 405, но в Swagger 405 не описан, а 403 от Spring Security —
-тоже корректный отказ. Поэтому проверяем суть, а не конкретную цифру.","49","test_api_unsupported_method_is_rejected [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
-"Негативные тесты авторизации через API без утечки пароля в параметры отчета","261","test_api_login_negative[wrong_email-401-Несуществующий email] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_login (API)","",""
-"","1135","Двойной клик по Save: на бэкенде ровно один контакт [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","316","test_api_registration_email[nothing-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+тоже корректный отказ. Поэтому проверяем суть, а не конкретную цифру.","196","test_api_unsupported_method_is_rejected [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"","84","test_api_contact_payload_variations[name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","318","test_api_contact_field_validation[phone-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","106","test_api_update_contact_field_validation[name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","186","test_api_update_contact_field_validation[phone-space] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","311","test_api_contact_field_validation[email-two-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","340","test_api_contact_field_validation[phone-len-15] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","312","test_api_contact_field_validation[last-name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","50","test_api_update_contact_field_validation[name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","253","test_api_update_contact_field_validation[address-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","49","test_api_update_contact_field_validation[email-nothing-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","118","test_api_contact_field_validation[description-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","189","test_api_update_contact_field_validation[last-name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","5875","Сбой действия виден пользователю: DELETE 500 [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","52","test_api_update_contact_field_validation[phone-len-16] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","67","test_api_invalid_tokens[Bearer -401-Заголовок есть, но токен пустой] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
-"","11","test_api_contact_payload_variations[phone-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","255","test_api_update_contact_field_validation[description-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","132","test_api_update_contact_field_validation[email-absent] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
-"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","110","test_api_invalid_tokens[Basic dXNlcjpwYXNzd29yZA==-401-Подмена схемы (Basic вместо Bearer)] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","186","test_api_update_contact_field_validation[address-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","80","test_api_contact_payload_variations[name-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"","199","test_api_delete_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_delete (API)","",""
+"","1088","test_pw_login_success[chromium] [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_login (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","256","test_api_update_contact_field_validation[phone-len-15] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","197","test_api_update_contact_field_validation[phone-dash] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","1241","Двойной клик по Save: ровно один POST [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","253","test_api_update_contact_field_validation[address-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","338","test_api_contact_field_validation[address-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","261","test_api_update_contact_field_validation[phone-len-10] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","198","test_api_update_contact_field_validation[name-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","196","test_api_update_contact_field_validation[email-nothing-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","199","test_api_update_contact_field_validation[email-nothing-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","260","test_api_update_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contacts (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","338","test_api_contact_field_validation[email-cyrillic] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","285","test_api_invalid_tokens[None-401-Запрос вообще без заголовка Authorization] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_auth_security (API)","",""
+"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","758","test_api_registration_email[one-char-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","293","test_api_contact_field_validation[phone-plus] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","1405","Двойной клик по Save: на бэкенде ровно один контакт [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","275","test_api_contact_field_validation[email-nothing-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","700","test_api_registration_password[no-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","195","test_api_update_contact_field_validation[name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Пользователь A не видит контакт пользователя B в своём списке.
+Отдельного GET по id в Swagger нет, поэтому чтение чужих данных возможно только через список.","344","test_api_bola_cannot_read_others_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"Swagger: DELETE /v1/contacts/{id} -> 404 'Contact not found'.
+Для пользователя A чужой контакт — тоже 'не найден'.","114","test_api_delete_missing_contact_returns_404[nonexistent] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","774","test_api_registration_password[len-15] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","307","test_api_contact_field_validation[last-name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Тело text/plain вместо JSON — ошибка клиента, сервер должен ответить 4xx (в идеале 415), а не падать.","86","test_api_wrong_content_type_is_client_error [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_security_logic (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","200","test_api_update_contact_field_validation[phone-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Контакт, повторяющий email или телефон ранее созданного, не сохраняется,
+а сервер отвечает 409 (SRS T32, T45; Swagger: 409 Duplicate contact fields).","333","test_api_add_contact_duplicate[phone] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_add_contact (API)","",""
+"Пользователь A не может изменить контакт пользователя B через PUT.","419","test_api_bola_cannot_update_others_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","268","test_api_contact_field_validation[email-nothing-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","289","test_api_contact_field_validation[address-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","1634","Сбой PUT: карточка и бэкенд хранят старое значение [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
+"","85","test_api_contact_payload_variations[phone-short] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"","6055","Сбой действия виден пользователю: POST обрыв сети [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"","1614","Сбой DELETE: карточка осталась, контакт на бэкенде на месте [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
+"Ответы о контактах (создание и список) не содержат полей password/hash, токена и пароля.","214","test_api_contact_responses_do_not_expose_credentials [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","720","test_api_registration_password[len-7] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","758","test_api_registration_password[cyrillic-letter] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_registration_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","256","test_api_update_contact_field_validation[email-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","255","test_api_update_contact_field_validation[last-name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Пользователь A не может удалить контакт пользователя B.","426","test_api_bola_cannot_delete_others_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","702","test_api_registration_password[no-lowercase] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"Повторный DELETE того же контакта не должен ни падать, ни рапортовать об успехе.
+Точный код ответа проверяет test_api_delete_missing_contact_returns_404.","231","test_api_delete_idempotency [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","295","test_api_contact_field_validation[address-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Ответы регистрации и логина не содержат полей password/hash и самого пароля.","775","test_api_auth_responses_do_not_expose_password [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_security_logic (API)","",""
+"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","278","test_api_invalid_tokens[Basic dXNlcjpwYXNzd29yZA==-401-Подмена схемы (Basic вместо Bearer)] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","291","test_api_contact_field_validation[name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","348","test_api_contact_field_validation[last-name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Негативные тесты авторизации через API без утечки пароля в параметры отчета","478","test_api_login_negative[wrong_email-401-Несуществующий email] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_login (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","315","test_api_contact_field_validation[phone-letters] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","240","test_api_update_contact_field_validation[phone-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"","1354","Обрыв сети: нет необработанных исключений страницы [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","337","test_api_contact_field_validation[address-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","334","test_api_contact_field_validation[name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","261","test_api_update_contact_field_validation[address-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","239","test_api_update_contact_field_validation[last-name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Swagger: DELETE /v1/contacts/{id} -> 404 'Contact not found'.
+Для пользователя A чужой контакт — тоже 'не найден'.","337","test_api_delete_missing_contact_returns_404[foreign] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_security_logic (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","314","test_api_contact_field_validation[address-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","174","test_api_update_contact_field_validation[phone-plus] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","112","test_api_contact_payload_variations[email-empty] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_payload_validation (API)","",""
 "POST /v1/user/registration/usernamepassword: без email или пароля (или с пустым) пользователь не создаётся.
 
 Второе поле валидно. Состояние проверяем так:
   * пароль не принят — тот же email потом свободен: регистрация с валидным паролем даёт 200;
   * email не принят — входа с этим телом запроса нет (у пользователя нет логина, который
-    можно было бы занять повторной регистрацией).","304","test_api_registration_required_fields[email-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+    можно было бы занять повторной регистрацией).","713","test_api_registration_required_fields[email-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","337","test_api_contact_field_validation[phone-len-10] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","896","Медленный список: сначала индикатор загрузки, потом контакты [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
+"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","742","test_api_registration_email[two-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","308","test_api_contact_field_validation[phone-dash] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","113","test_api_add_contact [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_add_contact (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","51","test_api_update_contact_field_validation[email-nothing-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"Негативные тесты авторизации через API без утечки пароля в параметры отчета","255","test_api_login_negative[wrong_password-401-Неверный пароль] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_login (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","89","test_api_contact_field_validation[address-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","350","test_api_registration_password[len-8] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
-"","11","test_api_contact_payload_variations[name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
-"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","56","test_api_invalid_tokens[Bearer invalid_token_12345-401-Абсолютно невалидный токен] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","155","test_api_contact_field_validation[last-name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","196","test_api_update_contact_field_validation[name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","116","test_api_update_contact_field_validation[email-min-a@b] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","196","test_api_update_contact_field_validation[address-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","107","test_api_update_contact_field_validation[address-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","92","test_api_contact_field_validation[phone-space] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","186","test_api_update_contact_field_validation[email-two-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Негативные тесты авторизации через API без утечки пароля в параметры отчета","477","test_api_login_negative[wrong_password-401-Неверный пароль] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_login (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","350","test_api_contact_field_validation[name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","50","test_api_update_contact_field_validation[name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","240","test_api_update_contact_field_validation[email-empty] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"","10889","Сбой списка: нет вечной загрузки [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","725","test_api_registration_password[special-not-from-list] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","113","test_api_update_contact_field_validation[phone-len-15] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","45","test_api_get_all_contacts [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contacts (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","256","test_api_update_contact_field_validation[name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","253","test_api_invalid_tokens[Bearer -401-Заголовок есть, но токен пустой] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
+"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","724","test_api_registration_email[nothing-after-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","336","test_api_contact_field_validation[description-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","80","test_api_contact_payload_variations[no-name] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","314","test_api_contact_field_validation[last-name-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","701","Пустой список: видно сообщение о пустом списке [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
+"","116","test_api_contact_payload_variations[no-phone] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_payload_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","115","test_api_update_contact_field_validation[last-name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"UI корректно отрисовывает данные, которые вернул бэкенд.
-
-Ответ на GET /v1/contacts подменяется, поэтому тест проверяет только
-отрисовку и не зависит от реальных данных пользователя.
-","574","Изоляция UI: подмена ответа бэкенда (Mocking) [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_mocking (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","231","test_api_update_contact_field_validation[name-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","51","test_api_update_contact_field_validation[phone-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","11","test_api_contact_payload_variations[email-invalid] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
-"","830","Медленный список: сначала индикатор загрузки, потом контакты [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","125","test_api_contact_field_validation[email-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","183","test_api_update_contact_field_validation[phone-letters] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","289","test_api_contact_field_validation[phone-len-16] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","777","test_api_registration_email[one-char-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","728","test_api_registration_email[nothing-before-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","255","test_api_update_contact_field_validation[name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: без email или пароля (или с пустым) пользователь не создаётся.
+
+Второе поле валидно. Состояние проверяем так:
+  * пароль не принят — тот же email потом свободен: регистрация с валидным паролем даёт 200;
+  * email не принят — входа с этим телом запроса нет (у пользователя нет логина, который
+    можно было бы занять повторной регистрацией).","716","test_api_registration_required_fields[password-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","233","test_api_update_contact_field_validation[phone-absent] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","195","test_api_update_contact_field_validation[phone-len-9] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","80","test_api_contact_payload_variations[email-invalid] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"","1507","Сбой POST: контакт не создан, введённые данные остались в форме [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_resilience (API)","",""
+"","85","test_api_contact_payload_variations[phone-spaces] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
 "SRS, раздел 2, модуль 'Delete all contact': Customer — Can't, только Manager.
 
 Раньше здесь был тест, проверявший ОБРАТНОЕ (что удаление проходит успешно),
 да ещё и на пустом списке: у нового sandbox-пользователя контактов нет,
 поэтому ""все удалены"" выполнялось всегда. Теперь контакты создаются заранее.
-","246","test_api_customer_cannot_clear_all_contacts [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_delete (API)","",""
+","681","test_api_customer_cannot_clear_all_contacts [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_delete (API)","",""
+"UI корректно отрисовывает данные, которые вернул бэкенд.
+
+Ответ на GET /v1/contacts подменяется, поэтому тест проверяет только
+отрисовку и не зависит от реальных данных пользователя.
+","897","Изоляция UI: подмена ответа бэкенда (Mocking) [API]","tests","2026-11-30","passed","2026-11-30","","test_playwright_mocking (API)","",""
+"","109","test_api_get_all_contacts [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contacts (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","347","test_api_contact_field_validation[email-min-a@b] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","300","test_api_contact_field_validation[email-null] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","323","test_api_contact_field_validation[description-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","260","test_api_update_contact_field_validation[email-cyrillic] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","239","test_api_update_contact_field_validation[description-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","313","test_api_contact_field_validation[phone-len-9] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"","5848","Сбой действия виден пользователю: POST 500 [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"","10775","401 на список: переход на страницу входа [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","253","test_api_update_contact_field_validation[email-min-a@b] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","743","test_api_registration_password[no-uppercase] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","743","test_api_registration_password[len-8] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"Тело типичной ошибки валидации (400) соответствует ErrorMessageDto из Swagger,
+а status в теле совпадает с HTTP-статусом ответа.","80","test_api_validation_error_body [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_payload_validation (API)","",""
+"POST -> список -> PUT -> список -> DELETE -> список.","823","test_api_contact_lifecycle [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_lifecycle (API)","",""
+"POST /v1/user/registration/usernamepassword: пароль меняет ровно один признак, email валиден.","777","test_api_registration_password[len-16] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_registration_validation (API)","",""
 "POST /v1/user/registration/usernamepassword: без email или пароля (или с пустым) пользователь не создаётся.
 
 Второе поле валидно. Состояние проверяем так:
   * пароль не принят — тот же email потом свободен: регистрация с валидным паролем даёт 200;
   * email не принят — входа с этим телом запроса нет (у пользователя нет логина, который
-    можно было бы занять повторной регистрацией).","325","test_api_registration_required_fields[email-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+    можно было бы занять повторной регистрацией).","694","test_api_registration_required_fields[email-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: без email или пароля (или с пустым) пользователь не создаётся.
+
+Второе поле валидно. Состояние проверяем так:
+  * пароль не принят — тот же email потом свободен: регистрация с валидным паролем даёт 200;
+  * email не принят — входа с этим телом запроса нет (у пользователя нет логина, который
+    можно было бы занять повторной регистрацией).","699","test_api_registration_required_fields[password-empty] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_registration_validation (API)","",""
+"","103","test_api_contact_payload_variations[name-boolean] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_payload_validation (API)","",""
+"","5965","Сбой действия виден пользователю: PUT 500 [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","52","test_api_update_contact_field_validation[last-name-null] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","228","test_api_update_contact_field_validation[last-name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","71","test_api_update_contact_field_validation[address-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","199","test_api_update_contact_field_validation[last-name-absent] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","304","test_api_contact_field_validation[last-name-special] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"POST /v1/user/registration/usernamepassword: email на границе правил T3–T6, пароль валиден.","755","test_api_registration_email[cyrillic] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_registration_validation (API)","",""
 "PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
 
-Меняется ровно одно поле существующего контакта, остальные остаются прежними.","70","test_api_update_contact_field_validation[phone-space] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","196","test_api_update_contact_field_validation[email-no-at] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
+"Проверка 14: Запрос без валидной аутентификации должен быть отклонен","260","test_api_invalid_tokens[Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...-401-Синтаксически похожий, но фейковый JWT] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_auth_security (API)","",""
+"PUT /v1/contacts: те же классы значений, что для POST (номера SRS сдвинуты на 38).
+
+Меняется ровно одно поле существующего контакта, остальные остаются прежними.","231","test_api_update_contact_field_validation[email-absent] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_contact_validation (API)","",""
 "Контакт, повторяющий email или телефон ранее созданного, не сохраняется,
-а сервер отвечает 409 (SRS T32, T45; Swagger: 409 Duplicate contact fields).","124","test_api_add_contact_duplicate[phone] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_add_contact (API)","",""
-"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","115","test_api_contact_field_validation[address-1-char] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
-"","1165","test_registration_negative[TC-0002-invalid-email] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","6412","test_edit_contact_single_field[description] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","7003","test_edit_contact_clear_required_fields[phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1620","test_add_contact_negative[TC-0015-invalid-email] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1949","test_edit_contact_single_field[email] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"","1488","test_registration_negative[TC-0003-invalid-password] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2146","test_edit_contact_single_field[last_name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"SRS T46: описание необязательно — контакт без него сохраняется со всеми обязательными полями.","1278","test_add_contact_success_required_fields_only [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1466","test_add_contact_negative[TC-0016-short-phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
-"","1413","test_registration_negative[TC-0004-existing-email-new-password] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_login (CHROME)","",""
-"SRS T70: при редактировании email не должен повторять email другого контакта.","3005","test_edit_contact_duplicate_email [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
-"Все поля контакта меняются за одно редактирование, каждое сохраняется в своё поле.","7099","test_edit_contact_all_fields [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6760","test_edit_contact_clear_required_fields[last_name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"","2967","test_login_negative[TC-0006-wrong-password] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1937","test_edit_contact_single_field[phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"SRS T45: телефон не должен повторять телефон ранее созданного контакта.
-
-Первый контакт создаётся через API (быстро и надёжно), дубликат — через UI.
-Результат проверяется через API: это источник правды о том, что сохранилось.
-","2207","test_add_contact_duplicate_phone [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5761","test_add_contact_negative[TC-0014-empty-last-name] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
-"Контакт, созданный через форму, появляется в списке и сохраняется со всеми полями.","1803","test_add_contact_success_all_fields [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
-"SRS T83: при редактировании телефон не должен повторять телефон другого контакта.","2780","test_edit_contact_duplicate_phone [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","2525","test_edit_contact_clear_required_fields[email] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
-"Последовательное удаление нескольких конкретных контактов.","2954","test_delete_multiple_contacts [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (CHROME)","",""
-"","1075","test_registration_negative[TC-0004-existing-user] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_login (CHROME)","",""
-"","2650","test_login_negative[TC-0008-unregistered-user] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
-"Авторизованный пользователь может выйти из системы.","1154","test_logout_success [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_logout (CHROME)","",""
+а сервер отвечает 409 (SRS T32, T45; Swagger: 409 Duplicate contact fields).","352","test_api_add_contact_duplicate[email] [API]","api_tests","2026-11-30","skipped","2026-11-30","","test_api_add_contact (API)","",""
+"","1504","Сбой PUT: форма редактирования не закрывается, введённое не теряется [API]","tests","2026-11-30","skipped","2026-11-30","","test_playwright_resilience (API)","",""
+"POST /v1/contacts: одно поле с граничным или «особым» значением, остальные валидны.","347","test_api_contact_field_validation[name-digits] [API]","api_tests","2026-11-30","passed","2026-11-30","","test_api_contact_validation (API)","",""
 "Контакт, созданный на бэкенде, отображается в списке.
 
 Раньше контакт создавался через форму, и тест дублировал test_add_contact_success_all_fields.
 Теперь он проверяет отдельную вещь — отрисовку данных бэкенда в списке.
-","666","test_contact_is_visible_in_list [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (CHROME)","",""
-"","1474","test_registration_success [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
+","688","test_contact_is_visible_in_list [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (CHROME)","",""
+"","2693","test_login_negative[TC-0006-wrong-password] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5767","test_add_contact_negative[TC-0013-empty-name] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
-"","1637","test_delete_contact [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (CHROME)","",""
-"SRS T72, F14: адрес из одних пробелов — это blank, система не сохраняет такие данные.
-
-Пустой адрес проверяет test_edit_contact_clear_required_fields (тот же TC-0033),
-здесь — пробелы: формально поле заполнено, но по T72 это blank. В ожидаемом
-результате TC-0033 в STD упомянуто поле Name — это копипаст из SRS, где все
-F10–F14 заканчиваются словами ""to the name field"". Тест следует смыслу F14 и T72:
-проверяем адрес.
-","6842","test_edit_contact_blank_address [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"","1335","test_login_success [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1994","test_edit_contact_single_field[address] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1999","test_edit_contact_single_field[name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1212","test_add_contact_negative[TC-0016-letters-in-phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
-"Удаление всех контактов пользователя через UI, по одному.
-
-Контакты создаются заранее: на пустом списке тест проходил бы всегда.
-","3470","test_delete_all_contacts [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (CHROME)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6972","test_edit_contact_clear_required_fields[name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1439","test_add_contact_negative[TC-0016-empty-phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
+а пользователь остаться на вкладке ADD.","1607","test_add_contact_negative[TC-0016-short-phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
+"","1571","test_registration_success [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
 "Аноним, открывший /contacts напрямую, перенаправляется на вход и не видит контакты.
 
 Это проверка UX, а не защиты данных: настоящую защиту обеспечивает API
 (см. test_api_invalid_tokens) — фронтенд можно обойти, бэкенд нельзя.
-","482","test_anonymous_user_redirected_to_login [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_logout (CHROME)","",""
+","417","test_anonymous_user_redirected_to_login [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_logout (CHROME)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","6202","test_add_contact_negative[TC-0015-empty-email] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6616","test_edit_contact_clear_required_fields[address] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
-"Панель деталей показывает все данные контакта.","789","test_open_contact_details [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (CHROME)","",""
-"","2573","test_login_negative[TC-0007-invalid-email] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
+а пользователь остаться на вкладке ADD.","1938","test_add_contact_negative[TC-0015-invalid-email] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","6269","test_add_contact_negative[TC-0017-empty-address] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
+а пользователь остаться на вкладке ADD.","6731","test_add_contact_negative[TC-0017-empty-address] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
+"","1613","test_registration_negative[TC-0004-existing-email-new-password] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_login (CHROME)","",""
+"SRS T45: телефон не должен повторять телефон ранее созданного контакта.
+
+Первый контакт создаётся через API (быстро и надёжно), дубликат — через UI.
+Результат проверяется через API: это источник правды о том, что сохранилось.
+","2313","test_add_contact_duplicate_phone [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2114","test_edit_contact_single_field[email] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6809","test_edit_contact_clear_required_fields[phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"Последовательное удаление нескольких конкретных контактов.","2881","test_delete_multiple_contacts [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (CHROME)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6748","test_edit_contact_clear_required_fields[last_name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"SRS T70: при редактировании email не должен повторять email другого контакта.","2834","test_edit_contact_duplicate_email [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2285","test_edit_contact_single_field[address] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"","2191","test_login_negative[TC-0008-unregistered-user] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","5992","test_add_contact_negative[TC-0014-empty-last-name] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
 "SRS T72, F14: адрес из одних пробелов — это blank, система не сохраняет такие данные.
 
 Пустой адрес проверяет test_edit_contact_clear_required_fields (тот же TC-0033),
@@ -349,91 +310,83 @@ F10–F14 заканчиваются словами ""to the name field"". Те�
 результате TC-0033 в STD упомянуто поле Name — это копипаст из SRS, где все
 F10–F14 заканчиваются словами ""to the name field"". Тест следует смыслу F14 и T72:
 проверяем адрес.
-","6383","test_edit_contact_blank_address [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6346","test_edit_contact_clear_required_fields[name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+","6794","test_edit_contact_blank_address [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","2426","test_edit_contact_clear_required_fields[email] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
+"","1416","test_login_success [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
+"SRS T83: при редактировании телефон не должен повторять телефон другого контакта.","2700","test_edit_contact_duplicate_phone [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","6538","test_add_contact_negative[TC-0015-empty-email] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","5919","test_add_contact_negative[TC-0013-empty-name] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (CHROME)","",""
+"","1492","test_delete_contact [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (CHROME)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2096","test_edit_contact_single_field[last_name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"SRS T46: описание необязательно — контакт без него сохраняется со всеми обязательными полями.","1522","test_add_contact_success_required_fields_only [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6729","test_edit_contact_clear_required_fields[name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"Все поля контакта меняются за одно редактирование, каждое сохраняется в своё поле.","7537","test_edit_contact_all_fields [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","1413","test_add_contact_negative[TC-0016-letters-in-phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
+"","1668","test_registration_negative[TC-0002-invalid-email] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
+"Контакт, созданный через форму, появляется в списке и сохраняется со всеми полями.","2025","test_add_contact_success_all_fields [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
+"Авторизованный пользователь может выйти из системы.","1164","test_logout_success [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_logout (CHROME)","",""
+"","1575","test_registration_negative[TC-0003-invalid-password] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2099","test_edit_contact_single_field[phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"","2193","test_login_negative[TC-0007-invalid-email] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_login (CHROME)","",""
 "Удаление всех контактов пользователя через UI, по одному.
 
 Контакты создаются заранее: на пустом списке тест проходил бы всегда.
-","3013","test_delete_all_contacts [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (EDGE)","",""
+","3496","test_delete_all_contacts [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (CHROME)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2245","test_edit_contact_single_field[name] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"Панель деталей показывает все данные контакта.","899","test_open_contact_details [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (CHROME)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","6522","test_edit_contact_single_field[description] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (CHROME)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","1644","test_add_contact_negative[TC-0016-empty-phone] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (CHROME)","",""
+"","1380","test_registration_negative[TC-0004-existing-user] [CHROME]","tests","2026-11-30","skipped","2026-11-30","","test_login (CHROME)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6711","test_edit_contact_clear_required_fields[address] [CHROME]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (CHROME)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6490","test_edit_contact_clear_required_fields[name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Контакт, созданный на бэкенде, отображается в списке.
+
+Раньше контакт создавался через форму, и тест дублировал test_add_contact_success_all_fields.
+Теперь он проверяет отдельную вещь — отрисовку данных бэкенда в списке.
+","611","test_contact_is_visible_in_list [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (EDGE)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6422","test_edit_contact_clear_required_fields[last_name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1796","test_edit_contact_single_field[last_name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"","1144","test_registration_negative[TC-0004-existing-user] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_login (EDGE)","",""
+"Контакт, созданный через форму, появляется в списке и сохраняется со всеми полями.","1681","test_add_contact_success_all_fields [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","1109","test_add_contact_negative[TC-0016-letters-in-phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
+"","1182","test_registration_negative[TC-0004-existing-email-new-password] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_login (EDGE)","",""
+"","2288","test_login_negative[TC-0006-wrong-password] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"SRS T45: телефон не должен повторять телефон ранее созданного контакта.
+
+Первый контакт создаётся через API (быстро и надёжно), дубликат — через UI.
+Результат проверяется через API: это источник правды о том, что сохранилось.
+","2001","test_add_contact_duplicate_phone [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","6097","test_add_contact_negative[TC-0015-empty-email] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
+"SRS T46: описание необязательно — контакт без него сохраняется со всеми обязательными полями.","1173","test_add_contact_success_required_fields_only [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","1286","test_add_contact_negative[TC-0016-empty-phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
+"","1392","test_delete_contact [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (EDGE)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","5739","test_add_contact_negative[TC-0013-empty-name] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
+"SRS T83: при редактировании телефон не должен повторять телефон другого контакта.","2398","test_edit_contact_duplicate_phone [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","1333","test_add_contact_negative[TC-0016-short-phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1725","test_edit_contact_single_field[email] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1807","test_edit_contact_single_field[address] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Аноним, открывший /contacts напрямую, перенаправляется на вход и не видит контакты.
+
+Это проверка UX, а не защиты данных: настоящую защиту обеспечивает API
+(см. test_api_invalid_tokens) — фронтенд можно обойти, бэкенд нельзя.
+","370","test_anonymous_user_redirected_to_login [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_logout (EDGE)","",""
+"","1329","test_registration_negative[TC-0002-invalid-email] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"Последовательное удаление нескольких конкретных контактов.","2492","test_delete_multiple_contacts [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (EDGE)","",""
 "Авторизованный пользователь может выйти из системы.","1087","test_logout_success [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_logout (EDGE)","",""
-"","1031","test_registration_success [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"SRS T70: при редактировании email не должен повторять email другого контакта.","2457","test_edit_contact_duplicate_email [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
-"Аноним, открывший /contacts напрямую, перенаправляется на вход и не видит контакты.
-
-Это проверка UX, а не защиты данных: настоящую защиту обеспечивает API
-(см. test_api_invalid_tokens) — фронтенд можно обойти, бэкенд нельзя.
-","341","test_anonymous_user_redirected_to_login [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_logout (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1053","test_add_contact_negative[TC-0016-letters-in-phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5994","test_add_contact_negative[TC-0015-empty-email] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
-"Панель деталей показывает все данные контакта.","733","test_open_contact_details [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1150","test_add_contact_negative[TC-0015-invalid-email] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5616","test_add_contact_negative[TC-0013-empty-name] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
-"Последовательное удаление нескольких конкретных контактов.","2201","test_delete_multiple_contacts [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (EDGE)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1797","test_edit_contact_single_field[last_name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"","2356","test_login_negative[TC-0006-wrong-password] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5792","test_add_contact_negative[TC-0017-empty-address] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
-"SRS T83: при редактировании телефон не должен повторять телефон другого контакта.","2281","test_edit_contact_duplicate_phone [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
-"","1178","test_registration_negative[TC-0004-existing-email-new-password] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_login (EDGE)","",""
-"","1393","test_delete_contact [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (EDGE)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1716","test_edit_contact_single_field[phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1685","test_edit_contact_single_field[email] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"SRS T45: телефон не должен повторять телефон ранее созданного контакта.
-
-Первый контакт создаётся через API (быстро и надёжно), дубликат — через UI.
-Результат проверяется через API: это источник правды о том, что сохранилось.
-","1850","test_add_contact_duplicate_phone [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","2138","test_edit_contact_clear_required_fields[email] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6313","test_edit_contact_clear_required_fields[last_name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1206","test_add_contact_negative[TC-0016-short-phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
-"","1021","test_registration_negative[TC-0004-existing-user] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_login (EDGE)","",""
-"","2023","test_login_negative[TC-0007-invalid-email] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5563","test_add_contact_negative[TC-0014-empty-last-name] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6322","test_edit_contact_clear_required_fields[phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"","1109","test_registration_negative[TC-0003-invalid-password] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1140","test_add_contact_negative[TC-0016-empty-phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
-"Контакт, созданный через форму, появляется в списке и сохраняется со всеми полями.","1526","test_add_contact_success_all_fields [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","6210","test_edit_contact_single_field[description] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
-"Контакт, созданный на бэкенде, отображается в списке.
-
-Раньше контакт создавался через форму, и тест дублировал test_add_contact_success_all_fields.
-Теперь он проверяет отдельную вещь — отрисовку данных бэкенда в списке.
-","603","test_contact_is_visible_in_list [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (EDGE)","",""
-"","1207","test_registration_negative[TC-0002-invalid-email] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"","1030","test_login_success [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1702","test_edit_contact_single_field[name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6305","test_edit_contact_clear_required_fields[address] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1707","test_edit_contact_single_field[address] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
-"SRS T46: описание необязательно — контакт без него сохраняется со всеми обязательными полями.","1095","test_add_contact_success_required_fields_only [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (EDGE)","",""
-"","2015","test_login_negative[TC-0008-unregistered-user] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
-"Все поля контакта меняются за одно редактирование, каждое сохраняется в своё поле.","6590","test_edit_contact_all_fields [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6733","test_edit_contact_clear_required_fields[name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"SRS T46: описание необязательно — контакт без него сохраняется со всеми обязательными полями.","1144","test_add_contact_success_required_fields_only [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","6535","test_edit_contact_single_field[description] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"Удаление всех контактов пользователя через UI, по одному.
-
-Контакты создаются заранее: на пустом списке тест проходил бы всегда.
-","3413","test_delete_all_contacts [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (FIREFOX)","",""
-"","1669","test_registration_negative[TC-0003-invalid-password] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
-"Все поля контакта меняются за одно редактирование, каждое сохраняется в своё поле.","7071","test_edit_contact_all_fields [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"","1832","test_registration_success [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
-"SRS T83: при редактировании телефон не должен повторять телефон другого контакта.","2578","test_edit_contact_duplicate_phone [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6928","test_edit_contact_clear_required_fields[last_name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1874","test_edit_contact_single_field[email] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1885","test_edit_contact_single_field[name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"","2754","test_login_negative[TC-0008-unregistered-user] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
-"SRS T45: телефон не должен повторять телефон ранее созданного контакта.
-
-Первый контакт создаётся через API (быстро и надёжно), дубликат — через UI.
-Результат проверяется через API: это источник правды о том, что сохранилось.
-","2358","test_add_contact_duplicate_phone [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6496","test_edit_contact_clear_required_fields[phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"","2121","test_login_negative[TC-0008-unregistered-user] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"","1125","test_login_success [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1813","test_edit_contact_single_field[phone] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","6238","test_edit_contact_single_field[description] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
 "SRS T72, F14: адрес из одних пробелов — это blank, система не сохраняет такие данные.
 
 Пустой адрес проверяет test_edit_contact_clear_required_fields (тот же TC-0033),
@@ -441,48 +394,95 @@ F10–F14 заканчиваются словами ""to the name field"". Те�
 результате TC-0033 в STD упомянуто поле Name — это копипаст из SRS, где все
 F10–F14 заканчиваются словами ""to the name field"". Тест следует смыслу F14 и T72:
 проверяем адрес.
-","6872","test_edit_contact_blank_address [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+","6425","test_edit_contact_blank_address [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Все поля контакта меняются за одно редактирование, каждое сохраняется в своё поле.","6712","test_edit_contact_all_fields [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
+"","1284","test_registration_negative[TC-0003-invalid-password] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","2153","test_edit_contact_clear_required_fields[email] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
+"","2072","test_login_negative[TC-0007-invalid-email] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"Удаление всех контактов пользователя через UI, по одному.
+
+Контакты создаются заранее: на пустом списке тест проходил бы всегда.
+","3255","test_delete_all_contacts [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (EDGE)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5716","test_add_contact_negative[TC-0013-empty-name] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
-"Авторизованный пользователь может выйти из системы.","1106","test_logout_success [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_logout (FIREFOX)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1938","test_edit_contact_single_field[last_name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"","1406","test_login_success [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6911","test_edit_contact_clear_required_fields[address] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+а пользователь остаться на вкладке ADD.","1311","test_add_contact_negative[TC-0015-invalid-email] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
+"","1197","test_registration_success [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_login (EDGE)","",""
+"SRS T70: при редактировании email не должен повторять email другого контакта.","2487","test_edit_contact_duplicate_email [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (EDGE)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5950","test_add_contact_negative[TC-0015-empty-email] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
-"","1713","test_registration_negative[TC-0002-invalid-email] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
-"Контакт, созданный через форму, появляется в списке и сохраняется со всеми полями.","1556","test_add_contact_success_all_fields [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
-"","2489","test_login_negative[TC-0006-wrong-password] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+а пользователь остаться на вкладке ADD.","5717","test_add_contact_negative[TC-0014-empty-last-name] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1772","test_edit_contact_single_field[name] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"Панель деталей показывает все данные контакта.","740","test_open_contact_details [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (EDGE)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1104","test_add_contact_negative[TC-0016-empty-phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
-"","1603","test_delete_contact [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (FIREFOX)","",""
-"Панель деталей показывает все данные контакта.","872","test_open_contact_details [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (FIREFOX)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1942","test_edit_contact_single_field[address] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"SRS T70: при редактировании email не должен повторять email другого контакта.","2882","test_edit_contact_duplicate_email [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"","1589","test_registration_negative[TC-0004-existing-email-new-password] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_login (FIREFOX)","",""
+а пользователь остаться на вкладке ADD.","5828","test_add_contact_negative[TC-0017-empty-address] [EDGE]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (EDGE)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6315","test_edit_contact_clear_required_fields[address] [EDGE]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (EDGE)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","7158","test_edit_contact_clear_required_fields[name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2129","test_edit_contact_single_field[address] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Все поля контакта меняются за одно редактирование, каждое сохраняется в своё поле.","7355","test_edit_contact_all_fields [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"","1527","test_delete_contact [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (FIREFOX)","",""
+"SRS T72, F14: адрес из одних пробелов — это blank, система не сохраняет такие данные.
+
+Пустой адрес проверяет test_edit_contact_clear_required_fields (тот же TC-0033),
+здесь — пробелы: формально поле заполнено, но по T72 это blank. В ожидаемом
+результате TC-0033 в STD упомянуто поле Name — это копипаст из SRS, где все
+F10–F14 заканчиваются словами ""to the name field"". Тест следует смыслу F14 и T72:
+проверяем адрес.
+","7076","test_edit_contact_blank_address [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5898","test_add_contact_negative[TC-0017-empty-address] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+а пользователь остаться на вкладке ADD.","1294","test_add_contact_negative[TC-0016-empty-phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
+"","1674","test_registration_negative[TC-0004-existing-email-new-password] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_login (FIREFOX)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","6356","test_add_contact_negative[TC-0015-empty-email] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","7055","test_edit_contact_clear_required_fields[last_name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Контакт, созданный через форму, появляется в списке и сохраняется со всеми полями.","1855","test_add_contact_success_all_fields [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6759","test_edit_contact_clear_required_fields[phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","1816","test_add_contact_negative[TC-0016-short-phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2022","test_edit_contact_single_field[email] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2002","test_edit_contact_single_field[name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","2111","test_edit_contact_single_field[last_name] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"","1819","test_registration_negative[TC-0004-existing-user] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_login (FIREFOX)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","6549","test_edit_contact_single_field[description] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1901","test_edit_contact_single_field[phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"Удаление всех контактов пользователя через UI, по одному.
+
+Контакты создаются заранее: на пустом списке тест проходил бы всегда.
+","3522","test_delete_all_contacts [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (FIREFOX)","",""
+"SRS T46: описание необязательно — контакт без него сохраняется со всеми обязательными полями.","1385","test_add_contact_success_required_fields_only [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
+"SRS T70: при редактировании email не должен повторять email другого контакта.","3082","test_edit_contact_duplicate_email [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
 "Контакт, созданный на бэкенде, отображается в списке.
 
 Раньше контакт создавался через форму, и тест дублировал test_add_contact_success_all_fields.
 Теперь он проверяет отдельную вещь — отрисовку данных бэкенда в списке.
-","707","test_contact_is_visible_in_list [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (FIREFOX)","",""
+","713","test_contact_is_visible_in_list [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (FIREFOX)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","7002","test_edit_contact_clear_required_fields[address] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"","1652","test_login_success [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+"","1855","test_registration_negative[TC-0002-invalid-email] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+"SRS T83: при редактировании телефон не должен повторять телефон другого контакта.","2666","test_edit_contact_duplicate_phone [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1196","test_add_contact_negative[TC-0016-letters-in-phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","6698","test_edit_contact_clear_required_fields[phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
+а пользователь остаться на вкладке ADD.","1151","test_add_contact_negative[TC-0016-letters-in-phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
 "Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1439","test_add_contact_negative[TC-0016-short-phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_add_contact (FIREFOX)","",""
-"Последовательное удаление нескольких конкретных контактов.","3007","test_delete_multiple_contacts [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (FIREFOX)","",""
-"","1523","test_registration_negative[TC-0004-existing-user] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_login (FIREFOX)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","5770","test_add_contact_negative[TC-0014-empty-last-name] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
-"Изменение одного поля сохраняется, а остальные поля остаются прежними.","1976","test_edit_contact_single_field[phone] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_edit_contact (FIREFOX)","",""
-"","2377","test_login_negative[TC-0007-invalid-email] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
-"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
-а пользователь остаться на вкладке ADD.","1219","test_add_contact_negative[TC-0015-invalid-email] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+а пользователь остаться на вкладке ADD.","1345","test_add_contact_negative[TC-0015-invalid-email] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"Панель деталей показывает все данные контакта.","893","test_open_contact_details [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_contacts_page (FIREFOX)","",""
 "Аноним, открывший /contacts напрямую, перенаправляется на вход и не видит контакты.
 
 Это проверка UX, а не защиты данных: настоящую защиту обеспечивает API
 (см. test_api_invalid_tokens) — фронтенд можно обойти, бэкенд нельзя.
-","656","test_anonymous_user_redirected_to_login [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_logout (FIREFOX)","",""
-"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","2199","test_edit_contact_clear_required_fields[email] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
+","432","test_anonymous_user_redirected_to_login [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_logout (FIREFOX)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","5865","test_add_contact_negative[TC-0017-empty-address] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","5845","test_add_contact_negative[TC-0014-empty-last-name] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"SRS F10–F14: если обязательное поле очищено, система не сохраняет невалидные данные.","2395","test_edit_contact_clear_required_fields[email] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_edit_contact (FIREFOX)","",""
+"","2634","test_login_negative[TC-0008-unregistered-user] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+"","1774","test_registration_negative[TC-0003-invalid-password] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+"Авторизованный пользователь может выйти из системы.","1146","test_logout_success [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_logout (FIREFOX)","",""
+"","1695","test_registration_success [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+"Последовательное удаление нескольких конкретных контактов.","2858","test_delete_multiple_contacts [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_delete_contact (FIREFOX)","",""
+"Невалидные данные формы: должен появиться Alert с текстом из SRS (F5–F9),
+а пользователь остаться на вкладке ADD.","5714","test_add_contact_negative[TC-0013-empty-name] [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"SRS T45: телефон не должен повторять телефон ранее созданного контакта.
+
+Первый контакт создаётся через API (быстро и надёжно), дубликат — через UI.
+Результат проверяется через API: это источник правды о том, что сохранилось.
+","2399","test_add_contact_duplicate_phone [FIREFOX]","tests","2026-11-30","skipped","2026-11-30","","test_add_contact (FIREFOX)","",""
+"","2790","test_login_negative[TC-0007-invalid-email] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""
+"","2631","test_login_negative[TC-0006-wrong-password] [FIREFOX]","tests","2026-11-30","passed","2026-11-30","","test_login (FIREFOX)","",""

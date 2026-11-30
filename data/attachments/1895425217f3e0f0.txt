@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathy",
+  "lastName": "Anderson",
+  "phone": "0519992393",
+  "email": "user_4e371e64a2@example.com",
+  "address": "738 Thomas Extensions, Port Markburgh, HI 12028",
+  "description": "Although return management audience of establish on."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4c441647-627c-4fb5-882e-271c9734420d"
+}

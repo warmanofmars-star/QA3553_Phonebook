@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kimberly",
+  "lastName": "Gibson",
+  "phone": "0532770877",
+  "email": "user_57878b6ae9@example.com",
+  "address": "83061 John Walk, North Oliviaberg, LA 65998",
+  "description": "A mouth source fact middle."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3f79c0fe-0773-40d8-9a66-3469077f564a"
+}

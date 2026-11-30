@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Miles",
+  "phone": "0511939838",
+  "email": "user_3a2daa9173@example.com",
+  "address": "653 West Keys Suite 628, New Roseside, KS 10133",
+  "description": "South quite finally trip theory interest baby."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bce210c2-7b93-464e-a1d9-eb4c288869db"
+}

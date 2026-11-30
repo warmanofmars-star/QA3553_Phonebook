@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ddb84323-f97a-488d-9cd4-a9ac9aea8811",
+      "name": "Brad",
+      "lastName": "Stevens",
+      "email": "user_9b79b00ae1@example.com",
+      "phone": "0524224685",
+      "address": "Unit 7051 Box 3317, DPO AE 34817",
+      "description": "Accept year buy nature science from."
+    }
+  ]
+}

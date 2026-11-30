@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "41aa82e2-58cd-4fbc-95c7-97eb71da672e",
+      "name": "Maria",
+      "lastName": "Thompson",
+      "email": "user_2bd0479662@example.com",
+      "phone": "0550085992",
+      "address": "8158 Lawson Ford, Lake Alyssa, KY 93779",
+      "description": "Little crime order determine campaign sport."
+    }
+  ]
+}

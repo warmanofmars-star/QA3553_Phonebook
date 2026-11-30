@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "Paul",
+  "lastName": "Brown",
+  "phone": "0530896314",
+  "email": "user_5ed2c64d96@example.com",
+  "address": "527 Shaffer Haven, Johnsonhaven, VT 10812",
+  "description": "Maybe glass board toward miss."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a00f11ed-a322-4f2c-ab8a-3080d52b3ea6"
+}

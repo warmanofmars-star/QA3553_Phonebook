@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0a1a309c-a042-45e5-8893-63931d2c85dd",
+      "name": "Christopher",
+      "lastName": "Torres",
+      "email": "user_fd7e39a221@example.com",
+      "phone": "0521551610",
+      "address": "630 Bradley Lakes, Jonesburgh, MP 02286",
+      "description": "Improve example set."
+    },
+    {
+      "id": "0d2dbece-d3ab-451e-a30f-3327ddce6aad",
+      "name": "Emily",
+      "lastName": "Barnes",
+      "email": "user_0ec8ec1fac@example.com",
+      "phone": "0516094846",
+      "address": "48764 Lance Lock, Williamsport, VA 53413",
+      "description": "Different activity leave subject also station per."
+    },
+    {
+      "id": "529de289-70c6-4979-9729-328f26c11137",
+      "name": "Lauren",
+      "lastName": "Young",
+      "email": "user_e76dda6f53@example.com",
+      "phone": "0551711713",
+      "address": "596 Michael Crossing, New Cindymouth, HI 71961",
+      "description": "Task boy authority design."
+    }
+  ]
+}
