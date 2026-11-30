@@ -29,6 +29,8 @@
 ---
 
 ## 🤖 Jenkins в Docker
+*(Как поднять этот Jenkins с нуля — плагины, credentials, джоба, вебхук: [docs/jenkins.md](docs/jenkins.md))*
+
 **Запуск (первый раз или после изменения Dockerfile.jenkins):**
 `docker compose -f docker-compose.jenkins.yml up -d --build`
 

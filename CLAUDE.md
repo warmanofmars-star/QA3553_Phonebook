@@ -85,6 +85,10 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   (`repo: local`, `language: system`) и те же шаги job Lint. Образы `selenium/*` в `docker-compose*.yml`
   — на одном теге Grid 4 `4.x.y-<дата>` (`ci/check_selenium_images.py`: хук и шаг job Lint); мажор
   Selenium меняется вручную вместе с правилом `ignore` в `dependabot.yml`.
+- **Уведомления в Telegram — только через `ci/notify_telegram.sh`** (GitHub Actions и Jenkins;
+  вход — `TG_BOT_TOKEN`, `TG_CHAT_ID`, `TG_TEXT`). Почему: `curl ... > /dev/null || true` считает
+  HTTP 401/400 успехом, и протухший токен проходил молча. Скрипт — строго POSIX sh (в Jenkins — dash,
+  без python и jq), выход всегда 0, отказ доставки печатается с кодом и причиной, токен не выводится.
 - Совместимость кода — Python 3.12+ (`target-version` в `pyproject.toml`), запуск — на 3.14.
   Локальный venv — `py -3.14 -m venv .venv` (Windows) или `python3.14 -m venv .venv`: просто `python`
   может оказаться другой версией.

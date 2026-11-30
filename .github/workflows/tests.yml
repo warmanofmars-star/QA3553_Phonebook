@@ -356,16 +356,15 @@ jobs:
       - name: Уведомление в Telegram
         if: always()
         env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_TO: ${{ secrets.TELEGRAM_TO }}
+          # Имена переменных — те, что читает ci/notify_telegram.sh (общий с Jenkins)
+          TG_BOT_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TELEGRAM_TO }}
           API_RESULT: ${{ needs.api-tests.result }}
           UI_RESULT: ${{ needs.test-execution.result }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           IS_MAIN: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
         run: |
-          if [ -z "$TELEGRAM_TOKEN" ]; then echo "Секрет TELEGRAM_TOKEN не задан — пропускаю"; exit 0; fi
-
           # Цифры берём из сгенерированного отчёта (xfail Allure считает как skipped)
           STATS=$(python3 -c "import json; s = json.load(open('allure-report/widgets/summary.json'))['statistic']; print(f\"Прошли: {s['passed']}, упали: {s['failed'] + s['broken']}, известные баги/пропуски: {s['skipped']}\")" 2>/dev/null || echo "Отчёт не сформирован")
           if [ "$API_RESULT" = "success" ] && [ "$UI_RESULT" = "success" ]; then ICON="✅"; else ICON="🔴"; fi
@@ -378,7 +377,7 @@ jobs:
           $STATS
           Отчёт: $REPORT"
 
-          # --data-urlencode корректно передаёт переводы строк, эмодзи и спецсимволы
-          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
-            --data-urlencode "chat_id=${TELEGRAM_TO}" \
-            --data-urlencode "text=${TEXT}" > /dev/null || echo "Не удалось отправить уведомление"
+          # Отправка — общим скриптом (checkout основного репозитория выше — в корень).
+          # Без секретов он пишет «пропущено», отказ Telegram — аннотацией ::warning
+          # (раньше curl без проверки ответа молча проглатывал 401/400). Сборку не роняет
+          TG_TEXT="$TEXT" sh ci/notify_telegram.sh
