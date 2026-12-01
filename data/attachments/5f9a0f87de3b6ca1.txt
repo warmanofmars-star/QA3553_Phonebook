@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Leslie",
+  "lastName": "Nguyen",
+  "phone": "0514111128",
+  "email": "user_775a0628d0@example.com",
+  "address": "PSC 0659, Box 5958, APO AE 16531",
+  "description": "Music strong item he entire nation."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 56cf804d-8eba-415f-bcce-29a8f1272a43"
+}

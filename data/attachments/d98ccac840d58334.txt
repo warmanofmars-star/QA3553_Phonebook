@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f36aeacc-255b-4f19-b05b-e1786aeeea8b",
+      "name": "Diane",
+      "lastName": "Graham",
+      "email": "user_d369a665b2@example.com",
+      "phone": "0516815082",
+      "address": "147 James Mews, Port Chad, ME 87085",
+      "description": "Sign also realize until kind successful."
+    }
+  ]
+}

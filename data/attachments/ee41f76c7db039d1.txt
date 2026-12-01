@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6822c3dc-25b6-401d-8d67-5f9d09009a8f",
+      "name": "Kristin",
+      "lastName": "Richardson",
+      "email": "user_77a8bbf3c9@example.com",
+      "phone": "0513784878",
+      "address": "1965 Robertson Station Suite 990, West Taraside, PW 16831",
+      "description": "Expert describe similar someone."
+    }
+  ]
+}

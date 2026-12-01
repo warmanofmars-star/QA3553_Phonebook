@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephen",
+  "lastName": "Todd",
+  "phone": "0532290605",
+  "email": "user_0aef051bca@example.com",
+  "address": "95766 Jenkins Road, Lake Taraberg, FL 15906",
+  "description": "Child ready day."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0625f1dc-153d-4f95-ae63-f35defe6e735"
+}

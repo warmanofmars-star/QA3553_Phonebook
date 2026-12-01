@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (29 ms)
+
+--- Тело запроса ---
+{
+  "name": "   ",
+  "lastName": "Nicholson",
+  "phone": "0525330256",
+  "email": "user_1845904063@example.com",
+  "address": "50867 Medina Burgs Apt. 906, North Richard, IN 05007",
+  "description": "Receive last pattern southern drop."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:16",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

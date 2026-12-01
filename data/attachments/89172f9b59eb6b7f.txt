@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Martin",
+  "lastName": "Levy",
+  "phone": "0528483398",
+  "email": "user_616792ee60@example.com",
+  "address": "52616 Lucas Brooks, Port Brianbury, OK 03597",
+  "description": "Early rate middle including line."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4564839b-ef01-41c3-ae2b-53a00dfe0bbf"
+}

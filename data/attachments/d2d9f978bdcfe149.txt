@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mario",
+  "lastName": "Ferguson",
+  "phone": "0514343233",
+  "email": "user_5e80b596e9@example.com",
+  "address": "07852 Cannon Point Suite 731, Lawrenceville, CA 22174",
+  "description": "Which usually east."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 99b89c3f-a8b0-4bda-b312-a1f56b8a751d"
+}

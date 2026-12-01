@@ -1,0 +1,4 @@
+14:35:45 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+14:35:45 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+14:35:46 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+14:35:49 [INFO   ] DRIVER: Видео d776a26ebb95f4ee7f0d73c9091c8dd7.mp4 прикреплено к отчёту

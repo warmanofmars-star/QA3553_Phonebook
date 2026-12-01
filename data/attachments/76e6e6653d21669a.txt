@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Karen",
+  "lastName": "Jones",
+  "phone": "0531067269",
+  "email": "user_922d08fdd9@example.com",
+  "address": "12345",
+  "description": "Fish thousand wind lay.",
+  "id": "817f6e6f-63c8-4b5a-a8e4-d5182bca75ec"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

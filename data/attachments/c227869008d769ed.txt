@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sherry",
+  "lastName": "Andrews",
+  "phone": "0512758094",
+  "email": "user_19ec7aad7a@example.com",
+  "address": "0441 Christina Key, South Susan, AK 49215",
+  "description": "Environment key word newspaper send community citizen."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 46ae87ac-7320-406f-83e6-4cfb7329effe"
+}

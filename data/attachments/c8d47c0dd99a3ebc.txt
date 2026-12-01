@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Smith",
+  "phone": "0525517348",
+  "email": "user_62f4310da5@example.com",
+  "address": "473 Jacob Canyon, Port Brandon, KY 87497",
+  "description": "Material believe friend five pick specific."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 16ca1a2a-aec5-4e13-bf33-6b591115f95e"
+}

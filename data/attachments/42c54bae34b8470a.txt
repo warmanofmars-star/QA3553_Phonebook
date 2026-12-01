@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "75408dd3-6d7d-49f4-b119-6c173fbb8a7c",
+      "name": "Mason",
+      "lastName": "B",
+      "email": "user_b5beb74a08@example.com",
+      "phone": "0551146653",
+      "address": "4588 Murray Keys, Fredbury, GU 20946",
+      "description": "His usually best."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (56 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Richards",
+  "phone": "0533843746",
+  "email": "user_587d8587ad@example.com",
+  "address": "979 Hicks Mountains Apt. 498, New Heatherchester, IL 26217",
+  "description": "Relate scene state own interest despite."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bba983eb-268f-4fe4-b1e3-5fb70c0a1cb7"
+}

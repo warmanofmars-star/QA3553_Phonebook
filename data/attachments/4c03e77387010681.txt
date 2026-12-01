@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7bbf02a1-7923-4e0a-be82-6e2823729ba2",
+      "name": "Leslie",
+      "lastName": "Fernandez",
+      "email": "user_cb3ed8dd9d@example.com",
+      "phone": "0522107927",
+      "address": "120 Henry Lodge, Davidfurt, OR 09973",
+      "description": "Create organization cell red marriage everyone."
+    },
+    {
+      "id": "82081c8c-4810-4eff-998c-25668a90defe",
+      "name": "Leah",
+      "lastName": "Richardson",
+      "email": "user_9753b9a1ba@example.com",
+      "phone": "0533897889",
+      "address": "509 Gonzalez Shores Apt. 957, Yatesborough, TN 64497",
+      "description": "These stay present statement wait tell rule industry."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1a6bd242-54eb-48d6-b2ea-204d65160709",
+      "name": "Laura",
+      "lastName": "Powell",
+      "email": "user_610a34189a@example.com",
+      "phone": "0513705517",
+      "address": "057 Hughes Heights Apt. 213, Donaldhaven, OR 89740",
+      "description": "Also fill service pay."
+    }
+  ]
+}

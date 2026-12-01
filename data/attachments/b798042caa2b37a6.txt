@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "da140d6c-61e3-4d49-876a-fd4b610b5ea7",
+      "name": "Jennifer",
+      "lastName": "Leonard",
+      "email": "user_72e0e1ce07@example.com",
+      "phone": "0512322856",
+      "address": "38755 Jane Point Suite 889, Autumnfurt, KY 03465",
+      "description": "Goal should goal treat."
+    }
+  ]
+}

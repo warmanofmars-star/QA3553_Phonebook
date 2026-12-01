@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicole",
+  "lastName": "Baker",
+  "phone": "0580868354",
+  "email": "user_8f2ec711bf@example.com",
+  "address": "0730 Nicholson Square Suite 086, East Brandontown, KS 91179",
+  "description": "Turn begin floor decade meet hour little study."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9bbfe6a1-bc4f-4e45-8e9b-5ba82e60bc9d"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "eac0d4b1-b50d-484d-8e52-e7a2d388a680",
+      "name": "Jon",
+      "lastName": "Knapp",
+      "email": "user_700324c738@example.com",
+      "phone": "0512871360",
+      "address": "35245 Richards Lodge Suite 423, Port Kimberlyburgh, AL 38822",
+      "description": "Claim throughout around which."
+    },
+    {
+      "id": "db2fac33-83f4-4976-8308-5c34ee865299",
+      "name": "Matthew",
+      "lastName": "Wheeler",
+      "email": "user_fac7b5d637@example.com",
+      "phone": "0526161900",
+      "address": "74135 King Extension Apt. 152, North Katherine, KY 17773",
+      "description": "Who economy none change wrong gas north."
+    }
+  ]
+}

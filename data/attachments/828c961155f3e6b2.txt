@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tanner",
+  "lastName": "Chapman",
+  "phone": "0516982414",
+  "email": "user_72266dd422@example.com",
+  "address": "659 Melissa Harbors Suite 500, East Emilymouth, ND 39889",
+  "description": "Tell glass position land thank find here."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ada9037f-cf9c-4f59-9f84-060bfb1d8583"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carol",
+  "lastName": "Ruiz",
+  "phone": "0526081457",
+  "email": "user_05b8ab6e11@example.com",
+  "address": "7206 Aaron Green Suite 742, Edwardsbury, NY 25918",
+  "description": "Mean boy someone involve also."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bb3d30f7-6a91-47c9-b37b-cdcdb2f13380"
+}

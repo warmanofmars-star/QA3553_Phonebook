@@ -1,0 +1,2 @@
+14:32:35 [WARNING] API: POST /v1/user/registration/usernamepassword -> 400 (119 ms)
+14:32:35 [WARNING] API: POST /v1/user/login/usernamepassword -> 401 (323 ms)

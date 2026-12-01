@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8fdbe7d0-d23b-4c1b-a013-5334c08edb23",
+      "name": "Mark",
+      "lastName": "Swanson",
+      "email": "user_75b8b3c788@example.com",
+      "phone": "0523412173",
+      "address": "Unit 4238 Box 8973, DPO AP 29744",
+      "description": "Make number production past box."
+    },
+    {
+      "id": "f5e08537-468e-4b80-b8da-cb3004f17b29",
+      "name": "Joshua",
+      "lastName": "Camacho",
+      "email": "user_75b8b3c788@example.com",
+      "phone": "0533154500",
+      "address": "34605 Franklin Key, Jimenezville, WA 23926",
+      "description": "Face person you more likely son check enjoy."
+    }
+  ]
+}

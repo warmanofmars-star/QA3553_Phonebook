@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "86d33ed4-9a2b-4902-96ff-014cab359117",
+      "name": "Christopher",
+      "lastName": "Wang",
+      "email": "user_bfa6c45eef@example.com",
+      "phone": "0520505588",
+      "address": "23209 Marcus Plaza, Lake Johnbury, VI 49457",
+      "description": "Off young which strategy air."
+    }
+  ]
+}

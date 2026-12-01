@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ryan",
+  "lastName": "Huffman",
+  "phone": "0532533359",
+  "email": "user_74efc012c9@example.com",
+  "address": "21135 Bennett Forks Suite 760, Port Michael, SD 02560",
+  "description": "Democrat election tonight rest general receive later discussion."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 75608047-c85f-4b8a-8da4-130e2bed5417"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "91d1dcc1-3f62-4fae-bcb9-3b4b6f5358e6",
+      "name": "Tyler",
+      "lastName": "Berry",
+      "email": "user_0d7b9d8273@example.com",
+      "phone": "0510460831",
+      "address": "5861 Hernandez Fall, Lake Gary, AZ 19806",
+      "description": "Public evidence fast admit far."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sherry",
+  "lastName": "Morrison",
+  "phone": "0523247763",
+  "email": null,
+  "address": "3440 Kathleen Branch, Susanmouth, GA 40740",
+  "description": "Throughout spring collection avoid."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1686bdf2-4c02-495c-9502-d7798cf9112f"
+}

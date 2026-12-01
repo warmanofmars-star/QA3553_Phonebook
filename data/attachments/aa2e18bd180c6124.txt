@@ -1,0 +1,13 @@
+14:33:34 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+14:33:34 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+14:33:37 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (265 ms)
+14:33:37 [INFO   ] API: Токен добавлен в заголовки сессии
+14:33:37 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+14:33:37 [INFO   ] STEP: Войти как user_04d776ec83@example.com
+14:33:39 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/add
+14:33:39 [INFO   ] STEP: Заполнить форму контакта (телефон abcdefghij)
+14:33:39 [INFO   ] STEP: Нажать Save
+14:33:40 [INFO   ] UI: Текст Alert: ' Phone not valid: Phone number must contain only digits! And length min 10, max 15!'
+14:33:40 [INFO   ] STEP: Закрыть Alert (OK)
+14:33:40 [INFO   ] API: GET /v1/contacts -> 200 (59 ms)
+14:33:43 [INFO   ] DRIVER: Видео 50a38fbb-98b7-4ffe-b7db-08367268a7cd.mp4 прикреплено к отчёту

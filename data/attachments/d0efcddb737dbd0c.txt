@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (31 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Watts",
+  "phone": "05012abcde",
+  "email": "user_2c9c12095b@example.com",
+  "address": "08664 Carter Viaduct Suite 885, Williamsville, MD 11583",
+  "description": "Hope billion western amount."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:13",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

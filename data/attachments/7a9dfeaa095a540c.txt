@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "089a5abf-e007-439f-9869-dcbf99b286ab",
+      "name": "Christopher",
+      "lastName": "Vasquez",
+      "email": "user_d01bdb577d@example.com",
+      "phone": "0520294233",
+      "address": "7677 Erika Lights Apt. 804, East Matthew, PA 17788",
+      "description": "Find dark but crime enjoy."
+    }
+  ]
+}

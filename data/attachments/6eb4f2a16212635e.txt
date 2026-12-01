@@ -1,0 +1,17 @@
+14:34:02 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+14:34:02 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+14:34:03 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (292 ms)
+14:34:03 [INFO   ] API: Токен добавлен в заголовки сессии
+14:34:03 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+14:34:03 [INFO   ] STEP: Войти как user_f630319b11@example.com
+14:34:04 [INFO   ] API: POST /v1/contacts -> 200 (61 ms)
+14:34:04 [INFO   ] API: GET /v1/contacts -> 200 (59 ms)
+14:34:04 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+14:34:04 [INFO   ] STEP: Открыть карточку контакта 0526117487
+14:34:05 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+14:34:05 [INFO   ] STEP: Изменить поля формы редактирования
+14:34:05 [INFO   ] STEP: Изменить поле description на 'Drug word young recent former agreement focus.'
+14:34:10 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Drug word young recent former agreement focus.', фактически '[object Undefined]'
+14:34:10 [INFO   ] API: GET /v1/contacts -> 200 (59 ms)
+14:34:11 [INFO   ] API: DELETE /v1/contacts/3556f0ed-50c7-4b30-a2e8-f8e8b3f990db -> 200 (65 ms)
+14:34:13 [INFO   ] DRIVER: Видео dfd60658fd3acb791b2bf6e57a6a51f5.mp4 прикреплено к отчёту

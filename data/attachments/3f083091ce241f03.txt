@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marcus",
+  "lastName": "Guzman",
+  "phone": "0594884986",
+  "email": "user_7da2104160@example.com",
+  "address": "644 Adam Underpass Suite 617, West Tyler, AK 50793",
+  "description": "Enter that serve clear fill dog."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 65a46c12-0cc7-4879-a1bd-f124301572f7"
+}

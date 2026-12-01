@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4007c64a-b023-41e3-b182-ddfae029bf9f",
+      "name": "Michelle",
+      "lastName": "Ho",
+      "email": "user_bd35b895df@example.com",
+      "phone": "0592046177",
+      "address": "3662 Michael Glens Suite 154, Sotofort, OH 07732",
+      "description": "Charge policy game worry."
+    },
+    {
+      "id": "21f1b4ad-93f0-4ad2-aced-f0b39c073422",
+      "name": "Michelle",
+      "lastName": "Ho",
+      "email": "user_bd35b895df@example.com",
+      "phone": "0592046177",
+      "address": "3662 Michael Glens Suite 154, Sotofort, OH 07732",
+      "description": "Charge policy game worry."
+    }
+  ]
+}

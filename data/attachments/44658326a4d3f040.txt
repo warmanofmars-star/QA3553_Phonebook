@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Gomez",
+  "phone": "0523943067",
+  "email": "user_a7198cee51@example.com",
+  "address": "413 Boyd Crossing Apt. 049, Lake Jennifer, MO 22602",
+  "description": "Bag power sometimes subject."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4c4fa922-42b3-4033-910f-70788ac11aab"
+}

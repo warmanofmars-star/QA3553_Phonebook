@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+{
+  "name": "Julia",
+  "lastName": "Perez",
+  "phone": "0516541612",
+  "email": "user_a1ea6c1a33@example.com",
+  "address": "10776 Robert Keys, New Isaacchester, ME 69709",
+  "description": "Message federal watch decide surface."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4190f9e9-782b-48b4-b6a8-20678dafe334"
+}

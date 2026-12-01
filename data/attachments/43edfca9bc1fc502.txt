@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "04716244-16ae-407e-9a0e-f42827e83be7",
+      "name": "Gary",
+      "lastName": "Nichols",
+      "email": "user_8548be1a68@example.com",
+      "phone": "0532330418",
+      "address": "81247 David Street Apt. 459, Adamfort, VT 28657",
+      "description": "Window anything leg every machine result."
+    }
+  ]
+}

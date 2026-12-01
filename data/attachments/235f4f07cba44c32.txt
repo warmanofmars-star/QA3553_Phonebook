@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kristen",
+  "lastName": "Allen",
+  "phone": "0511739299",
+  "email": "user_b1dbdc0762@example.com",
+  "address": "5145 Lamb Meadows, Youngberg, GU 36850",
+  "description": "Various tell me maintain bank management."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2f68b811-d8d3-43e7-aab2-5cf6450f908f"
+}

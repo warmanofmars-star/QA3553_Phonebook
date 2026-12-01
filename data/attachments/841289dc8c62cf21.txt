@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "432d039f-f2f2-461b-9835-8d4da0b3cfe0",
+      "name": "Donald",
+      "lastName": "Johnson",
+      "email": "user_b170548aef@example.com",
+      "phone": "0532481971",
+      "address": "53846 Russell Motorway, Orrstad, NY 24557",
+      "description": "Family hard plant since."
+    }
+  ]
+}

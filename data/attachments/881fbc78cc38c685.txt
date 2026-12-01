@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dylan",
+  "lastName": "Koch",
+  "phone": "0580905752",
+  "email": "user_beaafd43ad@example.com",
+  "address": "6384 Reynolds Streets, Webbton, FL 13451",
+  "description": "War away yard serve."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f33f6e4a-7201-4092-b6eb-72db381115b8"
+}

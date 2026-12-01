@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ba497278-6724-4c2f-9607-75307ece83a5",
+      "name": "Mark",
+      "lastName": "Downs",
+      "email": "user_10c6a102ea@example.com",
+      "phone": "0527573193",
+      "address": "711 James Center, Lake Johnnyview, DC 84931",
+      "description": "Yeah bar reveal husband."
+    }
+  ]
+}

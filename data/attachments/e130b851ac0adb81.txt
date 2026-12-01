@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Yolanda",
+  "lastName": "12345",
+  "phone": "0528596893",
+  "email": "user_8dae9d8146@example.com",
+  "address": "60255 Perez Locks Suite 616, North Hannah, FL 56485",
+  "description": "Level dream kind man life program."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ebfeed8a-59b8-4c8f-9225-c6e75c830aeb"
+}

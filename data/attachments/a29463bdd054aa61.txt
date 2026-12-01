@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Timothy",
+  "lastName": "Butler",
+  "phone": "0524065132",
+  "email": "user_9c1211a978@example.com",
+  "address": "59547 Kaiser Tunnel, Kathleenburgh, OK 78361",
+  "description": "Condition maintain maintain his low everyone mention."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8212275e-6639-420e-8da2-5fb31c8a544c"
+}

@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "White",
+  "phone": "0516784981",
+  "email": "",
+  "address": "9537 Eric Squares Apt. 731, Shannonshire, CO 48971",
+  "description": "Theory understand new economy especially though.",
+  "id": "4b7c889c-95cb-47ba-9fc2-e5d0f6c7d2c3"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dennis",
+  "lastName": "Moore",
+  "phone": "0566648442",
+  "email": "user_6ad765e29d@example.com",
+  "address": "USCGC Martin, FPO AP 28697",
+  "description": "Heavy discuss hand agency boy heavy."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ceca8eaf-85fd-453d-87cd-2d5a9479cc25"
+}

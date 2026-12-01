@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5df7e7fb-1197-44aa-b79f-85eb20eeedfe",
+      "name": "Karen",
+      "lastName": "Lewis",
+      "email": "user_4397f4a885@example.com",
+      "phone": "0532920153",
+      "address": "426 Kenneth Station Suite 993, Philipport, AL 34604",
+      "description": "Candidate positive surface hour."
+    }
+  ]
+}

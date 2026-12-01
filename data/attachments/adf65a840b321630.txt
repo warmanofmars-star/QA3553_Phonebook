@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Megan",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0517591432",
+  "email": "user_4608d11644@example.com",
+  "address": "267 Good Ports Apt. 974, West Katelynhaven, FL 23788",
+  "description": "Tree lose miss certain fire collection husband food."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c5a1b347-93c6-4cc4-bebc-8bb4d5b3fc23"
+}

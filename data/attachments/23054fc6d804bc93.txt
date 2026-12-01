@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "148a1ef4-97da-4b8f-96dd-35abe1e7f388",
+      "name": "Ashley",
+      "lastName": "Wheeler",
+      "email": "user_6efb80552c@example.com",
+      "phone": "0523693822",
+      "address": "846 Rojas Island, Fernandezmouth, GA 93948",
+      "description": "Discussion capital something nature down."
+    },
+    {
+      "id": "00c2c342-3659-4b16-8c36-a5eb9b24f738",
+      "name": "Christine",
+      "lastName": "Foster",
+      "email": "user_6efb80552c@example.com",
+      "phone": "0519487463",
+      "address": "5096 Stephen Forge Suite 860, South Michael, AR 78104",
+      "description": "Report customer yes often option."
+    }
+  ]
+}

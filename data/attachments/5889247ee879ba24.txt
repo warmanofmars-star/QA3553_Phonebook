@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "76844566-5aa0-4ff5-bc0f-1709dcaedd9f",
+      "name": "Jeremy",
+      "lastName": "Livingston",
+      "email": "user_ad9230f88d@example.com",
+      "phone": "0527807759",
+      "address": "15044 Lawrence Ferry, Lake Ashleybury, AL 87186",
+      "description": "Else adult town science leave."
+    },
+    {
+      "id": "266e0011-34f5-4521-b6d9-0ab8f2f4789d",
+      "name": "Julie",
+      "lastName": "Smith",
+      "email": "user_048d4d2632@example.com",
+      "phone": "0517642272",
+      "address": "372 Cox Village Apt. 558, East Lisafort, MN 55269",
+      "description": "Culture through enter."
+    }
+  ]
+}

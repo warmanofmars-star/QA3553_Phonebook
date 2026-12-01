@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Downs",
+  "phone": "0527573193",
+  "email": "user_10c6a102ea@example.com",
+  "address": "711 James Center, Lake Johnnyview, DC 84931",
+  "description": "Yeah bar reveal husband."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ba497278-6724-4c2f-9607-75307ece83a5"
+}

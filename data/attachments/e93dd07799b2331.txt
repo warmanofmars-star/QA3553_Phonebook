@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Whitney",
+  "lastName": "York",
+  "phone": "0515136504",
+  "email": "user_071bf04f82@example.com",
+  "address": "1667 Hammond Roads Suite 483, West Lukeville, UT 66652",
+  "description": "Only win level condition so newspaper speak."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 67ec5d8d-3cb2-4d7c-80bc-a869c1277f5b"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (33 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Carter",
+  "phone": "057614575",
+  "email": "user_d05c6f731c@example.com",
+  "address": "147 Ford Divide Suite 366, Lake Angelaville, NC 92836",
+  "description": "Statement ahead imagine forget option single."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:11",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

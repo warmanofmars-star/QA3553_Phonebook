@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Karen",
+  "lastName": "Lewis",
+  "phone": "0532920153",
+  "email": "user_4397f4a885@example.com",
+  "address": "426 Kenneth Station Suite 993, Philipport, AL 34604",
+  "description": "Candidate positive surface hour."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5df7e7fb-1197-44aa-b79f-85eb20eeedfe"
+}

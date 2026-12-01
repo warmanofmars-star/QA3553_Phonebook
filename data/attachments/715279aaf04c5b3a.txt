@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cbfba927-ee49-4801-a1a6-2b6b837d8066",
+      "name": "Sophia",
+      "lastName": "Hunter",
+      "email": "user_eb165e10ed@example.com",
+      "phone": "0512025160",
+      "address": "5113 Stacey Mountain, New Victorview, MD 23561",
+      "description": "Blue time nice much."
+    }
+  ]
+}

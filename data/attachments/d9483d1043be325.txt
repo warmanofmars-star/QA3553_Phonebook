@@ -1,0 +1,18 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephanie",
+  "lastName": "Ibarra",
+  "phone": "0527194393",
+  "email": "user_3555b6a32c@example.com",
+  "address": "746 Yoder Corner Suite 729, Kelleychester, FM 97885",
+  "description": "Local watch industry history risk always.",
+  "id": "9b1c560e-dbc0-4685-b2fe-1e37fce3ea5f"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5b8fdb30-7438-4067-80b7-1fda55e7b1c5"
+}

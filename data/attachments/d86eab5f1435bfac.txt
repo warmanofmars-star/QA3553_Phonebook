@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a75c22c7-31f1-4ce7-aee7-20aad079f529",
+      "name": "Paul",
+      "lastName": "Short",
+      "email": "user_e6b15531ec@example.com",
+      "phone": "0516506252",
+      "address": "415 Jane Loop Apt. 057, Moralesview, CT 28529",
+      "description": "Occur culture institution daughter oil cost interview."
+    },
+    {
+      "id": "835c357f-e819-4555-8085-8ab40682579f",
+      "name": "David",
+      "lastName": "Torres",
+      "email": "user_36dd1dab19@example.com",
+      "phone": "0515921476",
+      "address": "009 Peterson Bypass Apt. 606, Port Jacob, FM 35839",
+      "description": "Bit sing in affect security tend."
+    },
+    {
+      "id": "41400419-7379-4985-be48-87b5636459d2",
+      "name": "Anthony",
+      "lastName": "Haley",
+      "email": "user_d3282cebad@example.com",
+      "phone": "0528189081",
+      "address": "995 Michelle Passage, Nicolestad, AZ 28619",
+      "description": "Nice effort yet teacher professional future build."
+    }
+  ]
+}

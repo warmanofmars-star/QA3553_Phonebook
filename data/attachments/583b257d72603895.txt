@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (31 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eddie",
+  "lastName": "Weaver",
+  "phone": "050-1234567",
+  "email": "user_6874195e38@example.com",
+  "address": "94983 Bonnie Mills, Yatestown, ND 52344",
+  "description": "Indicate administration newspaper how."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:14",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

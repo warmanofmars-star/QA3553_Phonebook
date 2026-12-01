@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Judith",
+  "lastName": "Williams",
+  "phone": "0515100672",
+  "email": "user_10ebc39af3@example.com",
+  "address": "Unit 7285 Box 5356, DPO AE 12516",
+  "description": "Major adult under show."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 42bbe0bb-fc9a-482f-af44-78cf63e877a4"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tyler",
+  "lastName": "Berry",
+  "phone": "0510460831",
+  "email": "user_0d7b9d8273@example.com",
+  "address": "5861 Hernandez Fall, Lake Gary, AZ 19806",
+  "description": "Public evidence fast admit far."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 91d1dcc1-3f62-4fae-bcb9-3b4b6f5358e6"
+}

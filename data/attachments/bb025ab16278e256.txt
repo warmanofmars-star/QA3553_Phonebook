@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "07a1e432-d5be-4d85-86e3-0b5cb2874c27",
+      "name": "Melvin",
+      "lastName": "Lindsey",
+      "email": "user_ccbd4ad0ce@example.com",
+      "phone": "0524341634",
+      "address": "6605 Saunders Forest, Jasmineview, MD 57738",
+      "description": "She common vote dark home since."
+    }
+  ]
+}

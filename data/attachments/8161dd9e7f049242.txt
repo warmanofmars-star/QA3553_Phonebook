@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (29 ms)
+
+--- Тело запроса ---
+{
+  "name": "Charles",
+  "lastName": null,
+  "phone": "0515783226",
+  "email": "user_c96eadc520@example.com",
+  "address": "671 King Grove Suite 572, Lake Terri, IL 25770",
+  "description": "Republican try almost rate current who book."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:18",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Davenport",
+  "phone": "0521316900",
+  "email": "user_29714cb357@example.com",
+  "address": "121 Owens Rue, Evanside, AK 70006",
+  "description": "Hair goal face save."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a5e57ac7-c7cd-4dee-b3f9-18932b77ae24"
+}

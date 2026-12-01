@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (49 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f987738f-1111-4575-be72-0ddff47904d4",
+      "name": "Sherry",
+      "lastName": "Krueger",
+      "email": "user_9f200a9182@example.com",
+      "phone": "0532163654",
+      "address": "7779 Lozano Fork, Cassandrafort, VI 78084",
+      "description": "Agency current card way."
+    }
+  ]
+}

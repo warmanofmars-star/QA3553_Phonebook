@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Elizabeth",
+  "lastName": "Cunningham",
+  "phone": "0510893890",
+  "email": "user_3ffb15faf8@example.com",
+  "address": "22309 Gonzales Tunnel, Brooketown, WY 62436",
+  "description": "Between type foreign Congress actually attack."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7e50da55-e677-408a-9f4f-2fced8adc125"
+}

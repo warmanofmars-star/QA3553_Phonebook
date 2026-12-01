@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Savannah",
+  "lastName": "Yu",
+  "phone": "0558334952",
+  "email": "user_2b2d654821@example.com",
+  "address": "5490 Cantu Drive Suite 244, Jeffreytown, NE 87390",
+  "description": "Idea certainly world indicate wish pattern give."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 04dc10d7-18a4-4189-81b8-af171e000ee5"
+}

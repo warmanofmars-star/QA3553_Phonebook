@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1c232522-b50a-42a6-a958-7adab111d343",
+      "name": "Jacqueline",
+      "lastName": "Matthews",
+      "email": "user_6a7a79ec42@example.com",
+      "phone": "0520000780",
+      "address": "94259 Thomas Spring Suite 961, Curtisland, MH 84194",
+      "description": "Fact result sort husband prepare week."
+    }
+  ]
+}

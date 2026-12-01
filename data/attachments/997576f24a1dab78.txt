@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (88 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lisa",
+  "lastName": "Jackson",
+  "phone": "0516757336",
+  "email": "user_e3dba91fe4@example.com",
+  "address": "C",
+  "description": "Tell evening buy significant we deal authority.",
+  "id": "9b0d4ba3-a2c3-4426-9f6c-e187a1012e57"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

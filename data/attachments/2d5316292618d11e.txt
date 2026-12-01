@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (56 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d9ed93e9-9ea2-4668-910c-f913d2f517c2",
+      "name": "Trevor",
+      "lastName": "Ferrell",
+      "email": "user_b13e00528d@example.com",
+      "phone": "0581078579",
+      "address": "8524 Smith Island Suite 376, Williammouth, AR 27041",
+      "description": "Weight size six dark natural up Mr."
+    },
+    {
+      "id": "7e50da55-e677-408a-9f4f-2fced8adc125",
+      "name": "Elizabeth",
+      "lastName": "Cunningham",
+      "email": "user_3ffb15faf8@example.com",
+      "phone": "0510893890",
+      "address": "22309 Gonzales Tunnel, Brooketown, WY 62436",
+      "description": "Between type foreign Congress actually attack."
+    }
+  ]
+}

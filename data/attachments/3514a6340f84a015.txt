@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (87 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Sanchez",
+  "phone": "0511471433",
+  "email": "user_261878af23@example.com",
+  "address": "4126 Kathy Key Apt. 878, North Alexis, MI 57306",
+  "description": "Certain small people letter hundred allow.",
+  "id": "f709ffc6-26b9-4be1-9bed-7327e140bbb2"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Shannon",
+  "phone": "0510727025",
+  "email": "user_2f01b54472@example.com",
+  "address": "934 Patrick Junction Suite 331, East Johnville, MI 71228",
+  "description": "Fight show tree bill factor southern."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f36c6b06-9b54-436d-ae70-0510a3a8db90"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (28 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gary",
+  "lastName": "Fuller",
+  "phone": "0545482788852360",
+  "email": "user_3053a45532@example.com",
+  "address": "656 Church Cliffs, Valeriestad, OH 77158",
+  "description": "Bank mouth city about newspaper."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:13",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

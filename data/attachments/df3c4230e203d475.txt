@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marvin",
+  "lastName": "Pierce",
+  "phone": "0530095751",
+  "email": "user_c0e9502bbe@example.com",
+  "address": "5125 Elizabeth Meadows, Farleyhaven, MP 44902",
+  "description": "Which ten also time employee truth into."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 16aa2315-953a-4ccb-856d-b9cdcc615837"
+}

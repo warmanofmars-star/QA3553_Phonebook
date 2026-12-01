@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2bad6292-6f2b-4916-b965-582706a3a42b",
+      "name": "Robert",
+      "lastName": "Cole",
+      "email": "user_115c5d6d39@example.com",
+      "phone": "0512222695",
+      "address": "290 Maurice Roads Suite 545, Wilsonfurt, TN 53678",
+      "description": "Table poor audience over take cell."
+    }
+  ]
+}

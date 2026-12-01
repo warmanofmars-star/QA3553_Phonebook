@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (31 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brianna",
+  "lastName": "Williams",
+  "phone": "055532127",
+  "email": "user_6962b89036@example.com",
+  "address": "716 Pennington Roads, Port Jessica, MO 19207",
+  "description": "Oil evidence marriage option next together.",
+  "id": "a84f46da-4a3d-464d-8e4a-cf47bc5b66d9"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:18",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

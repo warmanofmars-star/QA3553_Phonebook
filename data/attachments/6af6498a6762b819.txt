@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0d10e595-401d-4677-b5bb-d24d47b9f61c",
+      "name": "Angela",
+      "lastName": "Tucker",
+      "email": "user_022b9e3489@example.com",
+      "phone": "0517264530",
+      "address": "Unit 3678 Box 1283, DPO AA 38570",
+      "description": "Parent which lot religious reality black."
+    }
+  ]
+}

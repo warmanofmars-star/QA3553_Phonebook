@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (31 ms)
+
+--- Тело запроса ---
+{
+  "name": "Emily",
+  "lastName": "Shea",
+  "phone": "0531155315",
+  "email": "user_d5a84d7d74@example.com",
+  "address": null,
+  "description": "Full create way film."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:32:17",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "address": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Trevor",
+  "lastName": "Ferrell",
+  "phone": "0581078579",
+  "email": "user_b13e00528d@example.com",
+  "address": "8524 Smith Island Suite 376, Williammouth, AR 27041",
+  "description": "Weight size six dark natural up Mr."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d9ed93e9-9ea2-4668-910c-f913d2f517c2"
+}

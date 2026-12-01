@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "04dc10d7-18a4-4189-81b8-af171e000ee5",
+      "name": "Savannah",
+      "lastName": "Yu",
+      "email": "user_2b2d654821@example.com",
+      "phone": "0558334952",
+      "address": "5490 Cantu Drive Suite 244, Jeffreytown, NE 87390",
+      "description": "Idea certainly world indicate wish pattern give."
+    },
+    {
+      "id": "84688f2a-f756-4c5a-bb78-e4946df24963",
+      "name": "Jonathan",
+      "lastName": "Rosales",
+      "email": "user_e3d2ddd274@example.com",
+      "phone": "0558334952",
+      "address": "2692 Alexander Prairie Suite 570, Karenmouth, AR 04301",
+      "description": "Yourself step physical listen quite weight success."
+    }
+  ]
+}

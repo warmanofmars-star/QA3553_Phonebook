@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d4928e16-b80a-41bf-851c-790ad2f84f8a",
+      "name": "Gary",
+      "lastName": "Johns",
+      "email": "user_a94ce75dce@example.com",
+      "phone": "0512561581",
+      "address": "943 Watts Key, Millershire, AL 84605",
+      "description": ""
+    }
+  ]
+}

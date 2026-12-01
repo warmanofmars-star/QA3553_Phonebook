@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Waters",
+  "phone": "0519783543",
+  "email": "user_aba17305c1@example.com",
+  "address": "924 Jonathan Mills Suite 325, West Kristenland, AZ 11485",
+  "description": "Be enjoy church sort page impact."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6e9dcad3-804e-4693-a6ee-cc45cd18da66"
+}

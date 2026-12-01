@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carol",
+  "lastName": "Cardenas",
+  "phone": "0525525305",
+  "email": "user_7c36872025@example.com",
+  "address": "USNV West, FPO AE 32217",
+  "description": "Sister some form all behind how fly today."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 108368cf-cb8c-4df7-81e7-17d4bcc80a3c"
+}

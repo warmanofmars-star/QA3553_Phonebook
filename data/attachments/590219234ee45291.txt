@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jasmine",
+  "lastName": "Hughes",
+  "phone": "0519658001",
+  "email": "user_791f668204@example.com",
+  "address": "50068 Candace Centers, New Lisaville, AZ 41615",
+  "description": "Or power experience safe space."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1a4ed144-11b2-4fe3-894c-fefbdd036353"
+}

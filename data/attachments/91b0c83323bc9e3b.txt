@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Khan",
+  "phone": "0531311651",
+  "email": "user_bf56dc57c2@example.com",
+  "address": "22258 Hickman Shore Suite 065, South Joshua, AL 97297",
+  "description": "Analysis billion back population."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 19f03ccc-0fb9-452b-835b-4090133ae9eb"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dorothy",
+  "lastName": "Cruz",
+  "phone": "0522373152",
+  "email": "user_34b11eb66a@example.com",
+  "address": "355 Lucas Skyway, Lake Allison, AK 70213",
+  "description": "Week something list drop by result."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ede24344-edad-49d5-9590-f422c1afcc01"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Karen",
+  "lastName": "Jones",
+  "phone": "0531067269",
+  "email": "user_922d08fdd9@example.com",
+  "address": "10671 Cook Ports, Nathanmouth, CA 14751",
+  "description": "Fish thousand wind lay."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 817f6e6f-63c8-4b5a-a8e4-d5182bca75ec"
+}
