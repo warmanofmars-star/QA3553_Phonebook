@@ -17,7 +17,7 @@ load_dotenv() НЕ перезаписывает уже существующие 
 """
 
 import os
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -73,11 +73,6 @@ class Settings:
     base_url: str  # фронтенд (UI)
     api_url: str  # бэкенд (API)
 
-    # --- Постоянный пользователь: тестам не нужен, его использует только export_contacts.py ---
-    user_email: str | None
-    # repr=False: при print(settings) или логировании пароль не попадёт в вывод
-    user_password: str | None = field(repr=False)
-
     # --- Запуск браузеров ---
     headless: bool  # запуск без окна браузера (локально)
     use_grid: bool  # True: браузеры в Docker через Selenium Grid
@@ -96,8 +91,6 @@ class Settings:
             # rstrip("/"): чтобы f"{api_url}/v1/..." никогда не давал двойной слэш
             base_url=_env_str("BASE_URL", "https://telranedu.pages.dev").rstrip("/"),
             api_url=_env_str("API_URL", "https://contactapp-telran-backend.herokuapp.com").rstrip("/"),
-            user_email=_env_str("USER_EMAIL"),
-            user_password=_env_str("USER_PASSWORD"),
             headless=_env_bool("HEADLESS_MODE", False),
             use_grid=_env_bool("USE_GRID", False),
             grid_url=_env_str("GRID_URL", "http://localhost:4444").rstrip("/"),
