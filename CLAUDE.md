@@ -96,6 +96,10 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   вход — `TG_BOT_TOKEN`, `TG_CHAT_ID`, `TG_TEXT`). Почему: `curl ... > /dev/null || true` считает
   HTTP 401/400 успехом, и протухший токен проходил молча. Скрипт — строго POSIX sh (в Jenkins — dash,
   без python и jq), выход всегда 0, отказ доставки печатается с кодом и причиной, токен не выводится.
+- **Сырые результаты Allure перед публикацией проверяет `ci/scan_report_secrets.py`** (R1–R3; шаг job
+  allure-report до генерации отчёта). Новые чувствительные поля маскируются `"********"` в коде
+  (`_mask_sensitive`, `fill(is_secret=True)`), а не добавляются в исключения сканера. Исключения — только
+  доказанно не секреты (сейчас: repr вызываемых объектов Python), каждое — с комментарием ПОЧЕМУ.
 - Совместимость кода — Python 3.12+ (`target-version` в `pyproject.toml`), запуск — на 3.14.
   Локальный venv — `py -3.14 -m venv .venv` (Windows) или `python3.14 -m venv .venv`: просто `python`
   может оказаться другой версией.
