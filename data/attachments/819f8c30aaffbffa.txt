@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Garrison",
+  "phone": "0518732314",
+  "email": "user_6bf8f725d8@example.com",
+  "address": "4517 Summer Village, East Alexander, TN 68976",
+  "description": "Less policy officer reflect."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 728dac7b-607a-49dd-957e-105b673dc204"
+}

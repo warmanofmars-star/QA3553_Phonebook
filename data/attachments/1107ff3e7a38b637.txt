@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "43e11e64-62f7-4714-bf41-421dcfbed69c",
+      "name": "A",
+      "lastName": "Simpson",
+      "email": "user_9123fbd555@example.com",
+      "phone": "0532193889",
+      "address": "32209 Tiffany Grove, Port Rachaelshire, ID 17161",
+      "description": "That feel according score stuff hotel large."
+    }
+  ]
+}

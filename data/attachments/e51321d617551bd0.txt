@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d5e29bdc-8a8f-4a4c-999f-af718d2de4b2",
+      "name": "Maria",
+      "lastName": "Duncan",
+      "email": "user_bc24434bc3@example.com",
+      "phone": "0532607221",
+      "address": "3493 Ingram Terrace, Brownbury, FL 94551",
+      "description": "Investment give situation about role name although."
+    }
+  ]
+}

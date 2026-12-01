@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Lee",
+  "phone": "0515272603",
+  "email": "user_057e1465ae@example.com",
+  "address": "4820 Obrien Fields Apt. 094, Hopkinsville, MH 24331",
+  "description": "Why position fight but white movement minute."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 61a68091-0785-4227-86f7-75c36daa29c4"
+}

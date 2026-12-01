@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7a5a165c-33a2-4e6e-9252-c0265b3f3ad2",
+      "name": "Margaret",
+      "lastName": "Diaz",
+      "email": "user_bd86f11b72@example.com",
+      "phone": "0521856200",
+      "address": "9184 Williams Meadow Suite 802, New Kimberly, MP 28020",
+      "description": "Season part ten dream door."
+    }
+  ]
+}

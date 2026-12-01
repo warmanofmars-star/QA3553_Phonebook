@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "11406192-769e-41d5-b691-a862d91e7785",
+      "name": "William",
+      "lastName": "Myers",
+      "email": "user_951045a648@example.com",
+      "phone": "0515662283",
+      "address": "618 Patrick Pines Apt. 247, East Sarahshire, AS 41845",
+      "description": "Condition market development thousand often easy."
+    }
+  ]
+}

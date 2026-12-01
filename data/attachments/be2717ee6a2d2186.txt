@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (79 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Coffey",
+  "phone": "0523606767",
+  "email": "not_an_email",
+  "address": "89454 Sandra Grove Apt. 454, South Alexandertown, AK 85483",
+  "description": "Participant then new.",
+  "id": "929336ce-cc11-40d7-8451-9d5534fb53e9"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:21:42",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

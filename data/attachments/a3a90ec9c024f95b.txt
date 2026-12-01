@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3a1af404-429f-40fe-81de-a23880db867c",
+      "name": "Larry",
+      "lastName": "Hebert",
+      "email": "user_f8cb90ea30@example.com",
+      "phone": "0520011867",
+      "address": "959 Stephanie Vista, Wagnerside, VA 90047",
+      "description": ""
+    }
+  ]
+}

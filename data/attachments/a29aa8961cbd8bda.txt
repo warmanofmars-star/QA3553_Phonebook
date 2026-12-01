@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Annette",
+  "lastName": "Rodriguez",
+  "phone": "0510233162",
+  "email": "user_df5f06a082@example.com",
+  "address": "482 Stone Route, New Michael, WI 75236",
+  "description": "Book middle skin network crime catch."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d5bdf610-3305-4b38-b296-878ddec6fb23"
+}

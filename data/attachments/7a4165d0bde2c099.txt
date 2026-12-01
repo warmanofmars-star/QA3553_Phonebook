@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7c669bcb-4601-48a2-a193-93ead3050a94",
+      "name": "Stacey",
+      "lastName": "Lee",
+      "email": "user_2018c28da8@example.com",
+      "phone": "0515581905",
+      "address": "USNS Henry, FPO AA 07132",
+      "description": "Appear her worry including weight bar."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Zachary",
+  "lastName": "Kerr",
+  "phone": "0517687922",
+  "email": "user_def5742ebf@example.com",
+  "address": "87371 Meghan Freeway Suite 473, Ericahaven, IA 70189",
+  "description": "Law rest benefit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ca3e50d2-757b-4190-a996-15620d5a8d5b"
+}

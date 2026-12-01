@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "00877841-ffd7-4c70-a35b-b43d0ef8132f",
+      "name": "Melissa",
+      "lastName": "Davis",
+      "email": "user_c33688da9c@example.com",
+      "phone": "0527240683",
+      "address": "179 West Heights, Lake Jessicaview, VA 76980",
+      "description": "Month natural peace environmental bar girl well."
+    },
+    {
+      "id": "3bff4d24-e997-497d-8d3a-3c994e4f49ea",
+      "name": "Theresa",
+      "lastName": "Mays",
+      "email": "user_c33688da9c@example.com",
+      "phone": "0513555960",
+      "address": "1834 Stewart Point Apt. 289, Mcdanielberg, MO 79230",
+      "description": "Particularly decide television soldier continue."
+    }
+  ]
+}

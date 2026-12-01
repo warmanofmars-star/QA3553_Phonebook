@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9b0a993c-e009-4dac-aa5b-2d0ed3b638df",
+      "name": "Eric",
+      "lastName": "Mack",
+      "email": "user_6bf7dbb75f@example.com",
+      "phone": "0525849863",
+      "address": "56123 Michael Brooks, West Arielfort, AK 38578",
+      "description": "Call wish although option institution player contain."
+    }
+  ]
+}

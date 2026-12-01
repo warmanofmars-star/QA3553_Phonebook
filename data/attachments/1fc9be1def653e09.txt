@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3bbc3729-32c6-4a97-8ba7-d00a0447bd33",
+      "name": "Tara",
+      "lastName": "Kim",
+      "email": "user_c773442bf3@example.com",
+      "phone": "0512276382",
+      "address": "410 Rodriguez Coves, East Danielberg, VI 55856",
+      "description": "Light pretty government total reach."
+    }
+  ]
+}

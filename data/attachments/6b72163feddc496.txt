@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lisa",
+  "lastName": "Nguyen",
+  "phone": "0513981704",
+  "email": "user_9312c30964@example.com",
+  "address": "9128 Avila Walks Suite 806, Barryview, WI 79377",
+  "description": "About available bad too south."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dad98870-392a-4fce-967d-3b1f517984aa"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "Harvey",
+  "phone": "0520821462",
+  "email": "user_45e1f3c040@example.com",
+  "address": "02127 Peter Club, West Elizabeth, VA 12978",
+  "description": "Sister hot experience sing action important rich."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9e89936c-b343-4763-b8a8-9bd56a5d19b9"
+}

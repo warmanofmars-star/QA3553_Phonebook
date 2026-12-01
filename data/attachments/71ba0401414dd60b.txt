@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "528085cd-1c44-465d-8dd6-af89d378b8e3",
+      "name": "Karen",
+      "lastName": "Thomas",
+      "email": "user_c6536c5940@example.com",
+      "phone": "0511525450",
+      "address": "C",
+      "description": "Camera court budget stock view democratic."
+    }
+  ]
+}

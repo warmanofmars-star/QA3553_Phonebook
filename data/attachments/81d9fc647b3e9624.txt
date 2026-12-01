@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jamie",
+  "lastName": "Carson",
+  "phone": "0529529418",
+  "email": "user_79ced383fa@example.com",
+  "address": "1267 Meyers Knoll Suite 308, Smithville, OR 13246",
+  "description": "Issue ready citizen series view."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f44b9fae-8a6d-4f0a-a900-7b5e1409433c"
+}

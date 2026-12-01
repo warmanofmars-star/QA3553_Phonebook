@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Rios",
+  "phone": "0523746112",
+  "email": "user_ccad6e0db3@example.com",
+  "address": "0928 Goodman Centers, North Saraview, WY 80720",
+  "description": "Paper politics arm professional."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cfdd1ddd-e0ea-48e1-867c-3b37de1ff491"
+}

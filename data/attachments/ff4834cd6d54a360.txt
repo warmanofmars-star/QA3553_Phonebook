@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (109 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stacy",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0510698203",
+  "email": "user_30454b077e@example.com",
+  "address": "397 Johnson Lock, Harveytown, NM 76315",
+  "description": "Thousand group Republican you bit impact."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c952e0d9-2756-42ea-831b-fc82c53a70de"
+}

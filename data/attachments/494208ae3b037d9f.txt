@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Timothy",
+  "lastName": "Richardson",
+  "phone": "0523571652",
+  "email": "user_449346da8f@example.com",
+  "address": "431 Linda Parkway Apt. 797, Kristenside, TN 46696",
+  "description": "Enjoy dog party also."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9822eb8c-49bd-4cec-b26b-31096c65261e"
+}

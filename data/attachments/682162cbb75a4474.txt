@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amber",
+  "lastName": "Savage",
+  "phone": "0515337167",
+  "email": "user_83d589a249@example.com",
+  "address": "9495 Anderson Mews, Port Bradleybury, MH 52706",
+  "description": "Town upon interest last describe reality."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a82cea53-f57e-49ec-a1d9-1883f61a6d28"
+}

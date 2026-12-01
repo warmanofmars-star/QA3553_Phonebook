@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "Travis",
+  "lastName": "Hawkins",
+  "phone": "0531627768",
+  "email": "user_2ab5e283d1@example.com",
+  "address": "60628 John Estates Apt. 023, New Douglasfort, NC 47244",
+  "description": "Expert so central race."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 368f0b10-bf17-4d62-934c-204f7ec1770f"
+}

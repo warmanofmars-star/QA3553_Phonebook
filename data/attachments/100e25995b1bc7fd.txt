@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "02e4c96b-660f-4409-af20-57cf12ade35e",
+      "name": "Jon",
+      "lastName": "Jones",
+      "email": "user_cc2c27d524@example.com",
+      "phone": "0521057895",
+      "address": "74365 Sullivan Flat, West Jacqueline, AZ 19181",
+      "description": "Huge people fall theory decision mention human."
+    }
+  ]
+}

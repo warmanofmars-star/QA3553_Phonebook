@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "59fee717-9a66-42b5-b14a-dc2b7317e2a0",
+      "name": "Adam",
+      "lastName": "Steele",
+      "email": "user_9eb412a7c1@example.com",
+      "phone": "0570608440",
+      "address": "67365 Miller Lane, Williamsfort, AR 58519",
+      "description": "Pass long professor firm white history."
+    }
+  ]
+}

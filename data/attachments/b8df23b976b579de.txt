@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Arroyo",
+  "phone": "0546881447",
+  "email": "user_1f118501a5@example.com",
+  "address": "45525 Brian Track Apt. 103, West Jaredburgh, FL 05088",
+  "description": "Heavy long tend care former leg star mother."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d166f0f8-bc0b-4db1-b70c-f57404e0bc5c"
+}

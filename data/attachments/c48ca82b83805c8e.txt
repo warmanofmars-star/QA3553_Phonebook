@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Sanchez",
+  "phone": "0595437086",
+  "email": "user_69ea2d16e2@example.com",
+  "address": "62287 Jeff Ridges, Elizabethstad, AR 95814",
+  "description": "Red affect gun quite lose."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d46d8ca5-cc12-416c-b8d9-e67dff6144a0"
+}

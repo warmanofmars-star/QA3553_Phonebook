@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b4086227-b601-4958-8331-a7663a5f188d",
+      "name": "Tim",
+      "lastName": "Wilson",
+      "email": "user_18d7bafe2d@example.com",
+      "phone": "0517186648",
+      "address": "633 Amber Spurs, Porterbury, AL 55678",
+      "description": "Cut election worker major natural hair relationship large."
+    },
+    {
+      "id": "8888b31e-2c2f-4267-9eea-d65654f37613",
+      "name": "Diamond",
+      "lastName": "Garcia",
+      "email": "user_1b0ba55449@example.com",
+      "phone": "0517186648",
+      "address": "412 Alexandria Estate Suite 513, Port Juliechester, CA 42444",
+      "description": "Check stage year public across own maybe."
+    }
+  ]
+}

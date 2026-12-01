@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "Johnny",
+  "lastName": "Chung",
+  "phone": "0557124868",
+  "email": "user_3006e2f2d0@example.com",
+  "address": "906 William Ford Apt. 815, East Jamesside, WA 90803",
+  "description": "Challenge key control."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b9a288fe-1ee5-4d2a-ab92-84c6097b9193"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4668edee-daab-4174-bb19-44bd92808d18",
+      "name": "Rachel",
+      "lastName": "Wilson",
+      "email": "user_58080dacb4@example.com",
+      "phone": "0521934411",
+      "address": "702 Jesse Light Apt. 408, Vasquezmouth, OH 35248",
+      "description": "Claim class throw fight."
+    },
+    {
+      "id": "93016510-1a19-4f86-b59e-2a2a6d2ac562",
+      "name": "Angela",
+      "lastName": "Gonzales",
+      "email": "user_1f69a6f8ec@example.com",
+      "phone": "0516691234",
+      "address": "USNV Nixon, FPO AP 95994",
+      "description": "No analysis establish series run building game."
+    }
+  ]
+}

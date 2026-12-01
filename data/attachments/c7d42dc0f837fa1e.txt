@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kevin",
+  "lastName": "Valenzuela",
+  "phone": "0519427650",
+  "email": "user_46ad716a62@example.com",
+  "address": "1271 Wilson Shores Apt. 048, Lake Emma, PA 28750",
+  "description": "Ago message view begin space end."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 19a4a25a-063d-4088-be2d-bf16a2b79c34"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "Travis",
+  "lastName": "Scott",
+  "phone": "0561629317",
+  "email": "user_891e14f8d8@example.com",
+  "address": "USCGC May, FPO AA 30153",
+  "description": "Heavy southern worry growth dog will white training."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bf5b48b4-2abe-4c2b-bad6-0d404bf2d1a3"
+}

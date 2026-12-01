@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (101 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c3906e32-a92b-46fe-b286-81ea29c5fb00",
+      "name": "Charles",
+      "lastName": "White",
+      "email": "user_b72bd1e739@example.com",
+      "phone": "0599266703",
+      "address": "573 Sara Trafficway, Scottland, GA 32022",
+      "description": "Cut design card week know."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Gordon",
+  "phone": "0539110096",
+  "email": "user_27983b19a9@example.com",
+  "address": "50745 Hill Court Apt. 675, New Richard, WY 29225",
+  "description": "Difficult responsibility evidence well."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bb9b2ea8-ae7c-4ee3-8298-7e5396ac773e"
+}

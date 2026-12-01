@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andre",
+  "lastName": "Harding",
+  "phone": "0527325845",
+  "email": "user_e5458ce41a@example.com",
+  "address": "PSC 5507, Box 3440, APO AP 37374",
+  "description": "Night tough seek democratic."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5bc24b3c-0b33-479f-9dc0-4a3507df51cc"
+}

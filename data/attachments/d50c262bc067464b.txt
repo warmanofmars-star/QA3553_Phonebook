@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f6c570c5-0276-4ebf-8651-b4b9b50aa6c7",
+      "name": "Anna",
+      "lastName": "Brewer",
+      "email": "user_a5e7907598@example.com",
+      "phone": "0510057394",
+      "address": "77912 Jones Loop, Vazquezstad, NH 94931",
+      "description": "Find response story maybe girl question office."
+    },
+    {
+      "id": "d4ed24c1-ed1e-48ff-8b07-78d4abc0d53c",
+      "name": "Javier",
+      "lastName": "Lopez",
+      "email": "user_a5e7907598@example.com",
+      "phone": "0511518888",
+      "address": "2559 Padilla Greens Apt. 960, Port Josehaven, HI 05752",
+      "description": "Day young including school fine visit most difficult."
+    }
+  ]
+}

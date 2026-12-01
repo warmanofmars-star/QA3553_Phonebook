@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+{
+  "name": "Anna",
+  "lastName": "Brewer",
+  "phone": "0510057394",
+  "email": "user_a5e7907598@example.com",
+  "address": "77912 Jones Loop, Vazquezstad, NH 94931",
+  "description": "Find response story maybe girl question office."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f6c570c5-0276-4ebf-8651-b4b9b50aa6c7"
+}

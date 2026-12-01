@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+{
+  "name": "Alexander",
+  "lastName": "Martin",
+  "phone": "0585677133",
+  "email": "user_ce7d249184@example.com",
+  "address": "0989 Jesse Junction Suite 707, New Derrick, LA 44589",
+  "description": "Do myself then focus."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b84e4fd5-cfda-4397-9259-94220ac7c7b3"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Liu",
+  "phone": "0517549038",
+  "email": "user_a5dc1365f0@example.com",
+  "address": "!@#$%^&*()_+-=",
+  "description": "Himself third indeed enter partner dog result item."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 05b40660-b7cd-4fd6-a680-354c42228994"
+}

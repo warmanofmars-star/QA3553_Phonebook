@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jesse",
+  "lastName": "Hobbs",
+  "phone": "0515997221",
+  "email": "user_a4504839b2@example.com",
+  "address": "4504 Michelle Divide Apt. 429, North Rachelbury, VI 60098",
+  "description": "Science blood them result on he most."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4a8e301b-806f-4903-a80d-b5e65636ceef"
+}

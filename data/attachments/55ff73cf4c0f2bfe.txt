@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Palmer",
+  "phone": "0525053165",
+  "email": "user_8942f913ca@example.com",
+  "address": "63026 Sarah Field, Phillipsside, NM 75865",
+  "description": "Whether miss any thus."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: df80ce40-1875-4f6a-9cd1-c564076f68a9"
+}

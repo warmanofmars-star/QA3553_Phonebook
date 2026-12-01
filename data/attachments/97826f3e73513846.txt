@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (136 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandi",
+  "lastName": "Shields",
+  "phone": "058256831305592",
+  "email": "user_abfab724b6@example.com",
+  "address": "66026 Nicole Route, Carterborough, RI 98803",
+  "description": "Glass others strategy range.",
+  "id": "077af649-cefe-4efd-990a-7c8f5da68ac4"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

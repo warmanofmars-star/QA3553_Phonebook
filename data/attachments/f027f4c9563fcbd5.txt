@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b28c0c7e-2237-484f-88a3-b7f0e8c4d3d7",
+      "name": "Mark",
+      "lastName": "Green",
+      "email": "user_b600bec079@example.com",
+      "phone": "0528981304",
+      "address": "50599 Mike Wall, New Donna, PW 90702",
+      "description": "Ago really garden."
+    }
+  ]
+}

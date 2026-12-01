@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (72 ms)
+
+--- Тело запроса ---
+{
+  "name": "Katie",
+  "lastName": "Rivas",
+  "phone": "059130440",
+  "email": "user_e7db12bb61@example.com",
+  "address": "4343 Lowery Ridge Suite 578, New Ronniemouth, AL 48197",
+  "description": "Phone debate clear fight task news."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:21:16",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

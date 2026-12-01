@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b3ec4c64-2d56-45db-a3fc-38081dd10792",
+      "name": "Richard",
+      "lastName": "Bell",
+      "email": "user_11da3df529@example.com",
+      "phone": "0589573452",
+      "address": "9991 Robert Union Suite 117, Robinsonmouth, CT 31337",
+      "description": "Half take down safe model sell news."
+    }
+  ]
+}

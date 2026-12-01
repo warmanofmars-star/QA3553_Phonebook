@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Natalie",
+  "lastName": "Bell",
+  "phone": "0589573452",
+  "email": "user_11da3df529@example.com",
+  "address": "9991 Robert Union Suite 117, Robinsonmouth, CT 31337",
+  "description": "Half take down safe model sell news."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b3ec4c64-2d56-45db-a3fc-38081dd10792"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Diamond",
+  "lastName": "Garcia",
+  "phone": "0533298390",
+  "email": "user_1b0ba55449@example.com",
+  "address": "412 Alexandria Estate Suite 513, Port Juliechester, CA 42444",
+  "description": "Check stage year public across own maybe."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8888b31e-2c2f-4267-9eea-d65654f37613"
+}

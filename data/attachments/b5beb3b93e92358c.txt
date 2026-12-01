@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+{
+  "name": "Zachary",
+  "lastName": "Gomez",
+  "phone": "0515938787",
+  "email": "user_bbb7ffdbbc@example.com",
+  "address": "5137 Scott Vista Apt. 801, Jacquelineshire, CO 99236",
+  "description": "Little character common community around lot."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8ab70e74-a753-440f-8fdb-b1154f7a0fbb"
+}

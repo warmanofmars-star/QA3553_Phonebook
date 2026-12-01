@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "67d13636-610f-4206-9861-9108ff48f031",
+      "name": "Karen",
+      "lastName": "Perkins",
+      "email": "user_b65253702a@example.com",
+      "phone": "0514531461",
+      "address": "997 Todd Shoal Suite 546, Alyssachester, IN 42024",
+      "description": "Phone grow minute into challenge none effort."
+    }
+  ]
+}

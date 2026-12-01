@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bcfe7a40-5a4a-4c1f-8268-c83414fecee2",
+      "name": "Krystal",
+      "lastName": "Terry",
+      "email": "",
+      "phone": "0517521870",
+      "address": "7720 Smith Springs Suite 824, Paultown, GU 35080",
+      "description": "Stand property family among fast stay fast."
+    }
+  ]
+}

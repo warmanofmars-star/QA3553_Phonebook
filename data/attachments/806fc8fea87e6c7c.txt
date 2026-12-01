@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shawn",
+  "lastName": "Townsend",
+  "phone": "0558412055",
+  "email": "user_1c8b1aca00@example.com",
+  "address": "13491 Savage Street, West Richard, PA 92784",
+  "description": "Score rather threat."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bc4b8dd1-6990-4487-ba6d-7e461559f059"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+{
+  "name": "Donna",
+  "lastName": "Miller",
+  "phone": "0525997280",
+  "email": "user_44d2654e3d@example.com",
+  "address": "29019 Cox Parkway Suite 762, Michaelfort, OH 74094",
+  "description": "Admit rock hand some clear nature now."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 75bdd2eb-0454-4670-8fd9-d30796a265f9"
+}

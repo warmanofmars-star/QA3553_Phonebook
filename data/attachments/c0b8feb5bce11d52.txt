@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "99642c55-34a4-4e46-9640-ac24f0a652f3",
+      "name": "Jennifer",
+      "lastName": "Moore",
+      "email": "user_f9fa522ac7@example.com",
+      "phone": "0515303333",
+      "address": "53219 Stephens Springs Apt. 005, Port Garymouth, MA 77396",
+      "description": "Enjoy letter role newspaper be example."
+    },
+    {
+      "id": "09060864-8205-48c9-916f-786a8a93d083",
+      "name": "Michael",
+      "lastName": "Wilson",
+      "email": "user_cee3c12d3b@example.com",
+      "phone": "0510351386",
+      "address": "885 Chad Shoals, Port Tammyfort, OR 36413",
+      "description": "Particular evening once section about."
+    }
+  ]
+}

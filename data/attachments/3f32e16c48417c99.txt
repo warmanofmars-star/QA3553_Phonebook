@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "17684d8d-a6c3-44d1-88fe-73cc94cb45d3",
+      "name": "Stephanie",
+      "lastName": "Steele",
+      "email": "user_da9575687c@example.com",
+      "phone": "0579613609",
+      "address": "644 Haley Ranch Suite 598, South Amandastad, TN 92220",
+      "description": "Century billion upon within event."
+    }
+  ]
+}

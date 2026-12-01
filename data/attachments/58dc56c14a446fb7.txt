@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marcus",
+  "lastName": "Thomas",
+  "phone": "0524056771",
+  "email": "user_c90398fa3a@example.com",
+  "address": "986 Ashley Locks, Janiceton, KS 81276",
+  "description": "Relate wonder right Democrat opportunity data sell you."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e92ff620-58f8-4c51-b023-47ab347b7613"
+}

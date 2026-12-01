@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Taylor",
+  "lastName": "Wells",
+  "phone": "0579806895",
+  "email": "user_c87f73b883@example.com",
+  "address": "83817 Matthew Tunnel, West Kevinburgh, PW 89544",
+  "description": "Beat house both mother they finally program."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b004d66b-6b7a-4d54-9eb1-fe1e96404444"
+}

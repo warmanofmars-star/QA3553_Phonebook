@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0ced85d2-bd0b-4781-a0ef-dee3d665fb68",
+      "name": "Susan",
+      "lastName": "Lambert",
+      "email": "user_440e7dd522@example.com",
+      "phone": "0521485391",
+      "address": "803 Julie Rest Apt. 469, North Matthew, SC 13244",
+      "description": "Fast area feeling mention marriage catch."
+    }
+  ]
+}

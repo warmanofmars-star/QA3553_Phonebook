@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "37a34bf6-80de-4690-af93-b8eff9e0d705",
+      "name": "Sarah",
+      "lastName": "Fox",
+      "email": "user_6d5ef6e352@example.com",
+      "phone": "0517888576",
+      "address": "77042 Walker Trail Suite 955, Kevinville, NV 78646",
+      "description": "Treatment a another production."
+    }
+  ]
+}

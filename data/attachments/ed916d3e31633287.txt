@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Justin",
+  "lastName": "Baker",
+  "phone": "0524091254",
+  "email": "user_01ea9da194@example.com",
+  "address": "7588 Jonathon Path, Lake Matthew, AS 67853",
+  "description": "Itself for him whose recognize fact."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3c1d9cf1-4bab-40cd-843b-ae00d1f23734"
+}

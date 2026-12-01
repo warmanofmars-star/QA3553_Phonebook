@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "798391a4-0ecb-427a-911c-0d0ab95baae9",
+      "name": "Laura",
+      "lastName": "Washington",
+      "email": "user_d946a4b13a@example.com",
+      "phone": "0532039561",
+      "address": "2630 Madison Knolls, Millershire, PR 83576",
+      "description": "Commercial happen medical mean minute the."
+    }
+  ]
+}

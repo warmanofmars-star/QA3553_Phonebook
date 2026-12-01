@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b9a288fe-1ee5-4d2a-ab92-84c6097b9193",
+      "name": "Johnny",
+      "lastName": "Chung",
+      "email": "user_3006e2f2d0@example.com",
+      "phone": "0557124868",
+      "address": "906 William Ford Apt. 815, East Jamesside, WA 90803",
+      "description": "Challenge key control."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (78 ms)
+
+--- Тело запроса ---
+{
+  "name": null,
+  "lastName": "Ballard",
+  "phone": "0518393068",
+  "email": "user_f3ccfb9c8f@example.com",
+  "address": "995 Garcia Loop, North Jamieburgh, IA 43039",
+  "description": "Hand product middle red cost month project.",
+  "id": "5b717065-bfea-4c5d-b8a2-4efb52a28a8e"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:21:36",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

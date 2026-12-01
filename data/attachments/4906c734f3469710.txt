@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (79 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jon",
+  "lastName": "   ",
+  "phone": "0530620234",
+  "email": "user_bd2e66cc01@example.com",
+  "address": "4740 Evelyn Drive Apt. 377, Port Lisa, MH 29331",
+  "description": "Garden phone nor room economic everybody relate continue."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:21:15",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

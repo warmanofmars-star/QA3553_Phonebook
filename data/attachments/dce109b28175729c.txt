@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (51 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jackson",
+  "lastName": "Reed",
+  "phone": "0522281482",
+  "email": "user_616bd97e02@example.com",
+  "address": "7267 Monique Spur, Aliciaport, NM 67238",
+  "description": "Hear reason gun."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c12853dc-1be2-40b9-8aaf-2542b1e85106"
+}

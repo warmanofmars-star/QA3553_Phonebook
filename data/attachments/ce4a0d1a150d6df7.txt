@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (109 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Green",
+  "phone": "0528981304",
+  "email": "user_b600bec079@example.com",
+  "address": "50599 Mike Wall, New Donna, PW 90702",
+  "description": "Ago really garden."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b28c0c7e-2237-484f-88a3-b7f0e8c4d3d7"
+}

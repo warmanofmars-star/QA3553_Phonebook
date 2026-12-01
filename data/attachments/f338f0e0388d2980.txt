@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eric",
+  "lastName": "Mack",
+  "phone": "0525849863",
+  "email": "user_6bf7dbb75f@example.com",
+  "address": "56123 Michael Brooks, West Arielfort, AK 38578",
+  "description": "Call wish although option institution player contain."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9b0a993c-e009-4dac-aa5b-2d0ed3b638df"
+}

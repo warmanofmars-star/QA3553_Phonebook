@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (133 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marcus",
+  "lastName": "Thomas",
+  "phone": "0524056771",
+  "email": "user_c90398fa3a@example.com",
+  "address": "C",
+  "description": "Relate wonder right Democrat opportunity data sell you.",
+  "id": "e92ff620-58f8-4c51-b023-47ab347b7613"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

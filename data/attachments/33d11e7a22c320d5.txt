@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "929336ce-cc11-40d7-8451-9d5534fb53e9",
+      "name": "Jennifer",
+      "lastName": "Coffey",
+      "email": "user_8bc348a210@example.com",
+      "phone": "0523606767",
+      "address": "89454 Sandra Grove Apt. 454, South Alexandertown, AK 85483",
+      "description": "Participant then new."
+    }
+  ]
+}

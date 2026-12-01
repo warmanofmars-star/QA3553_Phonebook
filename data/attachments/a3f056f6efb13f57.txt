@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3786134b-b7c0-4abd-bda4-a8b1ad57d464",
+      "name": "Collin",
+      "lastName": "Garza",
+      "email": "user_65d826b2a0@example.com",
+      "phone": "0525866712",
+      "address": "0718 Lopez Road Suite 758, Lake Joseph, FL 11407",
+      "description": "Majority unit set on source again maybe."
+    }
+  ]
+}

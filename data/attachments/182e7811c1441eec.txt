@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7d589f82-4161-408c-a564-af690b797a5b",
+      "name": "Kelly",
+      "lastName": "Black",
+      "email": "user_182f557a12@example.com",
+      "phone": "0527058714",
+      "address": "3748 Gonzalez Lock, Morrisfort, AZ 79694",
+      "description": "Here cover almost base short."
+    },
+    {
+      "id": "5542ab01-3744-49fb-ba2a-187ec5991748",
+      "name": "Ashley",
+      "lastName": "Jackson",
+      "email": "user_4ed0256624@example.com",
+      "phone": "0525635655",
+      "address": "1934 Diana Court, Lake Elizabethberg, AL 41970",
+      "description": "Travel choose idea seek."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (78 ms)
+
+--- Тело запроса ---
+{
+  "name": "Susan",
+  "lastName": "Hurst",
+  "phone": "0550450652290355",
+  "email": "user_dc9bae0ad3@example.com",
+  "address": "772 Heather Island Suite 965, Lake Samantha, SC 74318",
+  "description": "Put specific glass owner news."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:21:18",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

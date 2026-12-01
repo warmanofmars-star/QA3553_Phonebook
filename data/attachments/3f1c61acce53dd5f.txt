@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Leah",
+  "lastName": "Williams",
+  "phone": "0517740462",
+  "email": "user_55972938ac@example.com",
+  "address": "04488 Smith Stream, Garyshire, RI 64447",
+  "description": "Let artist brother."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 787027cf-274d-474a-bce6-e3407a06d0cb"
+}

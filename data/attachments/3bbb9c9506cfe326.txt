@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5d7cd139-a607-460b-a358-0f59590657c4",
+      "name": "Krista",
+      "lastName": "Williams",
+      "email": "user_616ccc4078@example.com",
+      "phone": "0510916871",
+      "address": "295 Jackson Lodge Suite 984, Chavezhaven, ID 44036",
+      "description": "!@#$%^&*()_+-=12345"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+14:24:30 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+14:24:30 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+14:24:32 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (238 ms)
+14:24:32 [INFO   ] API: Токен добавлен в заголовки сессии
+14:24:32 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+14:24:33 [INFO   ] STEP: Войти как user_6149f6df34@example.com
+14:24:34 [INFO   ] STEP: Нажать Sign Out
+14:24:35 [INFO   ] API: GET /v1/contacts -> 200 (48 ms)
+14:24:38 [INFO   ] DRIVER: Видео ba9c197a-a224-4e3c-aad7-598d7bc45539.mp4 прикреплено к отчёту

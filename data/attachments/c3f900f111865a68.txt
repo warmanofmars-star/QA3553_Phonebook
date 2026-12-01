@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c952e0d9-2756-42ea-831b-fc82c53a70de",
+      "name": "Stacy",
+      "lastName": "!@#$%^&*()_+-=",
+      "email": "user_30454b077e@example.com",
+      "phone": "0510698203",
+      "address": "397 Johnson Lock, Harveytown, NM 76315",
+      "description": "Thousand group Republican you bit impact."
+    }
+  ]
+}

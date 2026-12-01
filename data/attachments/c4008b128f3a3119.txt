@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fbf38265-367e-4fc9-bfcb-34783f34eaaa",
+      "name": "Pam",
+      "lastName": "Gaines",
+      "email": "user_e3b6ba3e81@example.com",
+      "phone": "0517366281",
+      "address": "90444 Perez Hills, West Danielside, VI 25830",
+      "description": "Thousand pick report prevent finally cup."
+    }
+  ]
+}

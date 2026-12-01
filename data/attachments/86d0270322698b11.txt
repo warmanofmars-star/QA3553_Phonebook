@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Schneider",
+  "phone": "0546027141",
+  "email": "user_caf46f509a@example.com",
+  "address": "138 Williams Prairie, Loriland, SD 18678",
+  "description": "Thousand partner hospital response serve week."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f950655a-3702-4eb8-bae5-a5bd6b1a5e74"
+}

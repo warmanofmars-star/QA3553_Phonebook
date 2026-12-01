@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shelby",
+  "lastName": "Brown",
+  "phone": "0516078007",
+  "email": "user_a93475d75b@example.com",
+  "address": "PSC 0278, Box 0353, APO AA 03398",
+  "description": "Child almost choice must charge young."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3e0f5e4e-8d36-4248-8ab5-e8d171ad6064"
+}

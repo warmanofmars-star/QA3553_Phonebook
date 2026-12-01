@@ -1,9 +1,0 @@
-15:49:10 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
-15:49:10 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
-15:49:13 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (223 ms)
-15:49:13 [INFO   ] API: Токен добавлен в заголовки сессии
-15:49:13 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
-15:49:13 [INFO   ] STEP: Зарегистрироваться как user_48e03a965a@example.com
-15:49:14 [INFO   ] UI: Текст Alert: 'User already exist'
-15:49:14 [INFO   ] API: GET /v1/contacts -> 200 (40 ms)
-15:49:17 [INFO   ] DRIVER: Видео 9fefb987-19da-4c07-bad0-1c9c10684449.mp4 прикреплено к отчёту

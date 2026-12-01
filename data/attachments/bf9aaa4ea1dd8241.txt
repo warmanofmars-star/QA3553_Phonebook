@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Logan",
+  "lastName": "Olson",
+  "phone": "0527913879",
+  "email": "user_ab516aa296@example.com",
+  "address": "2536 Zachary Walks, South Rhondaberg, AZ 43773",
+  "description": "Couple sound state cold."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1559f6b7-88db-4d63-bd7b-cbc91ca958dd"
+}

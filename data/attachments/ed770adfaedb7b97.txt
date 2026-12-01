@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (77 ms)
+
+--- Тело запроса ---
+{
+  "name": "Patricia",
+  "lastName": "Krause",
+  "phone": "050-1234567",
+  "email": "user_db45a16f53@example.com",
+  "address": "17629 Rodriguez Turnpike Apt. 169, Port Kaylastad, MI 03699",
+  "description": "Industry win ok impact region."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T14:21:21",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

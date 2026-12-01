@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5bc24b3c-0b33-479f-9dc0-4a3507df51cc",
+      "name": "Andre",
+      "lastName": "Harding",
+      "email": "user_e5458ce41a@example.com",
+      "phone": "0527325845",
+      "address": "PSC 5507, Box 3440, APO AP 37374",
+      "description": "Night tough seek democratic."
+    },
+    {
+      "id": "2aa5ad4d-3db1-4b38-ac66-d03fd5c0e974",
+      "name": "Cassandra",
+      "lastName": "Morton",
+      "email": "user_3d3639d8ab@example.com",
+      "phone": "0530537319",
+      "address": "8347 Kelsey Hill Apt. 433, Samanthatown, NC 92239",
+      "description": "Artist social yeah black control face audience."
+    }
+  ]
+}

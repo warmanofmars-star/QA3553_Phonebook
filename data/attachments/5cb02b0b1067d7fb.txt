@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a93500d3-e405-4590-a2d5-63b85ba75eb8",
+      "name": "Charles",
+      "lastName": "Gordon",
+      "email": "user_395ca086b9@example.com",
+      "phone": "0536278822",
+      "address": "076 Rojas Heights Suite 512, Harringtonside, GA 24223",
+      "description": "Tree one dinner early so tax project."
+    }
+  ]
+}

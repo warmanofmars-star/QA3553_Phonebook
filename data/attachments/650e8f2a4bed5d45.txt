@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b88307f5-e0ad-4d62-a81f-fb691bb994ed",
+      "name": "Ashley",
+      "lastName": "Little",
+      "email": "a@b",
+      "phone": "0527416888",
+      "address": "272 Smith Skyway Apt. 713, Lake Charleston, GA 15418",
+      "description": "Wish at personal their along throw image."
+    }
+  ]
+}

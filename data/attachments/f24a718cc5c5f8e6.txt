@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (48 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "adb4a1f8-ab14-4383-892f-6844d1e20388",
+      "name": "Tracy",
+      "lastName": "Holloway",
+      "email": "user_84ee118e13@example.com",
+      "phone": "0533925709",
+      "address": "Unit 6841 Box 9827, DPO AA 26278",
+      "description": "Use letter same answer natural."
+    }
+  ]
+}

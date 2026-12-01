@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7fce1e50-b270-4e1e-9e7a-2a987ba853a6",
+      "name": "Christopher",
+      "lastName": "Scott",
+      "email": "user_3d05e16928@example.com",
+      "phone": "0516799249",
+      "address": "553 Anderson Brook Apt. 176, Rodneyfort, DE 78478",
+      "description": "To modern hold may its."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "68984ed2-14fc-4ce6-a67b-111861e6a9f2",
+      "name": "Glen",
+      "lastName": "Munoz",
+      "email": "user_e86b6f5e84@example.com",
+      "phone": "0598129567",
+      "address": "6084 Brittany Trafficway Apt. 583, Lake Jennifer, AL 62824",
+      "description": "Beat good young million cost those agreement."
+    }
+  ]
+}
