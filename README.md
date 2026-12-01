@@ -64,13 +64,13 @@ where every defect is linked to the requirement it violates:
 | `PHONE_NOT_REQUIRED` | SRS T38–T39, T76–T77 | Contact without a phone is saved (create and update) |
 | `EMAIL_NON_LATIN_ALLOWED` | SRS T6, T31, T69 | Non-Latin letters in the email are accepted (registration and contacts) |
 | `EDIT_DESCRIPTION_BROKEN` | SRS section 2 (update with valid data); STD TC-0026, TC-0027 | Editing the description in UI saves `[object Undefined]`; it appears in the form field right after typing — a frontend bug |
-| `TYPE_COERCION` | Swagger `type: string` | Boolean in `name` is silently accepted |
+| `TYPE_COERCION` | Swagger: `ContactDto.name` is `type: string` | Boolean in `name` is silently converted to a string, response 200 |
 | `PASSWORD_NO_MAX_LENGTH` | SRS T15 | Password longer than 15 characters is accepted; there is no upper limit |
 | `PASSWORD_NON_LATIN_ALLOWED` | SRS T10 | Non-Latin letters in the password are accepted |
 | `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 with an empty body |
 | `NOT_FOUND_400` | Swagger 404 | Missing or foreign contact returns 400 |
 | `WRONG_CONTENT_TYPE_500` | HTTP semantics | `text/plain` body crashes the server with 500 |
-| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user deletes all of their own contacts via `DELETE /v1/contacts/clear` (BFLA) |
+| `CUSTOMER_CAN_CLEAR_ALL` | SRS section 2 (Delete all contacts: Customer — Can't) | A regular user deletes all of their own contacts via `DELETE /v1/contacts/clear`, which the SRS forbids for a Customer (BFLA) |
 | `NO_ERROR_ON_EMPTY_FIELD` | SRS F5, F6, F9 | Empty required field shows no error message |
 | `USER_EXISTS_WORDING` | SRS F3 | Error text differs from the requirement |
 | `EMAIL_ERROR_WORDING` | SRS F7 | Error text differs from the requirement |
@@ -110,7 +110,7 @@ Observations by importance:
 
 | # | Key | What happens | Source of the expectation |
 |---:|---|---|---|
-| 1 | `DOUBLE_SUBMIT` | Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts` | UX: protect forms from double submission |
+| 1 | `DOUBLE_SUBMIT` | Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts` and creates two identical contacts (the duplicate itself is the known bug `DUPLICATE_CONTACT`, SRS T45) | UX: protect forms from double submission |
 | 2 | `SILENT_FAILURE` | A 500 or a dropped connection on add, edit or delete shows no message at all | UX: visibility of system status |
 | 3 | `EDIT_FORM_CLOSES_ON_FAILURE` | The edit form closes as soon as Save is clicked, before the server responds, so on a failed `PUT /v1/contacts` the entered values are lost | UX: do not lose user input |
 | 4 | `ENDLESS_LOADING` | A 500 on the contact list leaves `Loading...` forever | UX: loading ends with data, an empty state or an error |

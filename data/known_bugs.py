@@ -89,8 +89,8 @@ KNOWN_BUGS: dict[str, KnownBug] = {
     "TYPE_COERCION": KnownBug(
         requirement="Swagger: ContactDto.name имеет type: string",
         description="Boolean в поле name молча приводится к строке, ответ 200",
-        requirement_en="Swagger `type: string`",
-        description_en="Boolean in `name` is silently accepted",
+        requirement_en="Swagger: `ContactDto.name` is `type: string`",
+        description_en="Boolean in `name` is silently converted to a string, response 200",
     ),
     # ---------- Регистрация: правила пароля ----------
     "PASSWORD_NO_MAX_LENGTH": KnownBug(
@@ -130,8 +130,11 @@ KNOWN_BUGS: dict[str, KnownBug] = {
     "CUSTOMER_CAN_CLEAR_ALL": KnownBug(
         requirement="SRS раздел 2, модуль 'Delete all contact': Customer — Can't",
         description="Обычный пользователь удаляет все свои контакты через DELETE /v1/contacts/clear (BFLA)",
-        requirement_en="SRS, section 2",
-        description_en="A regular user deletes all of their own contacts via `DELETE /v1/contacts/clear` (BFLA)",
+        requirement_en="SRS section 2 (Delete all contacts: Customer — Can't)",
+        description_en=(
+            "A regular user deletes all of their own contacts via `DELETE /v1/contacts/clear`, "
+            "which the SRS forbids for a Customer (BFLA)"
+        ),
     ),
     # ---------- UI: сообщения об ошибках ----------
     "NO_ERROR_ON_EMPTY_FIELD": KnownBug(

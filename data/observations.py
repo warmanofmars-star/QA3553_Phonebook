@@ -58,12 +58,16 @@ class Observation:
 OBSERVATIONS: dict[str, Observation] = {
     "DOUBLE_SUBMIT": Observation(
         source="Общие принципы UX: защита формы от повторной отправки",
-        description="Кнопка Save не блокируется на время запроса: двойной клик отправляет два POST /v1/contacts",
+        description=(
+            "Кнопка Save не блокируется на время запроса: двойной клик отправляет два POST /v1/contacts "
+            "и создаёт два одинаковых контакта (сам дубль — известный баг DUPLICATE_CONTACT, SRS T45)"
+        ),
         rationale="Пользователь создаёт два одинаковых контакта, не желая этого; бэкенд дубль не отклоняет",
         fixed_when="Двойной клик по Save, пока первый POST /v1/contacts ждёт ответа, отправляет ровно один POST",
         source_en="UX: protect forms from double submission",
         description_en=(
-            "Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts`"
+            "Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts` "
+            "and creates two identical contacts (the duplicate itself is the known bug `DUPLICATE_CONTACT`, SRS T45)"
         ),
         rationale_en=(
             "The user creates two identical contacts without meaning to; the backend does not reject the duplicate"
