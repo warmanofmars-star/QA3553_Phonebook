@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f84c4ca6-7b22-4485-bbe5-81960c60644f",
+      "name": "Shelly",
+      "lastName": "Richardson",
+      "email": "user_b2cbe25c25@example.com",
+      "phone": "0521661135",
+      "address": "58602 Christopher Keys, Fordfurt, OK 58142",
+      "description": "Head example along me just today camera."
+    }
+  ]
+}

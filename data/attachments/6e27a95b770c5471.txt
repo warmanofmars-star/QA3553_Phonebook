@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a04169f1-2cec-4d27-8bc4-9b85d765e986",
+      "name": "Joel",
+      "lastName": "Buchanan",
+      "email": "user_f787e5dfc7@example.com",
+      "phone": "0531677814",
+      "address": "02845 Sanchez Prairie, Michaelhaven, IN 51133",
+      "description": "Evening old tough executive he."
+    }
+  ]
+}

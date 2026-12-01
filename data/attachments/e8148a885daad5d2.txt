@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "John",
+  "lastName": "Baldwin",
+  "phone": "0528962588",
+  "email": "a@b",
+  "address": "039 Wilson Streets Suite 643, Port Cory, WV 86583",
+  "description": "Law industry those situation catch data kid."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e0ef3c59-d1f7-4520-825c-977d6e7001ea"
+}

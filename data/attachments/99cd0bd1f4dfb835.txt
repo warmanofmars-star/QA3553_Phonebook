@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Warren",
+  "phone": "0513459044",
+  "email": "user_929d104782@example.com",
+  "address": "Unit 3384 Box 2331, DPO AA 03485",
+  "description": "Material us site fund wife prevent."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e736dea3-1235-474c-8302-c98330d63c68"
+}

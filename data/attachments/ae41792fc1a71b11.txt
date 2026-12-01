@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a259a99d-28d2-4d65-998f-f6b30e427e5e",
+      "name": "Andrea",
+      "lastName": "Pollard",
+      "email": "user_e3375c1a64@example.com",
+      "phone": "0511697366",
+      "address": "96953 Pierce Highway, Lake Phyllismouth, VT 42832",
+      "description": "!@#$%^&*()_+-=12345"
+    }
+  ]
+}

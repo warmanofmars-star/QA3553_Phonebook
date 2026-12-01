@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephanie",
+  "lastName": "Stewart",
+  "phone": "0533925116",
+  "email": "user_c3664a4173@example.com",
+  "address": "3797 Laura Prairie Apt. 034, Jamesland, IA 42130",
+  "description": "Senior professor group call lawyer."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 82e2719a-5d4b-4a7b-9688-90a88ab8ed8e"
+}

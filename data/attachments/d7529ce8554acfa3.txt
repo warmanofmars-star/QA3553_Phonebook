@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Anthony",
+  "phone": "0533112048",
+  "email": "user_d5b1d6cf0b@example.com",
+  "address": "0218 Hood Mountains Apt. 251, West Alexanderville, OR 06723",
+  "description": "Drop generation course then individual fund."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9370f1c8-f47c-4e29-9911-e26a874bb6d0"
+}

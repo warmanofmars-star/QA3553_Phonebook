@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ccb89644-2775-4786-9eb7-7fc23eb8d6ed",
+      "name": "Austin",
+      "lastName": "Chan",
+      "email": "user_b2453878b9@example.com",
+      "phone": "0514170856",
+      "address": "37430 Cannon Coves, North Chrishaven, AZ 04378",
+      "description": "Race body those sound."
+    }
+  ]
+}

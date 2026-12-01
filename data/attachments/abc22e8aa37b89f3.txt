@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Martinez",
+  "phone": "0515457206",
+  "email": "user_7d51615247@example.com",
+  "address": "65020 Kathleen Trace Apt. 998, North Ryan, MN 51291",
+  "description": "Father nor deal issue."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 15997f7f-a871-451a-a7f9-f9f1340f0aeb"
+}

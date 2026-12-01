@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "63e40ba0-f719-4298-882c-97122c2e6d5a",
+      "name": "Randall",
+      "lastName": "Adams",
+      "email": "user_72b603beec@example.com",
+      "phone": "0526994008",
+      "address": "6400 Greer Hills Apt. 822, South Marychester, ID 11023",
+      "description": "Close suggest particular."
+    }
+  ]
+}

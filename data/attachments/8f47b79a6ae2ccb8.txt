@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Timothy",
+  "lastName": "Young",
+  "phone": "0513571411",
+  "email": "пользователь@example.com",
+  "address": "1214 Brooke Summit Apt. 124, Melindaport, CT 21040",
+  "description": "Sister face entire authority sit leader."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7a0ef2e5-8fa3-4fc2-84da-e55573941a5f"
+}

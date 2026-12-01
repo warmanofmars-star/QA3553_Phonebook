@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Rivera",
+  "phone": "123",
+  "email": "user_1a212c8537@example.com",
+  "address": "638 Kristin Harbors, Thomasfurt, SD 79358",
+  "description": "Positive ready wide tough boy buy win once."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:44:07",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicholas",
+  "lastName": "Richardson",
+  "phone": "0527160516",
+  "email": "not_an_email",
+  "address": "7731 Gallegos Oval Suite 836, Reyesbury, NM 87653",
+  "description": "Doctor ten our social sense culture.",
+  "id": "a6b82e36-7d3c-4079-b092-2b23fa29f60b"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:51",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

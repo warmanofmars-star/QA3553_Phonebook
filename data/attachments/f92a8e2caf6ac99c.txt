@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Arellano",
+  "email": "user_ded3e20fae@example.com",
+  "address": "457 Michael Highway Suite 712, West Jamesview, ID 93775",
+  "description": "Against cause science born."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b0128a7a-cd9e-4fd7-9336-fcd7e4e76512"
+}

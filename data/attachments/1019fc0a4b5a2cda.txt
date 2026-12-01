@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5f6f66f7-7d0a-4abf-a9f6-0b751ff1a106",
+      "name": "Patricia",
+      "lastName": "Day",
+      "email": "user_9053c7d732@example.com",
+      "phone": "0520202482",
+      "address": "986 Davis Estates, Barronview, MP 21768",
+      "description": "Travel brother great nothing term along."
+    }
+  ]
+}

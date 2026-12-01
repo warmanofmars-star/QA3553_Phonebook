@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gina",
+  "lastName": "Anderson",
+  "phone": "0522340983",
+  "email": "user_165fb1e755@example.com",
+  "address": "19824 Sarah Stream, North Christinachester, CA 42713",
+  "description": "Sell avoid military guess top church."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 32023d5e-04e4-445f-a8b9-4d3e57fa1fa0"
+}

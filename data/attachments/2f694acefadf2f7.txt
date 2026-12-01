@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marco",
+  "lastName": "Weiss",
+  "phone": "0513874844",
+  "email": "@example.com",
+  "address": "01360 Melissa Meadows, New Kara, TN 10915",
+  "description": "Level attack base.",
+  "id": "8fc4accb-9b65-4a6b-912c-ea7d11bfc50d"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:57",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

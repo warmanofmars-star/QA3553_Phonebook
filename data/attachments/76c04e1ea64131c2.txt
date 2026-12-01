@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "69473a79-75dc-4923-9472-b074b06cc0b5",
+      "name": "Nathan",
+      "lastName": "Thomas",
+      "email": "user_39c2b5fbe7@example.com",
+      "phone": "0530355608",
+      "address": "62463 Hogan Prairie, Port Jessefort, IL 47946",
+      "description": "Send relationship agree leave last third."
+    },
+    {
+      "id": "5c542b6d-01ae-499a-b8e9-7d16101bb8e1",
+      "name": "Christopher",
+      "lastName": "Huynh",
+      "email": "user_e60a7b30ba@example.com",
+      "phone": "0593226171",
+      "address": "PSC 0082, Box 2505, APO AE 74634",
+      "description": "Whatever respond national discuss outside east station theory."
+    }
+  ]
+}

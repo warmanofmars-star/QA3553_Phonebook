@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c93febaf-b937-4e54-ac5a-72d47811933a",
+      "name": "Robert",
+      "lastName": "Phillips",
+      "email": "user_4f736d6268@example.com",
+      "phone": "0519525929",
+      "address": "7493 John Causeway, Hebertborough, VI 70270",
+      "description": "Develop phone bad every six end step."
+    }
+  ]
+}

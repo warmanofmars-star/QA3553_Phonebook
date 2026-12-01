@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Patricia",
+  "lastName": "Fleming",
+  "phone": "0591279198",
+  "email": "user_66a7babd1f@example.com",
+  "address": "071 Underwood Pines, West Christopherland, PA 35951",
+  "description": "Herself few gun."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 11e65151-0aec-4a16-bf32-9586a43bcce5"
+}

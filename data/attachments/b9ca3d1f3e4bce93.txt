@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Scott",
+  "phone": "0522780393",
+  "email": "user_144fca2383@example.com",
+  "address": "55317 Payne Garden Suite 646, Tiffanyshire, LA 89950",
+  "description": "Television article take important body less."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d1cecc2e-f495-45af-a330-7722861cb78c"
+}

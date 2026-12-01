@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (134 ms)
+
+--- Тело запроса ---
+{
+  "name": "Janice",
+  "lastName": "B",
+  "phone": "0525159093",
+  "email": "user_58462a9380@example.com",
+  "address": "8330 Craig Forge, West Adriana, DC 78281",
+  "description": "Kitchen green color.",
+  "id": "a9568d5d-2a35-410f-970d-42fa5eb7ad98"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e736dea3-1235-474c-8302-c98330d63c68",
+      "name": "Brandon",
+      "lastName": "Warren",
+      "email": "user_11973d5d1b@example.com",
+      "phone": "0513459044",
+      "address": "Unit 3384 Box 2331, DPO AA 03485",
+      "description": "Material us site fund wife prevent."
+    }
+  ]
+}

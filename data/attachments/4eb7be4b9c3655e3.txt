@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathleen",
+  "lastName": "Davis",
+  "phone": "0537122614",
+  "email": "user_924ecec543@example.com",
+  "address": "USNS Hansen, FPO AE 31678",
+  "description": "Hand happy investment."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ffe66f22-9a24-4eee-ac59-f5260119abbb"
+}

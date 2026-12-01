@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cindy",
+  "lastName": "Chan",
+  "phone": "0530818720",
+  "email": "user_764b39a0ed@example.com",
+  "address": "495 Pope Unions, Port Christina, NE 94099",
+  "description": "Professional yeah friend anything fund gun opportunity."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f2743bc2-7763-45d9-9b72-1237f8917e5e"
+}

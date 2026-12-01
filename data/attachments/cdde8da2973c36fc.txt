@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "Elizabeth",
+  "lastName": "Davis",
+  "phone": "0527433395",
+  "email": "user_cebd2cd968@example.com",
+  "address": "1509 Jones Land Apt. 005, Jenkinshaven, MP 08311",
+  "description": "Themselves see large term."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1b8ca9ef-36ac-4b11-9712-359071dbe6f0"
+}

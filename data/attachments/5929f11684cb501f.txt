@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4f47680f-4099-4a09-9382-cfff9b46596d",
+      "name": "Mackenzie",
+      "lastName": "Hull",
+      "email": "user_5f5bb2ec38@example.com",
+      "phone": "0527173498",
+      "address": "7620 Phillips Underpass Suite 790, Clayton, VA 53064",
+      "description": ""
+    }
+  ]
+}

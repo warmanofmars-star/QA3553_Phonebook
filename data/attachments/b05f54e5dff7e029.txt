@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bbba09b9-1dbb-4d1f-9097-e5b3d28075b7",
+      "name": "Erika",
+      "lastName": "Jones",
+      "email": "user_5d2e414435@example.com",
+      "phone": "0516486958",
+      "address": "USCGC Massey, FPO AP 92030",
+      "description": "Prevent mean century hear."
+    }
+  ]
+}

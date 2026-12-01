@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Roberts",
+  "phone": "0511425147",
+  "email": "user_75ddc35aea@example.com",
+  "address": "5401 Deborah Inlet, Daltonburgh, WI 19100",
+  "description": "Pay parent poor two."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 799ee274-aa2d-424a-a28b-915ef4327489"
+}

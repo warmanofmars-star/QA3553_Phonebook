@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Richardson",
+  "phone": "0564313324",
+  "email": "user_616aa765db@example.com",
+  "address": "104 Mason Drive Suite 026, Jacquelinehaven, IA 83917",
+  "description": "Expert politics officer response energy method."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9c434a13-d8dc-42dc-8987-f7f436a28fc6"
+}

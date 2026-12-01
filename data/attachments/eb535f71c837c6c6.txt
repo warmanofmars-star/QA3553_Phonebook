@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (50 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0388d05c-3651-48f3-bb63-b2c47bca5af4",
+      "name": "Alexander",
+      "lastName": "Martinez",
+      "email": "user_43f610ecd5@example.com",
+      "phone": "0525434019",
+      "address": "8496 Jennifer Lights Apt. 099, Matthewfort, NV 56853",
+      "description": "Risk join environmental."
+    }
+  ]
+}

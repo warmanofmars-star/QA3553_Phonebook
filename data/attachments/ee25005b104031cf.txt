@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "29e0cf06-5ff7-4e01-a5cc-67bf3c7a6893",
+      "name": "Wanda",
+      "lastName": "Mcgee",
+      "email": "user_7a7d2f3b8a@example.com",
+      "phone": "0563088361",
+      "address": "25507 Anna Island, West Kimstad, GA 57519",
+      "description": "Hard concern onto evening right peace."
+    }
+  ]
+}

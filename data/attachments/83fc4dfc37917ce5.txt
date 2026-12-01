@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c1ce4fc8-0db6-4944-b187-ee81baaad3fb",
+      "name": "Melinda",
+      "lastName": "Reid",
+      "email": "user_908b93c1c1@example.com",
+      "phone": "0526036594",
+      "address": "990 Carla Valleys, Walkerchester, MI 20508",
+      "description": "Beyond particular say speak still market same."
+    }
+  ]
+}

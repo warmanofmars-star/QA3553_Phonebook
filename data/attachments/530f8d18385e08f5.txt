@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "John",
+  "lastName": "Strong",
+  "phone": "0532848225",
+  "email": "user_3dd83fcbfe@example.com",
+  "address": "PSC 2675, Box 9361, APO AE 77041",
+  "description": "Control black guy forget blood."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fbacbf31-b5b4-49c5-9799-a89f9174f18b"
+}

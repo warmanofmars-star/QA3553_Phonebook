@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kevin",
+  "lastName": "Hicks",
+  "phone": "0558663850",
+  "email": "user_87b6523a71@example.com",
+  "address": "00292 Carlos Spurs Suite 113, Wilsontown, MS 73404",
+  "description": "Our explain son green week generation safe."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e6cae333-e50e-4fcb-83f1-9ac68e55a2b5"
+}

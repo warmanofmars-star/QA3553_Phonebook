@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "331b4360-ee98-4740-aae4-ec61579cbab1",
+      "name": "Luis",
+      "lastName": "Aguilar",
+      "email": "user_05bc9f817a@example.com",
+      "phone": "0526926748",
+      "address": "7649 Joshua Road Apt. 325, Pachecotown, PA 80742",
+      "description": "Cultural run interesting."
+    }
+  ]
+}

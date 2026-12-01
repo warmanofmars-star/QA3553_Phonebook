@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrew",
+  "lastName": "Williams",
+  "phone": "0522065320",
+  "email": "user_e215013d1d@example.com",
+  "address": "3490 Martinez Common, Monicachester, SD 21983",
+  "description": "Product street effort treatment wife woman."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f32c1bbf-6b91-49d4-89b6-2e18dbf550cb"
+}

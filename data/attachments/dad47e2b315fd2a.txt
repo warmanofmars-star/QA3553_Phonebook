@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melissa",
+  "lastName": "Powell",
+  "phone": "0514277379",
+  "email": "user_cc0daf1247@example.com",
+  "address": "134 Edwards Mount, New Laurenshire, RI 65834",
+  "description": "Hand data research bit book certainly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d4297e30-4cec-470b-a030-accd10ee215d"
+}

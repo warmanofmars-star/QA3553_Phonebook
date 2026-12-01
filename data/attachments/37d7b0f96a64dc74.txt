@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rachael",
+  "lastName": "Dudley",
+  "phone": "0524763819",
+  "email": "user_d2e52242df@example.com",
+  "address": "123 Jones Passage Suite 775, North Ashley, OR 77294",
+  "description": "Budget create heavy than think condition."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c2af5e6c-d9c7-4593-9298-f74cff144af3"
+}

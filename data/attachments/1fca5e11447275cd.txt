@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "Phillips",
+  "phone": "0519525929",
+  "email": "user_4f736d6268@example.com",
+  "address": "7493 John Causeway, Hebertborough, VI 70270",
+  "description": "Develop phone bad every six end step."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c93febaf-b937-4e54-ac5a-72d47811933a"
+}

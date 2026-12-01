@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Deborah",
+  "lastName": "Gonzalez",
+  "phone": "0589198019",
+  "email": "user_1edc0964da@example.com",
+  "address": "8101 Stephanie Ramp Apt. 744, Lake Andrew, WI 70183",
+  "description": "Into size herself product meet."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3b585109-69d2-469d-9d6e-e74eaec2024a"
+}

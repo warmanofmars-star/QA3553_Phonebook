@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (103 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b6570b50-8c12-4690-9421-05bb0d3bc9ec",
+      "name": "Laura",
+      "lastName": "Cummings",
+      "email": "user_b3d72ec7c6@example.com",
+      "phone": "0526727847",
+      "address": "5927 Jackson Green, Janiceville, MH 50396",
+      "description": "Family statement its forward boy today management wear."
+    }
+  ]
+}

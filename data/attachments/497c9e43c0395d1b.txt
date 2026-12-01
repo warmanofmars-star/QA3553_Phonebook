@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "62080471-7e7f-43fb-a9a6-3b1e77971202",
+      "name": "Danielle",
+      "lastName": "Wells",
+      "email": "user_b23252b5d7@example.com",
+      "phone": "0579536772",
+      "address": "3372 Campos Mountains, Lake Dylan, WV 58489",
+      "description": "Others Republican write rather training."
+    }
+  ]
+}

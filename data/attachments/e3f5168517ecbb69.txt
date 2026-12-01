@@ -1,0 +1,13 @@
+16:44:30 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (365 ms)
+16:44:30 [INFO   ] API: Токен добавлен в заголовки сессии
+16:44:30 [INFO   ] API: POST /v1/contacts -> 200 (94 ms)
+16:44:30 [INFO   ] API: GET /v1/contacts -> 200 (93 ms)
+16:44:30 [INFO   ] PW: Переход по ссылке: https://telranedu.pages.dev/login
+16:44:30 [INFO   ] PW: Ввод данных в поле формы...
+16:44:30 [INFO   ] PW: Ввод данных в поле формы...
+16:44:30 [INFO   ] PW: Клик по элементу: 'Login'
+16:44:30 [INFO   ] STEP: Дождаться перехода на страницу контактов
+16:44:30 [INFO   ] STEP: Открыть карточку контакта 0574768620
+16:44:31 [INFO   ] STEP: Нажать Remove в карточке контакта
+16:44:36 [INFO   ] API: GET /v1/contacts -> 200 (94 ms)
+16:44:36 [INFO   ] API: DELETE /v1/contacts/74945ea8-053d-4534-96a4-12408c1e6026 -> 200 (96 ms)

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (56 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "21ce3f98-1fa9-425c-a334-718aaabb8032",
+      "name": "Richard",
+      "lastName": "Hill",
+      "email": "user_76bcc15de0@example.com",
+      "phone": "0514180395",
+      "address": "47131 Ashley Rest Apt. 748, Richardview, MH 27211",
+      "description": "Why tough leader alone attack prepare."
+    }
+  ]
+}

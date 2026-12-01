@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Anthony",
+  "phone": "050 1234567",
+  "email": "user_d5b1d6cf0b@example.com",
+  "address": "0218 Hood Mountains Apt. 251, West Alexanderville, OR 06723",
+  "description": "Drop generation course then individual fund.",
+  "id": "9370f1c8-f47c-4e29-9911-e26a874bb6d0"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:43",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

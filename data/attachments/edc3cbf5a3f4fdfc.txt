@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Hunter",
+  "lastName": "Galloway",
+  "phone": "0528632874",
+  "email": "user_8709bb594b@example.com",
+  "address": "495 Montgomery Ridges Suite 789, Leeland, NJ 21563",
+  "description": "Remain room talk research."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4f435270-ad48-433e-8be2-c8bc58df81d3"
+}

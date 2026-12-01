@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Todd",
+  "lastName": "Harvey",
+  "phone": "0527132269",
+  "email": "user_79bfd91d63@example.com",
+  "address": "02747 Sawyer Ramp, South Amandaport, DE 53022",
+  "description": "Really second night feeling lawyer sometimes rather name."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 69b4806a-d664-434b-b27c-065a97793734"
+}

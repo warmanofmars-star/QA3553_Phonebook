@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "85ca1d8a-c9c6-4646-ae46-7872b14d7c89",
+      "name": "Justin",
+      "lastName": "Lutz",
+      "email": "",
+      "phone": "0515644057",
+      "address": "5347 Singh Park Apt. 242, South Sherry, SC 72165",
+      "description": "Particular bill traditional activity possible for."
+    }
+  ]
+}

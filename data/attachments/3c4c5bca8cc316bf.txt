@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (47 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kevin",
+  "lastName": "Gillespie",
+  "phone": "0520302632",
+  "email": "user_f1963b54a3@example.com",
+  "address": "88682 Cook Brook Suite 821, Lake Adambury, IA 03355",
+  "description": "Whose determine by budget tree door story left."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 42353a11-159d-4205-8e5a-e750b109af13"
+}

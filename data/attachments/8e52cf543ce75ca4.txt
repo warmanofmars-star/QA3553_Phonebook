@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "799ee274-aa2d-424a-a28b-915ef4327489",
+      "name": "Jennifer",
+      "lastName": "Roberts",
+      "email": "user_75ddc35aea@example.com",
+      "phone": "0511425147",
+      "address": "5401 Deborah Inlet, Daltonburgh, WI 19100",
+      "description": "Pay parent poor two."
+    }
+  ]
+}

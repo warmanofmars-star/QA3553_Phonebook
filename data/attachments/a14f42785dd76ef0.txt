@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mary",
+  "lastName": "Burns",
+  "phone": "0500786378279488",
+  "email": "user_0fa8eaeeb9@example.com",
+  "address": "082 Price Plain Apt. 461, West Rachel, HI 82256",
+  "description": "Role camera sport weight.",
+  "id": "54ac531d-aef2-4314-a638-278280546e14"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:40",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

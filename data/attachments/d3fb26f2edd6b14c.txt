@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "233560b5-156f-47d2-b7fc-789c97710608",
+      "name": "Vicki",
+      "lastName": "Reese",
+      "email": "user_6badb7725a@example.com",
+      "phone": "0592765445",
+      "address": "05918 Robertson Curve, Johnsonchester, ID 53817",
+      "description": "Something alone property involve movement."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8bd7270e-e470-4e26-81fc-5c88d29bf3cd",
+      "name": "Claudia",
+      "lastName": "Gross",
+      "email": "user_8d115da4f5@example.com",
+      "phone": "0521112672",
+      "address": "42160 Yolanda Rapids, Esteston, CT 86028",
+      "description": "Term war control wear."
+    }
+  ]
+}

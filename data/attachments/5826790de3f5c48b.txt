@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathryn",
+  "lastName": "Carter",
+  "phone": "0530412157",
+  "email": "user_bcbc36869a@example.com",
+  "address": "67503 Wall Fords Suite 382, Torresland, VI 19050",
+  "description": "Wrong next hit Democrat fire."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3d50de10-12b0-4431-b418-48aaafe455b9"
+}

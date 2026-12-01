@@ -1,0 +1,17 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (133 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ross",
+  "lastName": "Wells",
+  "phone": "0527956923",
+  "address": "USNV Wu, FPO AA 46036",
+  "description": "Happy pick president international minute.",
+  "id": "ef554350-b0fe-4447-ba0e-f1b017a17823"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

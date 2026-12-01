@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kathy",
+  "lastName": "Mcgee",
+  "phone": "0563088361",
+  "email": "user_7a7d2f3b8a@example.com",
+  "address": "25507 Anna Island, West Kimstad, GA 57519",
+  "description": "Hard concern onto evening right peace."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 29e0cf06-5ff7-4e01-a5cc-67bf3c7a6893"
+}

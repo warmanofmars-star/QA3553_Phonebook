@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Ramos",
+  "phone": "0559316461",
+  "email": "user_e2a9a651b7@example.com",
+  "address": "645 Stephanie Avenue, South Curtisside, NE 86657",
+  "description": "Reduce opportunity modern involve."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c3b3b68b-c926-46d4-96c9-211f38b58637"
+}

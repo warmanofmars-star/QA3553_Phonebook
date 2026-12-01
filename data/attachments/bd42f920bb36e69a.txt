@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "11e6aea1-631d-461d-8fa4-bfb764deddd4",
+      "name": "Carlos",
+      "lastName": "Melton",
+      "email": "user_290ec07839@example.com",
+      "phone": "0529351555",
+      "address": "1323 Gina Loaf, New Jenniferview, TN 00808",
+      "description": "Join long no but service take natural."
+    }
+  ]
+}

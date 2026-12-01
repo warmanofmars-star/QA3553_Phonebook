@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "William",
+  "lastName": "Rivas",
+  "phone": "0524565620",
+  "email": "@example.com",
+  "address": "0032 Lisa Squares Apt. 074, South Carolyn, MP 91350",
+  "description": "Brother night agency when send recently whom."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:33",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jamie",
+  "lastName": "Sawyer",
+  "phone": "0525451087",
+  "email": "user_37e6473e96@example.com",
+  "address": "939 Vincent Mews Suite 891, New Emily, OH 62474",
+  "description": "Blue cold step clearly paper somebody society."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 48b05818-30a5-47e1-88a0-d483063132eb"
+}

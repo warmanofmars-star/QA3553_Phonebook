@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+{
+  "name": "Samantha",
+  "lastName": "Gregory",
+  "phone": "0516523657",
+  "email": "user_9979e73058@example.com",
+  "address": "USNV Ruiz, FPO AP 35739",
+  "description": "Modern tough small spring."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1008cf98-795c-4a90-8b60-df50390fc360"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (53 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c7d4c376-b456-494b-883d-2fd430f9799d",
+      "name": "Jason",
+      "lastName": "Morales",
+      "email": "user_2a51a22a8a@example.com",
+      "phone": "0528643154",
+      "address": "0432 Madison Fields, Aaronchester, NM 65720",
+      "description": "Attack wind policy it."
+    }
+  ]
+}

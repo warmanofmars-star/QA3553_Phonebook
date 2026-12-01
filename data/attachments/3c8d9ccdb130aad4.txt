@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cd0434fc-fb35-49b8-b266-5669f08eb4bb",
+      "name": "Michael",
+      "lastName": "Young",
+      "email": "user_772ff46812@example.com",
+      "phone": "0568056203",
+      "address": "6580 Shelby Fords Apt. 897, Thompsonview, MP 19940",
+      "description": "Congress office central price thank."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (129 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melanie",
+  "lastName": "Mueller",
+  "phone": "0518443107",
+  "email": "user_db920453d2@example.com",
+  "address": "C",
+  "description": "Sister past throw region travel few.",
+  "id": "b71a7270-9eb9-4e88-af6e-7cc25114b9f8"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

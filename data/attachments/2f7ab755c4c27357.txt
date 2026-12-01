@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "51ed7095-d2f1-463d-bcc0-9c00b6233072",
+      "name": "Laura",
+      "lastName": "Hill",
+      "email": "user_5b7fc67048@example.com",
+      "phone": "0526362854",
+      "address": "PSC 9745, Box 1798, APO AP 68624",
+      "description": "Institution improve sport leave term defense."
+    }
+  ]
+}

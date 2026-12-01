@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "73cb4145-3296-4e19-9f1a-22e997414800",
+      "name": "Samuel",
+      "lastName": "Moran",
+      "email": "user_ee21325715@example.com",
+      "phone": "0532888356",
+      "address": "73493 Castillo Oval Apt. 445, Adkinsland, ND 33038",
+      "description": "Admit without no recent air so around."
+    }
+  ]
+}

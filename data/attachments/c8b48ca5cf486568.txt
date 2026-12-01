@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Smith",
+  "phone": "0523232154",
+  "email": "user_c285171d67@example.com",
+  "address": "452 Simpson Road, New Kevinborough, PA 94523",
+  "description": "Friend work low."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c7b08396-565c-45d0-8601-ad3443d6ec08"
+}

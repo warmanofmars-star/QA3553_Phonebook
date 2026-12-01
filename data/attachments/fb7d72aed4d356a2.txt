@@ -1,0 +1,22 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ellen",
+  "lastName": "Padilla",
+  "phone": "0523874401",
+  "email": "user_8fc133c488@example.com",
+  "address": "2766 Hernandez Plaza Suite 613, Dicksonstad, KY 63598",
+  "description": "Write exactly military public be.",
+  "id": "55689fa3-394f-4d3c-9a64-3195b3853b29"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:44:11",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: 55689fa3-394f-4d3c-9a64-3195b3853b29 not found in your contacts!",
+  "path": "/v1/contacts"
+}

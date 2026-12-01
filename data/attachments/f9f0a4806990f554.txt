@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f2743bc2-7763-45d9-9b72-1237f8917e5e",
+      "name": "Cindy",
+      "lastName": "Chan",
+      "email": "user_764b39a0ed@example.com",
+      "phone": "0530818720",
+      "address": "495 Pope Unions, Port Christina, NE 94099",
+      "description": "Professional yeah friend anything fund gun opportunity."
+    }
+  ]
+}

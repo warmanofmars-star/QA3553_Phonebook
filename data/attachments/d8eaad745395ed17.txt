@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+{
+  "name": "Patricia",
+  "lastName": "Day",
+  "phone": "0520202482",
+  "email": "user_9053c7d732@example.com",
+  "address": "986 Davis Estates, Barronview, MP 21768",
+  "description": "Travel brother great nothing term along."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5f6f66f7-7d0a-4abf-a9f6-0b751ff1a106"
+}

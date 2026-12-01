@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3d50de10-12b0-4431-b418-48aaafe455b9",
+      "name": "Kathryn",
+      "lastName": "Carter",
+      "email": "user_bcbc36869a@example.com",
+      "phone": "0530412157",
+      "address": "67503 Wall Fords Suite 382, Torresland, VI 19050",
+      "description": "Wrong next hit Democrat fire."
+    }
+  ]
+}

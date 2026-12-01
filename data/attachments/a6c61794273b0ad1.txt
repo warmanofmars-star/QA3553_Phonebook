@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (52 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "874fb1b8-62f2-414b-84aa-66449232f6e9",
+      "name": "Michael",
+      "lastName": "Larsen",
+      "email": "user_bb690e7113@example.com",
+      "phone": "0522348648",
+      "address": "338 Martinez Path Apt. 367, Lake Stephen, IL 43062",
+      "description": "Traditional design after drop also their."
+    },
+    {
+      "id": "285f02e8-7a58-47a3-9f35-4b2d4566baf6",
+      "name": "Diane",
+      "lastName": "Johnson",
+      "email": "user_4449fb0242@example.com",
+      "phone": "0512966775",
+      "address": "7536 Rachel Causeway Suite 532, South Matthew, OR 46968",
+      "description": "Public instead radio list hand practice in."
+    },
+    {
+      "id": "2256c446-3c15-44ee-b88c-a4ccfc291a3d",
+      "name": "Katherine",
+      "lastName": "Ramos",
+      "email": "user_267cdd06d5@example.com",
+      "phone": "0526366512",
+      "address": "19176 Carter Motorway Suite 750, New Peterfort, IA 81902",
+      "description": "Example almost person easy."
+    }
+  ]
+}

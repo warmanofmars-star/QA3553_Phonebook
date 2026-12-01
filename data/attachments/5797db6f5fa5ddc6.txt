@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (56 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Newman",
+  "phone": "052073268",
+  "email": "user_5934e0607d@example.com",
+  "address": "PSC 6706, Box 9651, APO AA 64982",
+  "description": "Hold stay later third financial cut memory."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:27",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

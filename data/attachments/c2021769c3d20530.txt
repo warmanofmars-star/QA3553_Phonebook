@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "George",
+  "lastName": "Johnson",
+  "phone": "0513219272",
+  "email": "user_3206025eb6@example.com",
+  "address": "573 Ethan Estate, West Levi, UT 69830",
+  "description": "Western make air window then they PM."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: df17a631-e354-4d0f-bd14-f42552b1d2e3"
+}

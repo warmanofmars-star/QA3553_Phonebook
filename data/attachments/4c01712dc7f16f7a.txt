@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (56 ms)
+
+--- Тело запроса ---
+{
+  "name": "Maureen",
+  "lastName": "Powell",
+  "phone": "05012abcde",
+  "email": "user_5bd269ca15@example.com",
+  "address": "20167 Arnold Fields Suite 142, Lake Jay, IA 37402",
+  "description": "Play mission student bring plant determine."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:30",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Francisco",
+  "lastName": "Dominguez",
+  "phone": "0520752199",
+  "email": "user_855196e11b@example.com",
+  "address": "PSC 5302, Box 4302, APO AP 18049",
+  "description": "Success member section television."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9b9daedb-ce81-40ac-9ad7-8a41cf5b0c5b"
+}

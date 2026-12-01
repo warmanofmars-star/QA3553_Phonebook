@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Thomas",
+  "phone": "0533100595",
+  "email": "user_c5111efbcd@example.com",
+  "address": "88465 Michael Mount, Wrightshire, KS 59262",
+  "description": "Tv paper instead form coach rate your various."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ef25283a-c273-4032-81ad-ad19c78ff013"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sara",
+  "lastName": "Wilson",
+  "phone": "0519725726",
+  "email": "user_75aba3d8ba@example.com",
+  "address": "38354 Dylan Islands Apt. 711, Lake Nathanhaven, MI 38978",
+  "description": "Far arm physical fly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d8968899-e5d6-48cf-b36f-a1148de6134c"
+}

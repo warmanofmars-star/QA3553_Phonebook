@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ffe66f22-9a24-4eee-ac59-f5260119abbb",
+      "name": "Kathleen",
+      "lastName": "Davis",
+      "email": "user_924ecec543@example.com",
+      "phone": "0537122614",
+      "address": "USNS Hansen, FPO AE 31678",
+      "description": "Hand happy investment."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Krista",
+  "lastName": "Gonzales",
+  "phone": "0527101867",
+  "email": "user_4859b14d40@example.com",
+  "address": "46110 Kerr Springs Suite 658, East Edward, TN 74958",
+  "description": "Answer season claim who game."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 55689fa3-394f-4d3c-9a64-3195b3853b29"
+}

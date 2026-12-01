@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "233560b5-156f-47d2-b7fc-789c97710608",
+      "name": "Vicki",
+      "lastName": "Reese",
+      "email": "user_6badb7725a@example.com",
+      "phone": "0592765445",
+      "address": "05918 Robertson Curve, Johnsonchester, ID 53817",
+      "description": "Something alone property involve movement."
+    },
+    {
+      "id": "134b121d-fe14-4ac0-98c8-766f7c50cfca",
+      "name": "Margaret",
+      "lastName": "Moore",
+      "email": "user_2e78173ba4@example.com",
+      "phone": "0592765445",
+      "address": "027 Smith Light, Justinfort, WV 27089",
+      "description": "Experience sometimes daughter size idea."
+    }
+  ]
+}

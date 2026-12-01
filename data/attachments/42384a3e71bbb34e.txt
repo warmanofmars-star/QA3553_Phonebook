@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Lewis",
+  "phone": "0531309144",
+  "email": "user_33810d090d@example.com",
+  "address": "Unit 0188 Box 8405, DPO AA 09238",
+  "description": "Ago lawyer when."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 24ea887f-7f4f-4c3c-aadf-c2c0315c7e98"
+}

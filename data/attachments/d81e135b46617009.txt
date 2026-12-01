@@ -1,0 +1,22 @@
+16:46:02 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+16:46:03 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+16:46:05 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (305 ms)
+16:46:05 [INFO   ] API: Токен добавлен в заголовки сессии
+16:46:05 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+16:46:06 [INFO   ] STEP: Войти как user_3f9e21e6db@example.com
+16:46:08 [INFO   ] API: POST /v1/contacts -> 200 (62 ms)
+16:46:08 [INFO   ] API: GET /v1/contacts -> 200 (56 ms)
+16:46:08 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+16:46:08 [INFO   ] STEP: Открыть карточку контакта 0526199239
+16:46:09 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+16:46:09 [INFO   ] STEP: Изменить поля формы редактирования
+16:46:09 [INFO   ] STEP: Изменить поле name на 'Brandon'
+16:46:09 [INFO   ] STEP: Изменить поле last_name на 'Lewis'
+16:46:09 [INFO   ] STEP: Изменить поле phone на '0527948643'
+16:46:09 [INFO   ] STEP: Изменить поле email на 'user_98ff7412f8@example.com'
+16:46:10 [INFO   ] STEP: Изменить поле address на '32423 Brown Court Suite 107, Jenningsfurt, KY 57170'
+16:46:10 [INFO   ] STEP: Изменить поле description на 'Drop common assume mission.'
+16:46:15 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Drop common assume mission.', фактически '[object Undefined]'
+16:46:15 [INFO   ] API: GET /v1/contacts -> 200 (54 ms)
+16:46:15 [INFO   ] API: DELETE /v1/contacts/80b30348-9968-4fe3-b48b-d25c39c091e5 -> 200 (57 ms)
+16:46:18 [INFO   ] DRIVER: Видео 4bf8d59c-7bb0-4d9b-8c2b-a9f04c039023.mp4 прикреплено к отчёту

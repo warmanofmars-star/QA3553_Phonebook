@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (46 ms)
+
+--- Тело запроса ---
+{
+  "name": "Donna",
+  "lastName": "Richardson",
+  "phone": "0520372479",
+  "email": "user_fbc91babc0@example.com",
+  "address": "118 David Views, Port Alvin, MT 87133",
+  "description": "Attack role resource hand popular."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b18f8a9b-2626-4318-b33e-0a3e954e8d5c"
+}

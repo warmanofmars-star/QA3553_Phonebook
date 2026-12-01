@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "660f9280-8e20-4a0f-b8fb-f05046aacdae",
+      "name": "Sarah",
+      "lastName": "Casey",
+      "email": "user_6dfed72b9b@example.com",
+      "phone": "0527081719",
+      "address": "774 Ethan Island, Brendaborough, PW 56772",
+      "description": "Building approach Republican ask special study."
+    },
+    {
+      "id": "5a42930b-9b68-4989-ac7b-49cd8b206f56",
+      "name": "Sarah",
+      "lastName": "Casey",
+      "email": "user_6dfed72b9b@example.com",
+      "phone": "0527081719",
+      "address": "774 Ethan Island, Brendaborough, PW 56772",
+      "description": "Building approach Republican ask special study."
+    }
+  ]
+}

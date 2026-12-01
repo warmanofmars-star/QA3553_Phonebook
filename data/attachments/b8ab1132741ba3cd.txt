@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ae1d62e9-682a-407c-bff3-f9811a4ad7ea",
+      "name": "Miguel",
+      "lastName": "Joyce",
+      "email": "user_0d7e6c3014@example.com",
+      "phone": "0526668317",
+      "address": "40217 Monroe Glens, Kevinton, OR 66714",
+      "description": "Discussion person office film plant act question."
+    }
+  ]
+}

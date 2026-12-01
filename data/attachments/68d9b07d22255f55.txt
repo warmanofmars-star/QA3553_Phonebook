@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Janice",
+  "lastName": "Watts",
+  "phone": "0521363805",
+  "email": "user_b55eb4720a@example.com",
+  "address": "514 Braun Groves, Cochranmouth, WY 85820",
+  "description": "Probably any make voice home peace understand."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ae2c5e4a-a903-495a-99a8-ec4031d5d2eb"
+}

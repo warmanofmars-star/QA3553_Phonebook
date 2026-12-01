@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (45 ms)
+
+--- Тело запроса ---
+{
+  "name": "Monica",
+  "lastName": "Johnson",
+  "phone": "0525163837",
+  "email": "user_6e9c18a642@example.com",
+  "address": "USNS Webster, FPO AE 19707",
+  "description": "According sing quality ago billion."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5b3d5a24-cf52-4aab-b4c1-75347594c123"
+}

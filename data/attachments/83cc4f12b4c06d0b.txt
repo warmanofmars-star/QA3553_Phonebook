@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": null,
+  "lastName": "Herring",
+  "phone": "0514742844",
+  "email": "user_c7a2365885@example.com",
+  "address": "1620 Allen Wall Suite 961, Carrollport, ME 75299",
+  "description": "Floor everybody land ready benefit woman kitchen.",
+  "id": "d84dfb08-9247-4fa1-b7bd-ea44318a7b5a"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T16:43:45",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1b9feabd-5305-44dd-b080-cc121ac5c9fa",
+      "name": "Andre",
+      "lastName": "Armstrong",
+      "email": "user_4fbc405c43@example.com",
+      "phone": "0532208339",
+      "address": "2952 Henry Forges, Lake Bethany, WV 50023",
+      "description": "Pay return run eat fill."
+    }
+  ]
+}

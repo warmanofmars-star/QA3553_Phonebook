@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (133 ms)
+
+--- Тело запроса ---
+{
+  "name": "Molly",
+  "lastName": "Morgan",
+  "phone": "0527919156",
+  "email": "user_6fc024b5e5@example.com",
+  "address": "434 John Extension Apt. 375, Jasonside, WA 44726",
+  "description": "Around note those bank continue.",
+  "id": "a9562f6b-7d97-4ca0-af59-179bfa036b51"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

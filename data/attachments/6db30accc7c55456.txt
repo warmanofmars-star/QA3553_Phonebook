@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marco",
+  "lastName": "Weiss",
+  "phone": "0513874844",
+  "email": "user_96d6e0f519@example.com",
+  "address": "01360 Melissa Meadows, New Kara, TN 10915",
+  "description": "Level attack base."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8fc4accb-9b65-4a6b-912c-ea7d11bfc50d"
+}

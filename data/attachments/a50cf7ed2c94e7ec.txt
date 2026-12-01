@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "88a17fce-9f46-46f0-a731-bb592de9ea2b",
+      "name": "Timothy",
+      "lastName": "Brown",
+      "email": "user_3bc9aebea3@example.com",
+      "phone": "0523644626",
+      "address": "2174 John Greens Apt. 520, New Markton, FL 33406",
+      "description": "Tonight allow article building here raise."
+    }
+  ]
+}

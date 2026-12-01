@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Annette",
+  "lastName": "Herring",
+  "phone": "0514742844",
+  "email": "user_c7a2365885@example.com",
+  "address": "1620 Allen Wall Suite 961, Carrollport, ME 75299",
+  "description": "Floor everybody land ready benefit woman kitchen."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d84dfb08-9247-4fa1-b7bd-ea44318a7b5a"
+}

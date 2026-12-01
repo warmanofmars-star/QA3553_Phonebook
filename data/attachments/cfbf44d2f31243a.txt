@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1072a8e9-7043-4bef-b515-f7a03f083495",
+      "name": "Robert",
+      "lastName": "Daniels",
+      "email": "user_20df381b0f@example.com",
+      "phone": "0591145480",
+      "address": "391 Sean Trail Apt. 680, East Jay, MT 42867",
+      "description": "Performance pull break garden."
+    }
+  ]
+}

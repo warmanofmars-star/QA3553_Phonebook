@@ -1,0 +1,18 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gabrielle",
+  "lastName": "Duffy",
+  "phone": "0525538922",
+  "email": "user_ffbef07246@example.com",
+  "address": "USCGC Woods, FPO AP 19470",
+  "description": "Security every point difference list detail remain.",
+  "id": "3d50de10-12b0-4431-b418-48aaafe455b9"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5773575a-d354-4aa3-82ce-15d36b6c4a24"
+}

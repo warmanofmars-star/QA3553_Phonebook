@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4d5c641e-9b58-4e3a-a78b-fea36ca5d9c2",
+      "name": "Erika",
+      "lastName": "Graves",
+      "email": "user_ab1270e9cf@example.com",
+      "phone": null,
+      "address": "9123 Weaver Forks Apt. 279, Richardfort, IN 04126",
+      "description": "Before quickly something sort same organization level main."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mary",
+  "lastName": "Burns",
+  "phone": "0524729430",
+  "email": "user_0fa8eaeeb9@example.com",
+  "address": "082 Price Plain Apt. 461, West Rachel, HI 82256",
+  "description": "Role camera sport weight."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 54ac531d-aef2-4314-a638-278280546e14"
+}

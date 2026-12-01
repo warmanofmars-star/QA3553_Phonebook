@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (132 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Hill",
+  "phone": "0592636904",
+  "email": "user_6c9e9bf1d5@example.com",
+  "address": "4431 Nelson Pines Apt. 976, Davisberg, CO 58802",
+  "description": "Large trade without.",
+  "id": "64b06591-9e2d-49e3-8139-0fc67b825539"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

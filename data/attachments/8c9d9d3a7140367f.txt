@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "dec3ef3f-a385-45a5-bdb1-c03e3fdfdea5",
+      "name": "Phillip",
+      "lastName": "Sanford",
+      "email": "user_240dfbf66a@example.com",
+      "phone": "0512710317",
+      "address": "824 Amy Station Suite 842, Johnsonland, VI 46296",
+      "description": "Individual something sister process very book our idea."
+    }
+  ]
+}

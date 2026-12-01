@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b80c33b3-76ec-4cc1-8a6e-81dba5671bf5",
+      "name": "Tracy",
+      "lastName": "Murray",
+      "email": "user_1a12ded05a@example.com",
+      "phone": "0511841562",
+      "address": "56907 Miller Ridge Suite 016, Lake Amandachester, NJ 82156",
+      "description": "Stay meet join travel."
+    }
+  ]
+}

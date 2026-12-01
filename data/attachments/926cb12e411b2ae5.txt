@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (44 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lindsey",
+  "lastName": "Miller",
+  "phone": "0529479727",
+  "email": "user_2e1fa7946c@example.com",
+  "address": "714 Willis Extensions Suite 048, Rhondafurt, PR 10650",
+  "description": "Common avoid story ground dinner son."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f5351184-6df2-4ca4-b6f2-4ec844b769a8"
+}
