@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b48f7236-d6ae-4406-8a7a-3123efdf6d25",
+      "name": "Casey",
+      "lastName": "Hill",
+      "email": "user_cd9a63fa95@example.com",
+      "phone": "0520386514",
+      "address": "9620 Kevin Flats Suite 152, South Casey, NV 86972",
+      "description": "Society nothing discover entire."
+    }
+  ]
+}

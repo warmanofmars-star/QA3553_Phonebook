@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (80 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "da2a2b43-6cdf-44be-b345-35945ae2c2b5",
+      "name": "Brandon",
+      "lastName": "Sanchez",
+      "email": "user_a0e3ffbc57@example.com",
+      "phone": "0516666213",
+      "address": "6212 John Pass Suite 432, Port Elizabeth, NM 59159",
+      "description": "Deal people first difference environmental father."
+    }
+  ]
+}

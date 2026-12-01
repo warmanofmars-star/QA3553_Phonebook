@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (66 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "78a71376-cb61-4b71-bea4-815177640947",
+      "name": "Daniel",
+      "lastName": "Watson",
+      "email": "user_2a4b0a56f3@example.com",
+      "phone": "0568646781",
+      "address": "Unit 7518 Box 3152, DPO AP 45715",
+      "description": "Factor receive expert training speech."
+    }
+  ]
+}

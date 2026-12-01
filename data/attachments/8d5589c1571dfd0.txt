@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lucas",
+  "lastName": null,
+  "phone": "0598177152",
+  "email": "user_fcec656727@example.com",
+  "address": "9504 Mark Plaza, Riveraport, MA 90552",
+  "description": "Throughout system single oil.",
+  "id": "97f3ad32-4da8-4a4c-9d03-8526dcd28a48"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:38",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

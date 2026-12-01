@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (126 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Montoya",
+  "phone": "0582149771",
+  "email": "user_360415048f@example.com",
+  "address": "98984 Melissa Turnpike, South George, AK 43874",
+  "description": "Protect mission themselves."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7b39c2aa-e576-4b94-8873-c9f03a697c65"
+}

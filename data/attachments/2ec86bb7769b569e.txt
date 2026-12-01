@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (70 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lisa",
+  "lastName": "Morris",
+  "phone": "0510911079",
+  "email": "user_0e66f6b730@example.com",
+  "address": "4465 Daniel Overpass Suite 987, Medinaton, MN 14230",
+  "description": "Minute body reduce concern main."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d8722655-589b-4bac-96fa-feb158cd79d8"
+}

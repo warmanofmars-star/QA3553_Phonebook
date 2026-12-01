@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (122 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chloe",
+  "lastName": "Meyer",
+  "phone": "0520596739",
+  "email": "user_e08eb59992@example.com",
+  "address": "268 Flores Mills, South Melissahaven, FM 74546",
+  "description": "Various reduce dinner old."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 240be861-d841-4b24-be27-9334b9467678"
+}

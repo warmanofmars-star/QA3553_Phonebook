@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a2bec42a-f958-45c8-a2a4-f016e5b914d1",
+      "name": "Julia",
+      "lastName": "Hester",
+      "email": "user_492b85cbd5@example.com",
+      "phone": "0523721334",
+      "address": "5567 Joyce Stream, Josephview, CT 67534",
+      "description": "Worry improve government company."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+{
+  "name": "Anna",
+  "lastName": "Johnson",
+  "phone": "0521020001",
+  "email": "user_d74834b5a5@example.com",
+  "address": "13492 Anderson Bridge Apt. 541, Atkinston, CA 28003",
+  "description": "Light seem head huge role yet."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3e76e559-f260-4a38-905b-ac2d844acc31"
+}

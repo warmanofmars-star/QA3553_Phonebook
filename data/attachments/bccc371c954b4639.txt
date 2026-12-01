@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (122 ms)
+
+--- Тело запроса ---
+{
+  "name": "Toni",
+  "lastName": "Williams",
+  "phone": "0552399662",
+  "email": "user_2b718aa92e@example.com",
+  "address": "PSC 4055, Box 3599, APO AE 22541",
+  "description": "Why pull close improve pass behavior eye."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: acf194ed-57e9-48e8-a0bb-f54e854556e5"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (70 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d5fef334-64e7-4051-974a-cc5594a243a7",
+      "name": "Amanda",
+      "lastName": "Murphy",
+      "email": "user_fa1e80c193@example.com",
+      "phone": "0578109614",
+      "address": "5282 Stacey Union Suite 059, Johnsonmouth, VT 10605",
+      "description": "Bed player series cold theory."
+    },
+    {
+      "id": "cb023f80-bfbb-4cf4-9ec8-0a82bd74b02d",
+      "name": "Jason",
+      "lastName": "West",
+      "email": "user_913582ceb5@example.com",
+      "phone": "0533339788",
+      "address": "7447 Victor Drives Suite 404, North Seth, OK 34146",
+      "description": "Door pattern level anything able."
+    }
+  ]
+}

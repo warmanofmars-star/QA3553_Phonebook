@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Fernandez",
+  "phone": "0534071099",
+  "email": "user_a49cf32c06@example.com",
+  "address": "5451 Jessica Stravenue Apt. 004, New Robert, CT 65339",
+  "description": "Ten yard argue night."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 56161c8a-b2da-408b-817c-0ae97fe7d47b"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (117 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "eefcb761-9e03-40d4-94d9-5d14fc01e462",
+      "name": "Cynthia",
+      "lastName": "Brewer",
+      "email": "user_a1e8aaf4ec@example.com",
+      "phone": "0584703750",
+      "address": "6806 Daniel Parkways Suite 384, New Staceyshire, NY 51819",
+      "description": "Play sound character control story."
+    }
+  ]
+}

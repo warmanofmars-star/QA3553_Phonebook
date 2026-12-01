@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (123 ms)
+
+--- Тело запроса ---
+{
+  "name": "Benjamin",
+  "lastName": "Evans",
+  "phone": "0520773304",
+  "email": "user_697bdc37cb@example.com",
+  "address": "8565 Jose Park, North Aaron, PA 31639",
+  "description": "Degree season up language example state."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 245d4fbc-afb2-43b3-9f11-1ee14802ce10"
+}

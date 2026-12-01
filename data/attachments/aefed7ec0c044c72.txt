@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (69 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0890b2fe-a9c4-4f24-a26e-297eb1182d73",
+      "name": "Michelle",
+      "lastName": "Garner",
+      "email": "user_21dc0c91f7@example.com",
+      "phone": "0519136115",
+      "address": "42803 Brandon Ranch, East Ashley, FM 54720",
+      "description": "Up article she believe ground fish main."
+    }
+  ]
+}

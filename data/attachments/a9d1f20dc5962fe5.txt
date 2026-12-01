@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (84 ms)
+
+--- Тело запроса ---
+{
+  "name": "Elijah",
+  "lastName": "Tanner",
+  "phone": "050344815",
+  "email": "user_4f09ceccca@example.com",
+  "address": "60524 Debbie Trail, Tonimouth, PA 70201",
+  "description": "Town analysis get.",
+  "id": "ab921243-bb65-44c7-b77a-9137c4f3d95c"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:32",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

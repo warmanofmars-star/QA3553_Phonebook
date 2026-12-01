@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (124 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "af28f5fb-1979-42f2-a085-dd830b0e3457",
+      "name": "Nicole",
+      "lastName": "Campos",
+      "email": "user_e87a614519@example.com",
+      "phone": "0516186276",
+      "address": "80013 Peterson Loaf, Mckenzieport, OR 86062",
+      "description": "Expert ability interview commercial minute crime for."
+    },
+    {
+      "id": "37815ff9-e51c-4366-8c52-9cbbcd16acd1",
+      "name": "Robert",
+      "lastName": "Carpenter",
+      "email": "user_f0ca65e7e1@example.com",
+      "phone": "0516186276",
+      "address": "870 Jeffrey Row Suite 514, South Vanessaside, MH 79306",
+      "description": "Him ability figure sing."
+    }
+  ]
+}

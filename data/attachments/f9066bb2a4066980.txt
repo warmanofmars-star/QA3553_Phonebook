@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (72 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicole",
+  "lastName": "Miller",
+  "phone": "0527431205",
+  "email": "user_dfae37467f@example.com",
+  "address": "54902 Espinoza Way, Sarahshire, CO 14446",
+  "description": "Adult director free future."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f15cbcc8-ee01-4bc1-89ac-751f1213746c"
+}

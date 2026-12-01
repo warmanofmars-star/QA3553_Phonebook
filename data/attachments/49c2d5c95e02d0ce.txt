@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (72 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Murphy",
+  "phone": "0578109614",
+  "email": "user_fa1e80c193@example.com",
+  "address": "5282 Stacey Union Suite 059, Johnsonmouth, VT 10605",
+  "description": "Bed player series cold theory."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d5fef334-64e7-4051-974a-cc5594a243a7"
+}

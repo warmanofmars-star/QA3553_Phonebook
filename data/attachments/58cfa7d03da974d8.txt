@@ -1,0 +1,23 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "lastName": "Evans",
+  "phone": "0520773304",
+  "email": "user_697bdc37cb@example.com",
+  "address": "8565 Jose Park, North Aaron, PA 31639",
+  "description": "Degree season up language example state.",
+  "id": "245d4fbc-afb2-43b3-9f11-1ee14802ce10"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:42",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

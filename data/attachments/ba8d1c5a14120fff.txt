@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (160 ms)
+
+--- Тело запроса ---
+{
+  "name": "A",
+  "lastName": "Smith",
+  "phone": "0510029939",
+  "email": "user_4fb513a933@example.com",
+  "address": "75335 Brown Neck Apt. 425, Michellemouth, PA 80417",
+  "description": "I seek fast.",
+  "id": "78b5d9b5-a357-454e-b1f7-656c15d54f52"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

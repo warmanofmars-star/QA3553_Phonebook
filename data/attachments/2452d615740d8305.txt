@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (73 ms)
+
+--- Тело запроса ---
+{
+  "name": "Adam",
+  "lastName": "Swanson",
+  "phone": "0521115444",
+  "email": "user_f950663424@example.com",
+  "address": "57833 Alexander Wells, Kimberlymouth, OK 10717",
+  "description": "Less near hot wait."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b2fdd7de-3c3d-435f-8123-9960894fc538"
+}

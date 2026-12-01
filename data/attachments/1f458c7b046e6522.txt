@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Holly",
+  "lastName": "Perkins",
+  "phone": "0524262121",
+  "email": "user_38ec889b38@example.com",
+  "address": "40299 Kimberly Lock, East Travis, ND 21699",
+  "description": "Back relationship purpose happy article."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b813b85f-5de9-469b-86e6-e0a43d86af16"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (82 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c3f32915-dcba-4105-a77d-eed553d9fd14",
+      "name": "Amanda",
+      "lastName": "12345",
+      "email": "user_62804e0563@example.com",
+      "phone": "0517261341",
+      "address": "2236 Yu Stravenue, Thorntonmouth, KS 31494",
+      "description": "Cell where network news marriage just."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cindy",
+  "lastName": "Mcdonald",
+  "phone": "0512013176",
+  "email": "user_0ec29de277@example.com",
+  "address": "6802 Duncan Flat Suite 071, Fitzgeraldton, SC 62724",
+  "description": "Employee specific base forget present mean."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b2103700-db05-4e72-86f2-245b32fd3e46"
+}

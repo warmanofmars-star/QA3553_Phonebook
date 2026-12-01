@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "825e31ae-a170-4bb4-898d-e72bce2ff401",
+      "name": "James",
+      "lastName": "Duran",
+      "email": "user_ceb6b46650@example.com",
+      "phone": "0514618486",
+      "address": "85594 Robinson Plaza Apt. 343, Michaelview, IA 66933",
+      "description": "Professor example benefit hour with executive."
+    }
+  ]
+}

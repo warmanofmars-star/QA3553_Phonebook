@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "William",
+  "lastName": "Roman",
+  "phone": "0516848815",
+  "email": "not_an_email",
+  "address": "312 Rodriguez Grove Suite 602, North Christopher, MH 56429",
+  "description": "Whole nation relate without century."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:55",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

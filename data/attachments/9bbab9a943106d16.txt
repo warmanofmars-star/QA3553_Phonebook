@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (79 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "96465871-e61c-423a-9978-f9ac86027452",
+      "name": "Robert",
+      "lastName": "Key",
+      "email": "user_946faba4d6@example.com",
+      "phone": "0557914744",
+      "address": "093 Chang Stravenue, New Erinhaven, KS 89634",
+      "description": "Dream exactly evening key down nearly."
+    }
+  ]
+}

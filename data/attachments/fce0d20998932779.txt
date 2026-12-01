@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "95e7e53f-9a0f-4531-89f5-27b00ed42ec1",
+      "name": "Cynthia",
+      "lastName": "Lee",
+      "email": "user_5a1dde9acf@example.com",
+      "phone": "0583232880",
+      "address": "PSC 9744, Box 4583, APO AA 55605",
+      "description": "Notice consumer health side."
+    },
+    {
+      "id": "6a83795e-7107-498d-8e8b-ba01bdbd5563",
+      "name": "Kristen",
+      "lastName": "Baker",
+      "email": "user_5a1dde9acf@example.com",
+      "phone": "0533497469",
+      "address": "0413 Gonzales Village, West Tammy, DE 95789",
+      "description": "Our door team especially occur theory."
+    }
+  ]
+}

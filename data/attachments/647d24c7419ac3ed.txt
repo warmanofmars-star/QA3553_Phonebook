@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a2054d7f-bd8b-430a-996e-28df22cea760",
+      "name": "Jason",
+      "lastName": "Townsend",
+      "email": "user_18c540d79e@example.com",
+      "phone": "0517185590",
+      "address": "827 Young Rapid, Port Glennton, MP 83226",
+      "description": "Oil military less."
+    }
+  ]
+}

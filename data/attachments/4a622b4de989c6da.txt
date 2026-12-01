@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (123 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f9435dfe-f5eb-4fa8-8c8c-a75605550d22",
+      "name": "Edward",
+      "lastName": "!@#$%^&*()_+-=",
+      "email": "user_ed0999b8ce@example.com",
+      "phone": "0513384082",
+      "address": "76319 Jacob Stravenue Apt. 458, West Charles, HI 64387",
+      "description": "Model soon such another production term couple."
+    }
+  ]
+}

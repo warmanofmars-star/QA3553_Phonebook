@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (74 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shelly",
+  "lastName": "Thomas",
+  "phone": "0523602330",
+  "email": "user_f2d2c5f7d8@example.com",
+  "address": "26652 Regina Park, Lake Kevin, MI 27710",
+  "description": "Home thus trade build."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d900c6ec-3673-47b3-8b03-ddbb3a772344"
+}

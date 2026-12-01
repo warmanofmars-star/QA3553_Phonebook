@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "Timothy",
+  "lastName": "Melendez",
+  "phone": null,
+  "email": "user_4433a367ff@example.com",
+  "address": "9989 Nguyen Shoals, South Katelynport, SD 45978",
+  "description": "Conference range old however individual street go."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4d9405c8-f892-4b07-aa14-27614a4e53e6"
+}

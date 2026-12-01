@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (124 ms)
+
+--- Тело запроса ---
+{
+  "name": "Beverly",
+  "lastName": "Olson",
+  "phone": "0512139156",
+  "email": "user_d49f7b1455@example.com",
+  "address": "875 Carlson Crescent, West Sara, NC 16428",
+  "description": "Factor middle address same opportunity."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 240abdb0-7c83-4077-aa9c-9974ee52c6d7"
+}

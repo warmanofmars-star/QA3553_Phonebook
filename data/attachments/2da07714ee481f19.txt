@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Livingston",
+  "phone": "0530122112",
+  "email": "user@",
+  "address": "2045 Anderson Neck Suite 339, Christineton, MS 74488",
+  "description": "Too win official think move major."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:29",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

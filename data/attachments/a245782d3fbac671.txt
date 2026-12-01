@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Riley",
+  "phone": "0524814490",
+  "email": "user_07e45ed8ca@example.com",
+  "address": "6264 Ball Shoals Apt. 919, Jordanmouth, SD 67424",
+  "description": "Although energy blood air."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2a3904ab-57fd-4538-9339-15b5a2d3b9ba"
+}

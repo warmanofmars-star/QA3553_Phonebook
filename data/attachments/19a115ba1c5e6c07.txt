@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (124 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jose",
+  "lastName": "Davis",
+  "phone": "0520082113",
+  "email": "user_9a73b4b897@example.com",
+  "address": "95394 Samantha Points, West Timothy, LA 85866",
+  "description": "Agent push brother simple daughter resource rise."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 972cf3e1-5064-4ed2-b99b-e117f555cc32"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (80 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6436bc0f-c9be-4e43-9919-4148a6c35dbc",
+      "name": "Jennifer",
+      "lastName": "Jackson",
+      "email": "user_d04919e929@example.com",
+      "phone": "0510791406",
+      "address": "888 Benitez Mountains, New Brett, AL 31226",
+      "description": "Despite choose radio partner determine level because."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b813b85f-5de9-469b-86e6-e0a43d86af16",
+      "name": "Steven",
+      "lastName": "Perkins",
+      "email": "user_38ec889b38@example.com",
+      "phone": "0524262121",
+      "address": "40299 Kimberly Lock, East Travis, ND 21699",
+      "description": "Back relationship purpose happy article."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (124 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Jones",
+  "phone": "0526067932",
+  "email": "user_d09559d31a@example.com",
+  "address": "0359 John Circle, Port Kelsey, GU 83316",
+  "description": "Standard tell room enjoy campaign upon day."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4808eb35-24bd-40be-b2d3-ec9a3720368d"
+}

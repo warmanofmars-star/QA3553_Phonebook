@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0561c3bd-2ad6-41b4-b4a3-0998336530c0",
+      "name": "Sarah",
+      "lastName": "Murphy",
+      "email": "user_c8432c270c@example.com",
+      "phone": "0524129479",
+      "address": "5290 Julia Via, Port Nicholas, IL 38518",
+      "description": "May they else society pull."
+    }
+  ]
+}

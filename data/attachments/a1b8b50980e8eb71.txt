@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Carter",
+  "phone": "0513255540",
+  "email": "user_dcea365c7c@example.com",
+  "address": "3180 James Village Suite 582, Williamsburgh, IA 48137",
+  "description": "Section house source that."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d8a85bf6-627f-4211-be54-d78bc585fa18"
+}

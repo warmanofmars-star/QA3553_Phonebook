@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (84 ms)
+
+--- Тело запроса ---
+{
+  "name": "Laurie",
+  "lastName": "Rodriguez",
+  "email": "user_e1c12add77@example.com",
+  "address": "309 Matthew Plains, South Lisa, IL 40928",
+  "description": "Watch thought available tell everybody project experience."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6cee5196-50c7-487a-8060-19e644f56e82"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "68629449-3d67-456e-8ef1-bb3ab1a69e83",
+      "name": "Jesse",
+      "lastName": "Delgado",
+      "email": "user_be54beac20@example.com",
+      "phone": "0513464421",
+      "address": "22969 Evans Rue Suite 039, Weberhaven, SD 01813",
+      "description": "Great identify capital radio sort bit structure."
+    }
+  ]
+}

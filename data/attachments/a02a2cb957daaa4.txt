@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Smith",
+  "phone": "0528868225",
+  "email": "user_763e68a6df@example.com",
+  "address": "4507 Heather Crescent Suite 162, Youngmouth, IN 62743",
+  "description": "War kid let like."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 09d5ea64-71dd-42dd-98b3-e9e2b81dd06d"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Murphy",
+  "phone": "0524129479",
+  "email": "user_c8432c270c@example.com",
+  "address": "5290 Julia Via, Port Nicholas, IL 38518",
+  "description": "May they else society pull."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0561c3bd-2ad6-41b4-b4a3-0998336530c0"
+}

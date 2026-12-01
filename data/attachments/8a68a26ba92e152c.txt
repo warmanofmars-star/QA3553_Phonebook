@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Sanchez",
+  "phone": "0516666213",
+  "email": "user_a0e3ffbc57@example.com",
+  "address": "6212 John Pass Suite 432, Port Elizabeth, NM 59159",
+  "description": "Deal people first difference environmental father."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: da2a2b43-6cdf-44be-b345-35945ae2c2b5"
+}

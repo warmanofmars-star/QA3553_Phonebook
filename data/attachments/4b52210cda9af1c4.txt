@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Frank",
+  "lastName": "Lawrence",
+  "phone": "0520251691",
+  "email": "user_fb6fb603c6@example.com",
+  "address": "843 Harold Overpass, North Ricky, FL 94824",
+  "description": "Help development talk few heavy."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3970d46a-e1cb-4452-8b25-eac2ffccbcd7"
+}

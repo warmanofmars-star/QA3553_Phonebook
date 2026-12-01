@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mary",
+  "lastName": "Powers",
+  "phone": "0531374062",
+  "email": "user_ebf616ed7b@example.com",
+  "address": "6977 Smith Camp, Port Markstad, RI 79795",
+  "description": "Property woman plan relate."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 63f7d86f-a4ad-4dac-8bea-9bc0fc350373"
+}

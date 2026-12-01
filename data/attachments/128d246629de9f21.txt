@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (69 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f62a9863-4666-458b-a9bd-3c5fb7c04e10",
+      "name": "Nancy",
+      "lastName": "Nelson",
+      "email": "user_5b2e5414d9@example.com",
+      "phone": "0517514462",
+      "address": "6885 William Street, Lake Randall, DC 76023",
+      "description": "Value professor so."
+    }
+  ]
+}

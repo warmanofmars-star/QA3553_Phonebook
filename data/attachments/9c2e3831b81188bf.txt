@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1b035aa2-19a5-4b80-afac-1e96308cea26",
+      "name": "Tyler",
+      "lastName": "Malone",
+      "email": "user_41dcce062c@example.com",
+      "phone": null,
+      "address": "7706 Hughes Spur, New Nicoleside, OH 16565",
+      "description": "Involve firm scene player million green star."
+    }
+  ]
+}

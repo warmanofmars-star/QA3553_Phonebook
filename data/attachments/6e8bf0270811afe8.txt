@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brenda",
+  "lastName": "Clark",
+  "phone": "0529958082",
+  "email": "user_9819c5794b@example.com",
+  "address": "9856 Morris Knolls, West Leah, VT 14361",
+  "description": "Nor whole person either summer cultural."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 038b7a36-1926-47fe-9d74-867178f882ba"
+}

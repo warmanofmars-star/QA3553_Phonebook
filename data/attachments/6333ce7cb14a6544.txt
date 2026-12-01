@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Angela",
+  "lastName": "Keith",
+  "phone": "0530296150",
+  "email": "user_a3139ce382@example.com",
+  "address": "1132 Kimberly Ferry Apt. 291, Mathewstown, IA 97829",
+  "description": "Including key in today we conference smile."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ef89ebb9-32c6-475a-adb7-781851d3a7ca"
+}

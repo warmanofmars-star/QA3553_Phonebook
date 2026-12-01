@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0b8aef1a-0687-4a49-81fe-9f9d049c2d1b",
+      "name": "Carrie",
+      "lastName": "Clark",
+      "email": "пользователь@example.com",
+      "phone": "0532847812",
+      "address": "698 Christine Ville Apt. 525, West Yvonnemouth, MP 98182",
+      "description": "International network year scene budget state investment."
+    }
+  ]
+}

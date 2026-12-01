@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (82 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "74538dff-72bd-41d8-aa95-2d261a2d9235",
+      "name": "Terry",
+      "lastName": "Burke",
+      "email": "user_4f94e3e8ba@example.com",
+      "phone": "0533598156",
+      "address": "947 Blevins Mountain, South Austinborough, KY 49081",
+      "description": "Off during exist produce kid including society."
+    }
+  ]
+}

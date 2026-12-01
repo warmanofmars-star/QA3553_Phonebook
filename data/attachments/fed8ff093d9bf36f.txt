@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": null,
+  "lastName": "Mata",
+  "phone": "0550897706",
+  "email": "user_328b70d27a@example.com",
+  "address": "675 Johnson Glen, South Joshua, NY 06776",
+  "description": "Meeting test ground pick cost various through."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:59:02",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

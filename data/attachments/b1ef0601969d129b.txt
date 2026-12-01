@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a1e45b78-b677-4ab1-b4d1-0f711bd229fc",
+      "name": "Nathan",
+      "lastName": "Matthews",
+      "email": "user_5d5f3a85be@example.com",
+      "phone": "052354294370067",
+      "address": "6527 Lane Roads Suite 916, South Dwayneborough, HI 74201",
+      "description": "Also camera successful service wind agency concern."
+    }
+  ]
+}

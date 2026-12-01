@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jessica",
+  "lastName": "Jenkins",
+  "phone": "0526584896",
+  "email": "user_93a1a3e4c5@example.com",
+  "address": "5316 Edwards Crest, Port Connieburgh, IL 66906",
+  "description": "Great bar chance focus daughter."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fec300dd-f91a-492c-8d81-730f958091bc"
+}

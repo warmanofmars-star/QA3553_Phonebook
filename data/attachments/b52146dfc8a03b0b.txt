@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "81b20d9d-00bb-4257-ba7b-8f2a41512c7f",
+      "name": "A",
+      "lastName": "Garcia",
+      "email": "user_d834a49623@example.com",
+      "phone": "0518422180",
+      "address": "4694 Bernard Club Apt. 880, North Brenda, MD 28386",
+      "description": "Pm they health brother expect about three stuff."
+    }
+  ]
+}

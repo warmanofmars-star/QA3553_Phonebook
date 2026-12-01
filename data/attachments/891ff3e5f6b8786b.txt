@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "",
+  "lastName": "Maxwell",
+  "phone": "0532122391",
+  "email": "user_1e456a6cc5@example.com",
+  "address": "430 Jacob Lakes Suite 125, Matthewview, MI 39375",
+  "description": "Heart year across organization yard along."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:55",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

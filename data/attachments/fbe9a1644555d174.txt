@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Angela",
+  "lastName": "Sherman",
+  "phone": "0515191660",
+  "email": "user_08f0b4081c@example.com",
+  "address": "693 Ethan Camp, Smithfort, VI 24294",
+  "description": "Collection pretty wall."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: aa275cc0-3342-496d-a3a0-4b7ee4150e26"
+}

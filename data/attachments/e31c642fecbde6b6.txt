@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Roberts",
+  "phone": "0597449742",
+  "email": "user_38379e9331@example.com",
+  "address": "96694 Johnny Summit Suite 756, Lake Josechester, NM 08597",
+  "description": "Movement wrong six Republican hundred staff huge."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 241b4967-7e99-45db-be6c-d74707afe1b9"
+}

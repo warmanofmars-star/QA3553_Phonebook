@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (45 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "   ",
+  "phone": "0510363793",
+  "email": "user_d60f0b6230@example.com",
+  "address": "21803 Black Mountain Suite 749, Joshuaberg, AK 32971",
+  "description": "Action glass water attack forget who."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:20",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

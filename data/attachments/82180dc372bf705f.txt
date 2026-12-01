@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (160 ms)
+
+--- Тело запроса ---
+{
+  "name": "John",
+  "lastName": "Jenkins",
+  "phone": "0524833244",
+  "email": "user_961f960f09@example.com",
+  "address": "5757 Lawson Drive, West Jasonhaven, NY 84764",
+  "description": "12345",
+  "id": "735520a5-ca15-4ed0-acd9-3f6ea335e076"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

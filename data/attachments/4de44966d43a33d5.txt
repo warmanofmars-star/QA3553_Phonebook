@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "af28f5fb-1979-42f2-a085-dd830b0e3457",
+      "name": "Nicole",
+      "lastName": "Campos",
+      "email": "user_e87a614519@example.com",
+      "phone": "0516186276",
+      "address": "80013 Peterson Loaf, Mckenzieport, OR 86062",
+      "description": "Expert ability interview commercial minute crime for."
+    }
+  ]
+}

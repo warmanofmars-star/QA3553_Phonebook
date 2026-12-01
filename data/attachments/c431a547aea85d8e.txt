@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "672af7a1-1be5-42fa-aa88-a747c8b4c7ff",
+      "name": "Katherine",
+      "lastName": "Morton",
+      "email": "user_d9b2eae1dc@example.com",
+      "phone": "0573498565",
+      "address": "12345",
+      "description": "Me over worry smile."
+    }
+  ]
+}

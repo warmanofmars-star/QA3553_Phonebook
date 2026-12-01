@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (123 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "972cf3e1-5064-4ed2-b99b-e117f555cc32",
+      "name": "Jose",
+      "lastName": "Davis",
+      "email": "user_9a73b4b897@example.com",
+      "phone": "0520082113",
+      "address": "95394 Samantha Points, West Timothy, LA 85866",
+      "description": "Agent push brother simple daughter resource rise."
+    }
+  ]
+}

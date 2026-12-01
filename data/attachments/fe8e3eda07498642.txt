@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (163 ms)
+
+--- Тело запроса ---
+{
+  "name": "Misty",
+  "lastName": "Bryan",
+  "phone": "0532138704",
+  "email": "user_f929eceaa0@example.com",
+  "address": "312 Lisa Mount, Lake Maria, WV 76440",
+  "description": "!@#$%^&*()_+-=12345",
+  "id": "abcf725e-2ec7-4631-8ec8-de18c27f1cfe"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Emily",
+  "lastName": "Mcgee",
+  "phone": "0523932508",
+  "email": "@example.com",
+  "address": "65894 Mccormick Lock, Tanyaport, SD 74603",
+  "description": "Few raise sometimes ability center money cultural."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:58:28",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

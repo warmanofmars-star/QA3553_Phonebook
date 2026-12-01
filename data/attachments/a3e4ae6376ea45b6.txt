@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f9a7f0dd-b8d4-4258-a847-8072d0cf0495",
+      "name": "Sara",
+      "lastName": "Robinson",
+      "email": "user_26b2a5a02c@example.com",
+      "phone": "0517334426",
+      "address": "Unit 5238 Box 4985, DPO AA 58071",
+      "description": "Final community international plan part minute pressure."
+    },
+    {
+      "id": "147e20de-6575-4c4f-989b-f6143b627427",
+      "name": "Courtney",
+      "lastName": "Khan",
+      "email": "user_86509e5a68@example.com",
+      "phone": "0517334426",
+      "address": "704 Emily Cove, East Crystalview, NY 43216",
+      "description": "Too than culture often impact clear now."
+    }
+  ]
+}

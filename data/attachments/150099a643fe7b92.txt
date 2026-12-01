@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1257c025-cc61-421e-82e0-d08e7d50dadb",
+      "name": "Sabrina",
+      "lastName": "Hogan",
+      "email": "user_72d5188989@example.com",
+      "phone": "0545619011",
+      "address": "8708 Davidson Knoll Apt. 563, North Tyrone, ME 50761",
+      "description": "Kid job develop expect field area policy."
+    }
+  ]
+}

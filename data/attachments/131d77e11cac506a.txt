@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joel",
+  "lastName": "Brady",
+  "phone": "0520428152",
+  "email": "user_14b2bf2edc@example.com",
+  "address": "9583 Pamela Circle, West Ginaside, ND 37871",
+  "description": "Employee if worry far."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 451482d3-70a3-464f-891a-69cd00244a1e"
+}

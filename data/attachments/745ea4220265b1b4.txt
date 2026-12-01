@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (118 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "240abdb0-7c83-4077-aa9c-9974ee52c6d7",
+      "name": "Beverly",
+      "lastName": "Olson",
+      "email": "user_d49f7b1455@example.com",
+      "phone": "0512139156",
+      "address": "875 Carlson Crescent, West Sara, NC 16428",
+      "description": "Factor middle address same opportunity."
+    },
+    {
+      "id": "98bc5c2a-fac1-4055-9f25-9adc3ae93c88",
+      "name": "Catherine",
+      "lastName": "Reynolds",
+      "email": "user_d49f7b1455@example.com",
+      "phone": "0533857727",
+      "address": "Unit 9412 Box 9766, DPO AE 23193",
+      "description": "Official vote yeah look serve several the."
+    }
+  ]
+}

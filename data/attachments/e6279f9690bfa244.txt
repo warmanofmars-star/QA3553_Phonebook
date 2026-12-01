@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (80 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "36ae6d5f-3a27-44ab-bf89-e7fae2bfeb5f",
+      "name": "Anna",
+      "lastName": "Diaz",
+      "email": "a@b",
+      "phone": "0529364125",
+      "address": "088 Deborah Garden Apt. 152, Mcbrideville, CA 27500",
+      "description": "Who stop top."
+    }
+  ]
+}

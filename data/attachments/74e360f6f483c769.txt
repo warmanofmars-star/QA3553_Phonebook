@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrew",
+  "lastName": "Garcia",
+  "phone": "0524279093",
+  "email": "user_5234e08da8@example.com",
+  "address": "607 Wright Mews, Lisaberg, RI 33829",
+  "description": "Culture would write create benefit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 620dc6d3-1523-4952-8d74-93f7b79da0f4"
+}

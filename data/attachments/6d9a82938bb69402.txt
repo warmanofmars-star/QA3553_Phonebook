@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a289b103-63ba-45a3-87cd-2443b96a1bdc",
+      "name": "Kimberly",
+      "lastName": "Gardner",
+      "email": "user_154a45d1bb@example.com",
+      "phone": "0513177140",
+      "address": "719 Mendez Pass, Joshuaburgh, AR 85909",
+      "description": "Participant article believe."
+    },
+    {
+      "id": "63f7d86f-a4ad-4dac-8bea-9bc0fc350373",
+      "name": "Mary",
+      "lastName": "Powers",
+      "email": "user_ebf616ed7b@example.com",
+      "phone": "0531374062",
+      "address": "6977 Smith Camp, Port Markstad, RI 79795",
+      "description": "Property woman plan relate."
+    }
+  ]
+}

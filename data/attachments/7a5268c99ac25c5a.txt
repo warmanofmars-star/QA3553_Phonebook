@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f2ce2b61-6d06-4190-8e8e-4382f04a2ea2",
+      "name": "Mario",
+      "lastName": "Holmes",
+      "email": "user_1d1443fb4d@example.com",
+      "phone": "0537877319",
+      "address": "3888 Betty Harbors Suite 207, Perryfort, DE 41573",
+      "description": "Send activity identify kitchen range."
+    },
+    {
+      "id": "5acf589f-993b-4f78-b67a-e5a6836bc996",
+      "name": "Adam",
+      "lastName": "Avila",
+      "email": "user_1d1443fb4d@example.com",
+      "phone": "0533789621",
+      "address": "496 Nicole Coves Apt. 043, Lake William, MH 60715",
+      "description": "Test teacher half when theory think."
+    }
+  ]
+}

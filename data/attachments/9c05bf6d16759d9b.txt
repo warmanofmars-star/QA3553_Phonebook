@@ -1,0 +1,22 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (84 ms)
+
+--- Тело запроса ---
+{
+  "lastName": "Cruz",
+  "phone": "0510669957",
+  "email": "user_6f1fc0e299@example.com",
+  "address": "27732 Joshua Parkway Suite 369, South Karen, GU 42876",
+  "description": "Billion treatment down sit buy discover laugh other."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-01T21:59:00",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

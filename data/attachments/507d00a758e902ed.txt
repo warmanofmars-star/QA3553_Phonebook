@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4a5e4392-f6b3-4fdb-80e1-e07456da8c32",
+      "name": "Deanna",
+      "lastName": "Davis",
+      "email": "user_3a2cb29236@example.com",
+      "phone": "0525713487",
+      "address": "13347 Julia Radial Apt. 801, Sandrafort, MP 46960",
+      "description": "Out apply face success character beautiful forget."
+    }
+  ]
+}

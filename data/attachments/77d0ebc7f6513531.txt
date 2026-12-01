@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (79 ms)
+
+--- Тело запроса ---
+{
+  "name": "Oscar",
+  "lastName": "Morris",
+  "phone": "0518610890",
+  "email": "user_d278643b67@example.com",
+  "address": "668 Gomez Rapid Apt. 607, Julieport, TN 17380",
+  "description": "International yeah national check try."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d137be48-c5bf-4388-91e0-fec5ffbd61ff"
+}

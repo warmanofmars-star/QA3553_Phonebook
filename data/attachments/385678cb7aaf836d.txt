@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (123 ms)
+
+--- Тело запроса ---
+{
+  "name": "Katherine",
+  "lastName": "Dunn",
+  "phone": "0513974459",
+  "email": "user_04f362309b@example.com",
+  "address": "2596 Tracy Station Suite 651, Port Tracibury, WV 36746",
+  "description": "Street special dinner style main involve break."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 61c8e7b0-6657-4b38-a452-7dbb0a136d18"
+}

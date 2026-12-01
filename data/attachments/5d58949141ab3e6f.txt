@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (126 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gary",
+  "lastName": "Cooper",
+  "phone": "0543591999",
+  "email": "user_8464aae697@example.com",
+  "address": "5023 Glenn Pass, West Robert, CO 10556",
+  "description": "Civil player turn out laugh determine."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5c8bcb08-7c98-4d0d-b296-cf87358526de"
+}

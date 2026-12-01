@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jackie",
+  "lastName": "Delgado",
+  "phone": "0516195812",
+  "email": "user_232871d648@example.com",
+  "address": "429 Meghan Drives Suite 348, Grahamside, CA 43813",
+  "description": "Support close field cold miss wonder where."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 431e67e9-018f-4a7a-b595-e9d58d9442c8"
+}

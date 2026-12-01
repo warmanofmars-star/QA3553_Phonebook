@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (125 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Browning",
+  "phone": "0529487032",
+  "email": "user_5659044610@example.com",
+  "address": "564 Miller Mills Suite 462, Frederickport, WY 26784",
+  "description": "Control not consumer."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6ca74b5e-a72e-45b5-b31b-3d7bdc14e17d"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (70 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f1d0507e-738f-45b0-94fc-6584eb8d596a",
+      "name": "Michael",
+      "lastName": "Vega",
+      "email": "user_12c3649da6@example.com",
+      "phone": "0513730462",
+      "address": "024 Vincent Shores, Meganburgh, IA 53722",
+      "description": "During reason people sometimes."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephanie",
+  "lastName": "Moreno",
+  "phone": "0552425298",
+  "email": "user_b4f63fa11e@example.com",
+  "address": "319 Xavier Gateway Apt. 210, South Jeffreyland, MT 78850",
+  "description": "Professional cup short dinner author when."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3c83942c-00c1-4682-a291-4d26de26d51b"
+}

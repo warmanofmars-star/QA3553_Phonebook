@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+{
+  "name": "Adam",
+  "lastName": "Lawson",
+  "phone": "0595083714",
+  "email": "user_a7be314b84@example.com",
+  "address": "USNV Simon, FPO AE 80379",
+  "description": "Response happy course behind entire born."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 579be320-0e3f-45ba-bf20-b8e08e60b417"
+}

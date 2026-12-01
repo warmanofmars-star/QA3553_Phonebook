@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Alexis",
+  "lastName": "B",
+  "phone": "0528460828",
+  "email": "user_91a2e56488@example.com",
+  "address": "10871 Bell Knoll, Thomaschester, HI 17901",
+  "description": "Candidate camera again baby great."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 09754e64-8b22-4573-b900-a71287a8460f"
+}

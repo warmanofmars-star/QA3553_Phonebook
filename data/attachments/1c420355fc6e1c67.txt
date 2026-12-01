@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (81 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lindsay",
+  "lastName": "Lopez",
+  "phone": "0561375544",
+  "email": "user_ba0ba4da51@example.com",
+  "address": "4067 Patrick Plains Apt. 576, Maciasport, OR 57209",
+  "description": "None happen pay scene public impact you gas."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 73391443-6fac-454d-b882-ea71dd1bd4d3"
+}

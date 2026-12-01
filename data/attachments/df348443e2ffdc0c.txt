@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (73 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "West",
+  "phone": "0533339788",
+  "email": "user_913582ceb5@example.com",
+  "address": "7447 Victor Drives Suite 404, North Seth, OK 34146",
+  "description": "Door pattern level anything able."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cb023f80-bfbb-4cf4-9ec8-0a82bd74b02d"
+}

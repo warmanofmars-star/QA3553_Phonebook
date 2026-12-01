@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "055a8065-96ed-4fc9-8c68-c3e21fc3941a",
+      "name": "Steven",
+      "lastName": "Petersen",
+      "email": "user_d3d0b9111f@example.com",
+      "phone": "0521960795",
+      "address": "4223 Morgan Union, Kimberlyville, CA 71148",
+      "description": "Red with upon third."
+    }
+  ]
+}

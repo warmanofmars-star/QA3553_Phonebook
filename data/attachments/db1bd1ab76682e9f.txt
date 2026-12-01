@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (124 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kayla",
+  "lastName": "Mcintyre",
+  "phone": "0526232059",
+  "email": "user_826209595c@example.com",
+  "address": "2584 Tara Prairie, Burgessshire, MD 63030",
+  "description": "Rise large win."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 95eaaf13-7dcf-40fd-90c7-6c811f1e03f8"
+}

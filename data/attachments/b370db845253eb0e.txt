@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (122 ms)
+
+--- Тело запроса ---
+{
+  "name": "Bradley",
+  "lastName": "Moore",
+  "phone": "0530813395",
+  "email": "user_41cd80e81a@example.com",
+  "address": "8235 Brown Crest, Markstad, AK 26108",
+  "description": "Reason music more over Mrs international."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 31b94708-4bce-465c-8068-480c4b2df31d"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e297f01e-c7bd-426a-a063-7e3a5d46994d",
+      "name": "Thomas",
+      "lastName": "Mathis",
+      "email": "user_6d29f4b6d9@example.com",
+      "phone": "0523196439",
+      "address": "5334 Blake Lakes, Elliotttown, AS 11613",
+      "description": "Field physical question parent statement remember great information."
+    },
+    {
+      "id": "66e4a088-fb28-4faf-a38a-6725f5f429d7",
+      "name": "Aaron",
+      "lastName": "Price",
+      "email": "user_4f26fd1fc8@example.com",
+      "phone": "0529331748",
+      "address": "PSC 8914, Box 1956, APO AP 96577",
+      "description": "Poor green pass."
+    }
+  ]
+}

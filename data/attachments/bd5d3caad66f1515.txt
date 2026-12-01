@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "06465d45-2c91-489d-b0bc-ed2a82b8e426",
+      "name": "Mary",
+      "lastName": "Johnson",
+      "email": "user_4d24359783@example.com",
+      "phone": "0533221715",
+      "address": "2126 Olson Fort Suite 024, South Kristenville, ND 16607",
+      "description": "Tonight grow agency wonder produce letter ago."
+    },
+    {
+      "id": "451482d3-70a3-464f-891a-69cd00244a1e",
+      "name": "Joel",
+      "lastName": "Brady",
+      "email": "user_14b2bf2edc@example.com",
+      "phone": "0533221715",
+      "address": "9583 Pamela Circle, West Ginaside, ND 37871",
+      "description": "Employee if worry far."
+    }
+  ]
+}

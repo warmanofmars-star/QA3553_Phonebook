@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4808eb35-24bd-40be-b2d3-ec9a3720368d",
+      "name": "Richard",
+      "lastName": "Jones",
+      "email": "user_d09559d31a@example.com",
+      "phone": "0526067932",
+      "address": "0359 John Circle, Port Kelsey, GU 83316",
+      "description": "Standard tell room enjoy campaign upon day."
+    },
+    {
+      "id": "17e955bf-57bb-4a88-9996-01bf721e6fb0",
+      "name": "Paul",
+      "lastName": "Hill",
+      "email": "user_172bd2c244@example.com",
+      "phone": "0526067932",
+      "address": "490 Alex Manor Apt. 026, West Rebecca, KY 09947",
+      "description": "Too off choose structure."
+    }
+  ]
+}
