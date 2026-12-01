@@ -236,7 +236,9 @@ and on every pull request:
   each in Docker Compose with Selenium Grid;
 - one Allure report for all jobs with trend history, published to GitHub Pages from `main`
   (for pull requests it is available as a build artifact); API and Playwright tests are labelled `[API]`,
-  UI tests by browser (`[CHROME]`, `[FIREFOX]`, `[EDGE]`);
+  UI tests by browser (`[CHROME]`, `[FIREFOX]`, `[EDGE]`); before the report is generated, the raw results
+  are checked for unmasked passwords and tokens (`ci/scan_report_secrets.py`), and a report with findings
+  is not published;
 - a Telegram notification with the result of each part and test counts.
 
 The two expressions complement each other, so every test runs in exactly one job: <!-- generated:pipeline -->147 tests once plus 42 UI tests × 3 browsers = 273 test runs per pipeline (without the split: 189 × 3 = 567)<!-- /generated:pipeline -->.
