@@ -25,17 +25,19 @@
 неприменимый и частичный пункт обязан иметь revisit — условие, при котором его надо
 перепроверить; у остальных revisit запрещён.
 
-README.md пишется руками, но цифры в нём генерируются — иначе они расходятся с набором:
+README.md пишется руками, но цифры и таблицы реестров в нём генерируются — иначе расходятся
+с набором и реестрами:
   * <!-- generated:NAME --> ... <!-- /generated:NAME --> — текст между маркерами
     переписывает генератор (руками не править): counts — число тестов по папкам,
-    coverage — сводная таблица покрытия, pipeline — сколько прогонов даёт разбиение CI.
+    coverage — сводная таблица покрытия, pipeline — сколько прогонов даёт разбиение CI,
+    known_bugs и observations — таблицы реестров из полей *_en data/known_bugs.py и
+    data/observations.py (в порядке реестра; README на английском, русский оригинал — в реестре).
     Выражения -m и браузеры для pipeline читаются из .github/workflows/tests.yml,
     число тестов по выражению — сбором pytest с этим -m из корня, как в CI. Заодно
-    проверяется, что разбиение запускает каждый тест матрицы ровно один раз (check_split);
-  * <!-- registry:known_bugs --> и <!-- registry:observations --> — таблицы пишутся
-    руками (там английский пересказ), генератор только сверяет ключи в столбце Key
-    с data/known_bugs.py и data/observations.py: новый баг без строки в README — ошибка.
-Нет маркера, маркер повторён или не закрыт — ошибка: иначе блок молча перестал бы обновляться.
+    проверяется, что разбиение запускает каждый тест матрицы ровно один раз (check_split).
+Нет маркера, маркер повторён, не закрыт или неизвестен — ошибка: иначе блок молча перестал бы
+обновляться. Прежние маркеры registry: (таблицы реестров писались руками) тоже неизвестны —
+забытый такой блок не останется молча ручным.
 Маркер внутри абзаца не ставится в начало строки: строка, начинающаяся с <!--, для Markdown —
 HTML-блок, и разметка в ней (**жирный**) не отрисуется.
 """
@@ -636,6 +638,24 @@ class Renderer:
             f"= {runs} test runs per pipeline (without the split: {total} × {browsers} = {total * browsers})"
         )
 
+    @staticmethod
+    def readme_known_bugs() -> str:
+        lines = ["| Key | Requirement | Actual behaviour |", "|---|---|---|"]
+        lines += [
+            f"| `{key}` | {_cell(bug.requirement_en)} | {_cell(bug.description_en)} |"
+            for key, bug in KNOWN_BUGS.items()
+        ]
+        return "\n".join(lines)
+
+    @staticmethod
+    def readme_observations() -> str:
+        lines = ["| # | Key | What happens | Source of the expectation |", "|---:|---|---|---|"]
+        lines += [
+            f"| {number} | `{key}` | {_cell(item.description_en)} | {_cell(item.source_en)} |"
+            for number, (key, item) in enumerate(OBSERVATIONS.items(), start=1)
+        ]
+        return "\n".join(lines)
+
     def gaps(self, section: str) -> list[str]:
         return [f"- **{g['ids']}** — {g['note']}" for g in self.index[section].get("numbering_gaps", [])]
 
@@ -738,12 +758,7 @@ def read_pipeline() -> Pipeline:
 # README.md
 # ==========================================
 README_MARKER = re.compile(r"<!-- (/?)(generated|registry):([a-z_]+) -->")
-GENERATED_BLOCKS = ("counts", "coverage", "pipeline")
-REGISTRY_BLOCKS = {
-    "known_bugs": ("data/known_bugs.py", KNOWN_BUGS),
-    "observations": ("data/observations.py", OBSERVATIONS),
-}
-TABLE_KEY = re.compile(r"`([A-Z0-9_]+)`")
+GENERATED_BLOCKS = ("counts", "coverage", "pipeline", "known_bugs", "observations")
 
 
 def _readme_blocks(text: str) -> dict[tuple[str, str], tuple[int, int]]:
@@ -752,7 +767,7 @@ def _readme_blocks(text: str) -> dict[tuple[str, str], tuple[int, int]]:
     Маркеры не вкладываются: за открывающим сразу идёт свой закрывающий. Отсутствующий,
     повторённый, незакрытый или неизвестный маркер — ошибка.
     """
-    expected = {("generated", n) for n in GENERATED_BLOCKS} | {("registry", n) for n in REGISTRY_BLOCKS}
+    expected = {("generated", n) for n in GENERATED_BLOCKS}
     blocks: dict[tuple[str, str], tuple[int, int]] = {}
     problems = []
     opened = None  # (вид, имя, конец открывающего маркера)
@@ -780,52 +795,20 @@ def _readme_blocks(text: str) -> dict[tuple[str, str], tuple[int, int]]:
     return blocks
 
 
-def _split_row(line: str) -> list[str]:
-    return [cell.strip() for cell in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
-
-
-def check_registry_table(name: str, block: str) -> list[str]:
-    """Ключи столбца Key таблицы README против реестра: недостающие, лишние, повторы."""
-    source, registry = REGISTRY_BLOCKS[name]
-    rows = [line for line in block.splitlines() if line.lstrip().startswith("|")]
-    place = f"{README_PATH.name}, таблица registry:{name}"
-    if len(rows) < 2 or "Key" not in _split_row(rows[0]):
-        return [f"{place}: нет таблицы со столбцом Key"]
-    column = _split_row(rows[0]).index("Key")
-
-    problems, keys = [], []
-    for row in rows[2:]:  # после заголовка и разделителя
-        cells = _split_row(row)
-        match = TABLE_KEY.fullmatch(cells[column]) if column < len(cells) else None
-        if match is None:
-            problems.append(f"{place}: в строке нет ключа `KEY` в столбце Key: {row.strip()}")
-        else:
-            keys.append(match.group(1))
-    problems += [f"{place}: {key} повторяется" for key in sorted({k for k in keys if keys.count(k) > 1})]
-    problems += [f"{place}: {key} из {source} нет в таблице README" for key in registry if key not in keys]
-    problems += [f"{place}: {key} нет в {source}" for key in sorted(set(keys) - set(registry))]
-    return problems
-
-
 def render_readme(current: str, renderer: Renderer, pipeline: Pipeline) -> str:
     blocks = _readme_blocks(current)
-    problems = [
-        p for name in REGISTRY_BLOCKS for p in check_registry_table(name, current[slice(*blocks[("registry", name)])])
-    ]
-    if problems:
-        raise CoverageError("Таблицы README не согласуются с реестрами:\n  " + "\n  ".join(problems))
-
+    # Маркеры вокруг таблицы стоят на своих строках; пустые строки отделяют их от таблицы
     generated = {
         "counts": renderer.readme_counts(),
-        # Маркеры вокруг таблицы стоят на своих строках; пустые строки отделяют их от таблицы
         "coverage": "\n\n" + renderer.readme_coverage() + "\n\n",
         "pipeline": renderer.readme_pipeline(pipeline),
+        "known_bugs": "\n\n" + renderer.readme_known_bugs() + "\n\n",
+        "observations": "\n\n" + renderer.readme_observations() + "\n\n",
     }
     result, position = [], 0
-    for (kind, name), (start, end) in sorted(blocks.items(), key=lambda item: item[1]):
-        if kind == "generated":
-            result += [current[position:start], generated[name]]
-            position = end
+    for (_, name), (start, end) in sorted(blocks.items(), key=lambda item: item[1]):
+        result += [current[position:start], generated[name]]
+        position = end
     result.append(current[position:])
     return "".join(result)
 
