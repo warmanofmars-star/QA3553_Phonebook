@@ -55,27 +55,27 @@ The application is no longer maintained, so found defects will never be fixed. T
 are marked as expected failures — but only through a single registry, [`data/known_bugs.py`](data/known_bugs.py),
 where every defect is linked to the requirement it violates:
 
-<!-- registry:known_bugs -->
+<!-- generated:known_bugs -->
 
 | Key | Requirement | Actual behaviour |
 |---|---|---|
 | `DUPLICATE_CONTACT` | SRS T32, T45, T70, T83; Swagger 409 | Duplicate email / phone is saved |
 | `EMAIL_NOT_REQUIRED` | SRS T26–T27, T64–T65 | Contact with an empty, null or missing email is saved (create and update) |
 | `PHONE_NOT_REQUIRED` | SRS T38–T39, T76–T77 | Contact without a phone is saved (create and update) |
+| `EMAIL_NON_LATIN_ALLOWED` | SRS T6, T31, T69 | Non-Latin letters in the email are accepted (registration and contacts) |
 | `EDIT_DESCRIPTION_BROKEN` | SRS section 2 (update with valid data); STD TC-0026, TC-0027 | Editing the description in UI saves `[object Undefined]`; it appears in the form field right after typing — a frontend bug |
-| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user can delete all of their own contacts via `DELETE /v1/contacts/clear`, a manager-only action (BFLA) |
-| `WRONG_CONTENT_TYPE_500` | HTTP semantics | `text/plain` body crashes the server with 500 |
-| `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 with an empty body |
-| `NOT_FOUND_400` | Swagger 404 | Missing or foreign contact returns 400 |
+| `TYPE_COERCION` | Swagger `type: string` | Boolean in `name` is silently accepted |
 | `PASSWORD_NO_MAX_LENGTH` | SRS T15 | Password longer than 15 characters is accepted; there is no upper limit |
 | `PASSWORD_NON_LATIN_ALLOWED` | SRS T10 | Non-Latin letters in the password are accepted |
-| `EMAIL_NON_LATIN_ALLOWED` | SRS T6, T31, T69 | Non-Latin letters in the email are accepted (registration and contacts) |
-| `TYPE_COERCION` | Swagger `type: string` | Boolean in `name` is silently accepted |
+| `NO_AUTH_403` | Swagger 401 | Missing `Authorization` header returns 403 with an empty body |
+| `NOT_FOUND_400` | Swagger 404 | Missing or foreign contact returns 400 |
+| `WRONG_CONTENT_TYPE_500` | HTTP semantics | `text/plain` body crashes the server with 500 |
+| `CUSTOMER_CAN_CLEAR_ALL` | SRS, section 2 | A regular user deletes all of their own contacts via `DELETE /v1/contacts/clear` (BFLA) |
 | `NO_ERROR_ON_EMPTY_FIELD` | SRS F5, F6, F9 | Empty required field shows no error message |
 | `USER_EXISTS_WORDING` | SRS F3 | Error text differs from the requirement |
 | `EMAIL_ERROR_WORDING` | SRS F7 | Error text differs from the requirement |
 
-<!-- /registry:known_bugs -->
+<!-- /generated:known_bugs -->
 
 All known bugs reproduce identically in Chrome, Firefox and Edge, so they are defects of the application,
 not of a particular browser.
@@ -106,18 +106,18 @@ and fall into three categories:
 
 Observations by importance:
 
-<!-- registry:observations -->
+<!-- generated:observations -->
 
 | # | Key | What happens | Source of the expectation |
 |---:|---|---|---|
-| 1 | `DOUBLE_SUBMIT` | Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts` and creates two identical contacts (the duplicate itself is the known bug `DUPLICATE_CONTACT`, SRS T45) | UX: protect forms from double submission |
+| 1 | `DOUBLE_SUBMIT` | Save is not disabled while the request is pending: a double click sends two `POST /v1/contacts` | UX: protect forms from double submission |
 | 2 | `SILENT_FAILURE` | A 500 or a dropped connection on add, edit or delete shows no message at all | UX: visibility of system status |
 | 3 | `EDIT_FORM_CLOSES_ON_FAILURE` | The edit form closes as soon as Save is clicked, before the server responds, so on a failed `PUT /v1/contacts` the entered values are lost | UX: do not lose user input |
 | 4 | `ENDLESS_LOADING` | A 500 on the contact list leaves `Loading...` forever | UX: loading ends with data, an empty state or an error |
 | 5 | `EXPIRED_SESSION_NO_REDIRECT` | A 401 on the contact list keeps the user on `/contacts` with `Loading...` and *Sign Out* | HTTP 401 semantics (RFC 9110) |
 | 6 | `UNHANDLED_NETWORK_ERROR` | A dropped connection on `POST` raises an unhandled `Failed to fetch` in the page | Frontend practice: fetch errors are handled |
 
-<!-- /registry:observations -->
+<!-- /generated:observations -->
 
 Protected good behaviour: a failed `PUT` keeps the old value in the card and on the backend; a failed
 `DELETE` keeps the card and the contact; a failed `POST` creates nothing and keeps the form data;
