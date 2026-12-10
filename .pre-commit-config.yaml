@@ -97,8 +97,8 @@ repos:
       # таблиц) и tests.yml (выражения -m и браузеры для цифр конвейера в README).
       # language: system — нужны pytest и pyyaml из .venv, как и хукам ruff
       - id: coverage-matrix
-        name: coverage matrices docs/coverage.md, docs/coverage.ru.md and README numbers are up to date
+        name: coverage matrices docs/coverage.md, docs/coverage.ru.md and README.md / README.ru.md blocks are up to date
         entry: python ci/coverage_matrix.py --check
         language: system
         pass_filenames: false
-        files: (^(tests|api_tests|data)/|^docs/(requirements_index\.yml|coverage\.md|coverage\.ru\.md)$|^ci/coverage_matrix\.py$|^conftest\.py$|^pytest\.ini$|^README\.md$|^\.github/workflows/tests\.yml$)
+        files: (^(tests|api_tests|data)/|^docs/(requirements_index\.yml|coverage\.md|coverage\.ru\.md)$|^ci/coverage_matrix\.py$|^conftest\.py$|^pytest\.ini$|^README\.md$|^README\.ru\.md$|^\.github/workflows/tests\.yml$)

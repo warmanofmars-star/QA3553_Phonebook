@@ -124,7 +124,7 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   (и его хук pre-commit) логи не трогают.
 - **Матрица покрытия:** после изменения тегов тестов, `data/known_bugs.py`, `data/observations.py`,
   `docs/requirements_index.yml` или разбиения в `.github/workflows/tests.yml` — `python ci/coverage_matrix.py`,
-  и `docs/coverage.md`, `docs/coverage.ru.md` и `README.md` в тот же коммит (хук pre-commit
+  и `docs/coverage.md`, `docs/coverage.ru.md`, `README.md` и `README.ru.md` в тот же коммит (хук pre-commit
   `coverage-matrix` и job Lint проверят `--check`). Матрица — в двух версиях: `docs/coverage.md`
   (английская, на неё ссылается README) и `docs/coverage.ru.md` (русская); обе генерирует один скрипт,
   обе коммитятся вместе. Справочник проверяется закрыто: неизвестный ключ или флаг не bool — ошибка;
@@ -136,8 +136,12 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
 - **README тоже генерируется:** текст между `<!-- generated:NAME -->` и `<!-- /generated:NAME -->`
   руками не правится — только генератором. Таблицы багов и наблюдений (`generated:known_bugs`,
   `generated:observations`) тоже генерируются — из реестров, в порядке словаря. У реестров каждое
-  текстовое поле — пара: русский оригинал и `_en` (английский текст для README); `_en` правится
-  вместе с русским, значений по умолчанию нет.
+  текстовое поле — пара: русский оригинал и `_en` (английский текст для README.md; русский идёт
+  в README.ru.md); `_en` правится вместе с русским, значений по умолчанию нет.
+- **README двуязычный:** `README.md` (основной, английский — его открывает GitHub) и `README.ru.md`
+  (русский). Ручной текст правится в обоих в одном коммите; generated-блоки обоих строит
+  `ci/coverage_matrix.py` (подписи — `LABELS`, таблицы — русские поля реестров или `_en`); `--check`
+  сверяет структуру — одинаковые уровни заголовков (`#`, `##`, `###`) и generated-маркеры в том же порядке.
 - **Упавшие тесты и XPASS не «чини» навешиванием xfail и не ослабляй проверки.** Собери данные
   (тест, браузер, текст ошибки, воспроизводится ли повторно) и сообщи — решение принимает пользователь.
 - Инфраструктурные проблемы (Docker, Grid, зависимости) можно чинить самостоятельно, но каждое
