@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cassandra",
+  "lastName": "Grant",
+  "phone": "0518455617",
+  "email": "user_92f9e480fe@example.com",
+  "address": "04654 Perkins Locks, South Timothychester, FM 22856",
+  "description": "Off west less skill thus until."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9ae5474f-4910-45c6-8a74-eabe7896d53c"
+}

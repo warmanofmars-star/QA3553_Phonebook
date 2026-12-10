@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Johnson",
+  "phone": "0526707356",
+  "email": "user_98ab781458@example.com",
+  "address": "00242 Kimberly Plains, West Markton, MH 52340",
+  "description": "Election arrive create grow recent accept."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1bbbed70-4b51-4249-8edd-6007b95e09bb"
+}

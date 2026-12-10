@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9e5670b5-8d3a-49dc-9d72-704351e4bf18",
+      "name": "Michelle",
+      "lastName": "Greene",
+      "email": "user_957d823fd0@example.com",
+      "phone": "0528444033",
+      "address": "02695 Mcintosh Plain Apt. 953, South Brendanmouth, NE 08412",
+      "description": "Instead loss outside billion."
+    }
+  ]
+}

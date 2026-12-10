@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Greene",
+  "phone": "0528444033",
+  "email": "user_957d823fd0@example.com",
+  "address": "02695 Mcintosh Plain Apt. 953, South Brendanmouth, NE 08412",
+  "description": "Instead loss outside billion."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9e5670b5-8d3a-49dc-9d72-704351e4bf18"
+}

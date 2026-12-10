@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "B",
+  "phone": "0533897519",
+  "email": "user_9cfdc4d7d4@example.com",
+  "address": "51364 Mcdowell Village, Savagehaven, PR 89823",
+  "description": "Law clearly office call memory fill middle."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f81ab25f-4017-4b12-bd88-471b4fd8aa4e"
+}

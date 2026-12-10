@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d77a6962-3ab0-4960-b24e-42af94a3b4ff",
+      "name": "Thomas",
+      "lastName": "Thomas",
+      "email": "user_3c9763839a@example.com",
+      "phone": "0518047127",
+      "address": "50825 Smith Mountain Apt. 386, Martinezmouth, FM 20129",
+      "description": "This able process former."
+    }
+  ]
+}

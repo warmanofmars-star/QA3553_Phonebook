@@ -1,0 +1,17 @@
+20:48:09 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+20:48:09 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+20:48:10 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (200 ms)
+20:48:10 [INFO   ] API: Токен добавлен в заголовки сессии
+20:48:10 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+20:48:11 [INFO   ] STEP: Войти как user_e78994d8bc@example.com
+20:48:12 [INFO   ] API: POST /v1/contacts -> 200 (35 ms)
+20:48:12 [INFO   ] API: GET /v1/contacts -> 200 (33 ms)
+20:48:12 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+20:48:12 [INFO   ] STEP: Открыть карточку контакта 0542580763
+20:48:12 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+20:48:13 [INFO   ] STEP: Изменить поля формы редактирования
+20:48:13 [INFO   ] STEP: Изменить поле description на 'Student nature card church door fill receive.'
+20:48:18 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Student nature card church door fill receive.', фактически '[object Undefined]'
+20:48:18 [INFO   ] API: GET /v1/contacts -> 200 (33 ms)
+20:48:18 [INFO   ] API: DELETE /v1/contacts/79cbe92a-60ca-41f4-9560-73549e820878 -> 200 (35 ms)
+20:48:21 [INFO   ] DRIVER: Видео 8b9c56c7bdbd7425eb6960b6a67746b1.mp4 прикреплено к отчёту

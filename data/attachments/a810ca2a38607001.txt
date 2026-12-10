@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "af717817-180c-48ab-b300-cec6421906e3",
+      "name": "Megan",
+      "lastName": "Forbes",
+      "email": "user_62f0e1dcbc@example.com",
+      "phone": "0529122273",
+      "address": "44622 Amanda Inlet, North Sarah, AK 23188",
+      "description": "Speak nation attention."
+    }
+  ]
+}

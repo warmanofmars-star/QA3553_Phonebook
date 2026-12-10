@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Luis",
+  "lastName": "Thomas",
+  "phone": "0515454682",
+  "email": "user_7eeeb589a8@example.com",
+  "address": "8191 Lynn Mews, Ashleyfort, TX 08427",
+  "description": "Cover stuff must notice."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ac3c565b-9ec5-44dc-ab57-dc43153329e3"
+}

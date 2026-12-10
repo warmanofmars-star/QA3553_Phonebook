@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "33db894c-f767-4620-a12b-c637cba46579",
+      "name": "Anna",
+      "lastName": "!@#$%^&*()_+-=",
+      "email": "user_91ce3b2747@example.com",
+      "phone": "0532517676",
+      "address": "390 Lauren Mountains, Douglasshire, MO 91211",
+      "description": "Operation wait floor common affect son."
+    }
+  ]
+}

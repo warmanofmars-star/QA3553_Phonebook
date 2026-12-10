@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9cb57ca3-0b62-4077-a448-ec95ccd2dd4f",
+      "name": "Peter",
+      "lastName": "Carter",
+      "email": "user_2172a760ff@example.com",
+      "phone": "0520528139",
+      "address": "455 Michael Isle Apt. 625, Marksville, DE 12581",
+      "description": "Spend nice garden sell indicate increase."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Curtis",
+  "lastName": "Henry",
+  "phone": "0529068853",
+  "email": "user_197be0951a@example.com",
+  "address": "PSC 7660, Box 1360, APO AE 14084",
+  "description": "Store no mention region this."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a5147e10-4bed-4918-ae0e-7e310484fde8"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Burton",
+  "phone": "0512655259",
+  "email": "user_7da19b77da@example.com",
+  "address": "8054 Roberts Shore, West Dustin, VT 54721",
+  "description": "Particular through behind nearly sound room nature."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 54a67129-11e0-41a8-9012-334c47b46f07"
+}

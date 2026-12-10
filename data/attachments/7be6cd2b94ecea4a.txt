@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fdf90dd7-c45c-4c1d-8913-d0e1f8e3993b",
+      "name": "Dale",
+      "lastName": "Smith",
+      "email": "user_ba1319db6f@example.com",
+      "phone": "0526144231",
+      "address": "4000 Robert Port Suite 541, Silvachester, NC 87309",
+      "description": "Never majority again full region popular now."
+    }
+  ]
+}

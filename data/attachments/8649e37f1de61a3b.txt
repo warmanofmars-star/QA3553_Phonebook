@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4fc250e7-b938-44c0-b77a-0543997f3ea4",
+      "name": "Pamela",
+      "lastName": "Young",
+      "email": "user_6ba84febd4@example.com",
+      "phone": "0524965164",
+      "address": "38757 Howard Forest, Port Frank, TX 62285",
+      "description": "Participant kid shoulder group your bill."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2f875ebc-db93-4d30-87d5-87de56246b21",
+      "name": "Derrick",
+      "lastName": "Wheeler",
+      "email": "user_cfb7206a2a@example.com",
+      "phone": "0523164580",
+      "address": "046 Gabriela Street Apt. 401, West Robert, VA 90866",
+      "description": "Police pay way idea house soon."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (5 ms)
+
+--- Тело запроса ---
+{
+  "name": "Makayla",
+  "lastName": "Taylor",
+  "phone": "0567414544",
+  "email": "user@mail@example.com",
+  "address": "7062 Ramsey Parkways, Kevinstad, KS 19889",
+  "description": "Leg work shoulder collection bank.",
+  "id": "219e69f1-de59-4032-8b93-79b1a21d5019"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:33",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

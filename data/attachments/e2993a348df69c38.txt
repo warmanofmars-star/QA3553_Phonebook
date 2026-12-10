@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Gross",
+  "phone": "0532669998",
+  "email": "user_651197a86d@example.com",
+  "address": "806 Emily Summit, Kevintown, PW 03456",
+  "description": "Feeling head suddenly stay how air."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1026a4d1-d6a9-4fe0-899f-fe7eef4c9ac2"
+}

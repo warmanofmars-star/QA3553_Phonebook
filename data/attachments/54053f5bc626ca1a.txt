@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Leslie",
+  "lastName": "Allison",
+  "phone": "0510135944",
+  "email": "user_d647f793a3@example.com",
+  "address": "51936 Chase Valleys Suite 528, Leonardburgh, GU 64044",
+  "description": "Simple occur pick himself notice never thought."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bcfdfaeb-7a0a-464b-ba5c-6a1771ed2f4a"
+}

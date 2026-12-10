@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "140d0fd6-e719-445e-aa73-b3d5f0186713",
+      "name": "Kirk",
+      "lastName": "King",
+      "email": "user_f8f6b17753@example.com",
+      "phone": "0527824264",
+      "address": "908 Wright Prairie, Lake Stanleyberg, IL 92292",
+      "description": "Bed skin meet expect risk business."
+    }
+  ]
+}

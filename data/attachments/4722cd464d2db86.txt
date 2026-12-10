@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "665b3825-de36-47ed-9fd7-52c3a4946191",
+      "name": "Anthony",
+      "lastName": "Wilson",
+      "email": "user_1e1a5bf4dd@example.com",
+      "phone": "0525773719",
+      "address": "Unit 7547 Box 3403, DPO AA 95071",
+      "description": "Station for cost sing daughter."
+    },
+    {
+      "id": "cc0a0edf-9ccf-46f2-bc6c-9577edf5eae3",
+      "name": "Hunter",
+      "lastName": "Molina",
+      "email": "user_cfa4872192@example.com",
+      "phone": "0511776969",
+      "address": "72688 Taylor Highway, Finleyfort, PA 51139",
+      "description": "Them record husband my choice attack feeling."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Gonzales",
+  "phone": "0529214297",
+  "email": "user_705de7a052@example.com",
+  "address": "2497 Cantrell Forks, Leeside, NE 30571",
+  "description": "Gas measure line pay financial soldier music wind."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c38f599b-847c-4c06-8017-32b7032675a8"
+}

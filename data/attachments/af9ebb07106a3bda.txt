@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "80df80ab-bb56-40d4-8c24-6d9c9ee58093",
+      "name": "Erin",
+      "lastName": "Moran",
+      "email": "user_b33a5b6685@example.com",
+      "phone": "0518754047",
+      "address": "9715 Julia Road Apt. 322, North Charlotte, LA 67066",
+      "description": "Eye role man where true."
+    },
+    {
+      "id": "29f9a22d-3fca-498a-a5b2-fe9e8ca9d4e1",
+      "name": "Christopher",
+      "lastName": "Moore",
+      "email": "user_435ca5d387@example.com",
+      "phone": "0518754047",
+      "address": "73928 Christopher Inlet, South Ashley, NV 88829",
+      "description": "Catch like people whole together."
+    }
+  ]
+}

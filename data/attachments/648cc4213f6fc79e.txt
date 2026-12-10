@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "db17eef2-5037-4c25-be1b-7b1994361673",
+      "name": "Eric",
+      "lastName": "Harper",
+      "email": "user_ee6b109c91@example.com",
+      "phone": "0525213333",
+      "address": "0553 Howell Unions, Petersonstad, PR 75190",
+      "description": "Rich see near movie west morning character air."
+    }
+  ]
+}

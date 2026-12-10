@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a6542fc4-e3e2-4968-adeb-641d2b3d20ef",
+      "name": "Michael",
+      "lastName": "Perez",
+      "email": "user_5ddaa8cd14@example.com",
+      "phone": "0521754048",
+      "address": "717 Katrina Trail, Lisatown, DE 60765",
+      "description": "Major structure large live hospital young."
+    },
+    {
+      "id": "5e9bcc7a-f2b4-467b-8adb-eb3bafd411da",
+      "name": "Cynthia",
+      "lastName": "Hayden",
+      "email": "user_c6513c924f@example.com",
+      "phone": "0575941986",
+      "address": "8400 Huynh Forge, Harrismouth, TX 59516",
+      "description": "Strong street adult upon charge item."
+    },
+    {
+      "id": "75eefdd9-216b-44ea-ad83-ee09b911e219",
+      "name": "Lori",
+      "lastName": "Cole",
+      "email": "user_85a6251e34@example.com",
+      "phone": "0516816781",
+      "address": "39846 Perez Square Apt. 107, Robertberg, MA 33595",
+      "description": "Cause girl field parent particular."
+    }
+  ]
+}

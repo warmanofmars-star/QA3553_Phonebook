@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dale",
+  "lastName": "Smith",
+  "phone": "0526144231",
+  "email": "user_ba1319db6f@example.com",
+  "address": "4000 Robert Port Suite 541, Silvachester, NC 87309",
+  "description": "Never majority again full region popular now."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fdf90dd7-c45c-4c1d-8913-d0e1f8e3993b"
+}

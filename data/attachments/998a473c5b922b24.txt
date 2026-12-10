@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (6 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carla",
+  "lastName": null,
+  "phone": "0533707527",
+  "email": "user_4cbdaaf19d@example.com",
+  "address": "166 Patel Harbor Suite 380, Webbborough, AS 47328",
+  "description": "Keep continue money word."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:29",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

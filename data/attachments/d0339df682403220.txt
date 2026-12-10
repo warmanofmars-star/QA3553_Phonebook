@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeremy",
+  "lastName": "Armstrong",
+  "phone": "0520936813",
+  "email": "user_7d15b0fb6d@example.com",
+  "address": "68539 Oliver Divide, Aaronfort, TX 26505",
+  "description": "Hotel road last return want simple clear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 49bb04a5-095d-485c-97c8-86adfaa2b28a"
+}

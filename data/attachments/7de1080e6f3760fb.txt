@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Oscar",
+  "lastName": "Robinson",
+  "phone": "0529838423",
+  "email": "user_5080bc5a3f@example.com",
+  "address": "7494 Hunter Wall, South Dylan, AR 28893",
+  "description": "Government tough head tend book."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9f7a77af-861d-475b-a099-cbc1cd6f4fd0"
+}

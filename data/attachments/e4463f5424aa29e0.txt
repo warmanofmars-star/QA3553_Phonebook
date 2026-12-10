@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "04d7cb7a-2972-4a37-bfc1-b60cdc106b72",
+      "name": "Traci",
+      "lastName": "Reed",
+      "email": "user_4e4be5ffa5@example.com",
+      "phone": "0511002641",
+      "address": "USNV Obrien, FPO AA 18020",
+      "description": "Mind week artist need likely."
+    }
+  ]
+}

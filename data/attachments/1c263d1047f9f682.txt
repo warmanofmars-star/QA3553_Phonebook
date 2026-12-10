@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Benjamin",
+  "lastName": "12345",
+  "phone": "0531956449",
+  "email": "user_150d70ddc9@example.com",
+  "address": "4349 Smith Expressway, Smithview, NV 42897",
+  "description": "Cell hit trial.",
+  "id": "f719ed38-6f96-4f8a-9441-d21f6e0db6de"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

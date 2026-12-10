@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0515f60e-8219-4f1f-83bb-44bd6e3659e2",
+      "name": "Amanda",
+      "lastName": "Walton",
+      "email": "user_5add936ff7@example.com",
+      "phone": "0528178363",
+      "address": "53558 Kramer Lights, Port Nicholas, OR 00999",
+      "description": "Decide forward school approach wide send."
+    }
+  ]
+}

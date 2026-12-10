@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cc5a3178-dcd5-4b52-848f-dc30111731f2",
+      "name": "Melissa",
+      "lastName": "Garcia",
+      "email": "user_bc42d9d858@example.com",
+      "phone": "0532760803",
+      "address": "885 Davis Mission Apt. 590, Moorehaven, DC 30831",
+      "description": "Officer call image of head."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1f16cf46-f008-4dce-a3ba-3dd0ba8cad57",
+      "name": "Kelly",
+      "lastName": "Boyd",
+      "email": "user_35693a24bc@example.com",
+      "phone": "0527031730",
+      "address": "USNS Castro, FPO AP 61380",
+      "description": "Law small season gun past."
+    }
+  ]
+}

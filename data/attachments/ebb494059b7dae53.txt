@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d6ff98a4-aba1-4558-90c3-6ef3d6cafd78",
+      "name": "Jason",
+      "lastName": "Cox",
+      "email": "user_a09833efbb@example.com",
+      "phone": "0514915624",
+      "address": "763 Rhonda Avenue, Lake John, SC 64368",
+      "description": "Remain conference also science upon body."
+    },
+    {
+      "id": "9143c9fe-9db5-4e93-b0db-05d1248362a8",
+      "name": "Christian",
+      "lastName": "Williams",
+      "email": "user_2ea6e4f35c@example.com",
+      "phone": "0514627339",
+      "address": "768 Cooper Greens Suite 759, South Rachel, AR 30511",
+      "description": "Phone kid close bit agent."
+    }
+  ]
+}

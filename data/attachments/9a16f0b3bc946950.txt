@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Greene",
+  "phone": "0518499507",
+  "email": "user_5392a170f1@example.com",
+  "address": "USNV Fisher, FPO AA 88705",
+  "description": "Certain future oil author right."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 17ae145f-578a-489a-8ca6-38d2e517436f"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Vernon",
+  "lastName": "Cordova",
+  "phone": "0532458454",
+  "email": "user_db1f004a41@example.com",
+  "address": "8450 Tammy Underpass, Turnerborough, DE 32827",
+  "description": "Pay with community turn yourself."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d12bdabe-b39c-43a6-9693-4ac49e633753"
+}

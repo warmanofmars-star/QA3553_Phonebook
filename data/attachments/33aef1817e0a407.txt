@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cynthia",
+  "lastName": "Hayden",
+  "phone": "0575941986",
+  "email": "user_c6513c924f@example.com",
+  "address": "8400 Huynh Forge, Harrismouth, TX 59516",
+  "description": "Strong street adult upon charge item."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5e9bcc7a-f2b4-467b-8adb-eb3bafd411da"
+}

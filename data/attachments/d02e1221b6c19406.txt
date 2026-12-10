@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bca482dd-9244-4442-86dc-d03cdf17f940",
+      "name": "Troy",
+      "lastName": "Short",
+      "email": "user_3a85f9b824@example.com",
+      "phone": "0531420223",
+      "address": "610 Lauren Island Apt. 815, West Daniel, LA 66702",
+      "description": "Ahead baby tonight suffer Democrat with."
+    }
+  ]
+}

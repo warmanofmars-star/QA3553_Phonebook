@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brian",
+  "lastName": "Alexander",
+  "phone": "0521514524",
+  "email": "user_5aea9b5eb2@example.com",
+  "address": "56008 Rodney Trail, South Jessicaside, UT 61362",
+  "description": "Develop subject soldier collection heart everybody manager."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b117accc-87dc-4f72-9057-a66f805313b3"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kiara",
+  "lastName": "Alexander",
+  "phone": "0518609486",
+  "email": "user_0fbd16e942@example.com",
+  "address": "8175 Jamie Mountain Suite 453, Patrickshire, NJ 61099",
+  "description": "Us around about modern art."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4882870c-5890-4eed-b07f-f76a6adbb30f"
+}

@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (7 ms)
+
+--- Тело запроса ---
+{
+  "name": "Manuel",
+  "lastName": "Tapia",
+  "phone": "058954736",
+  "email": "user_52537a2331@example.com",
+  "address": "370 Day Island, Jenkinsmouth, SD 67528",
+  "description": "Right benefit fire view.",
+  "id": "5e2d130c-5c88-4403-a73b-6eb27d244343"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:29",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

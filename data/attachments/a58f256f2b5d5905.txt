@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (5 ms)
+
+--- Тело запроса ---
+{
+  "name": "Elizabeth",
+  "lastName": "Miller",
+  "phone": "05012abcde",
+  "email": "user_ed9d0dcab7@example.com",
+  "address": "878 Jennings Park Apt. 829, East Brendatown, FM 36629",
+  "description": "Enjoy trade car."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:26",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "41f1b728-6502-4d31-8c67-4cc785587a02",
+      "name": "Dale",
+      "lastName": "Palmer",
+      "email": "user_c2c0f0dbf0@example.com",
+      "phone": "0520184128",
+      "address": "9184 Willis Fort Suite 696, Christophermouth, GU 98265",
+      "description": "!@#$%^&*()_+-=12345"
+    }
+  ]
+}

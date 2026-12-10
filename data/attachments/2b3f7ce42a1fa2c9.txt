@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Angela",
+  "lastName": "Brady",
+  "phone": "0510026254",
+  "email": "user_2a2eb7d0f7@example.com",
+  "address": "63407 Blair Harbors Suite 052, East Gary, ME 52602",
+  "description": "Leg build middle sound responsibility best."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9c3d69b8-fa64-4665-8096-d3f2576987f0"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "49da8554-8b5e-4f01-9532-5d0d07429ddf",
+      "name": "Patricia",
+      "lastName": "Fields",
+      "email": null,
+      "phone": "0517504466",
+      "address": "8876 David Route, Donnamouth, NM 15618",
+      "description": "Force experience budget degree."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joann",
+  "lastName": "Pierce",
+  "phone": "0517112278",
+  "email": "user_612e333118@example.com",
+  "address": "66100 Nelson Shore, Berrychester, TX 32736",
+  "description": "President staff arm mention hear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9fcffa38-69a5-43e3-ab41-c53147586bd0"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Luis",
+  "lastName": "Garrett",
+  "phone": "0527586363",
+  "email": "user_e868902549@example.com",
+  "address": "15836 Nichols Ports, Wongland, HI 48891",
+  "description": "Range beat get question join yeah history live."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bb9bcd3c-80f0-4b18-bfd5-a07e9f13a6ba"
+}

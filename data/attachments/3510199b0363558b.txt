@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ac3c565b-9ec5-44dc-ab57-dc43153329e3",
+      "name": "Luis",
+      "lastName": "Thomas",
+      "email": "user_7eeeb589a8@example.com",
+      "phone": "0515454682",
+      "address": "8191 Lynn Mews, Ashleyfort, TX 08427",
+      "description": "Cover stuff must notice."
+    },
+    {
+      "id": "9fcffa38-69a5-43e3-ab41-c53147586bd0",
+      "name": "Joann",
+      "lastName": "Pierce",
+      "email": "user_612e333118@example.com",
+      "phone": "0517112278",
+      "address": "66100 Nelson Shore, Berrychester, TX 32736",
+      "description": "President staff arm mention hear."
+    }
+  ]
+}

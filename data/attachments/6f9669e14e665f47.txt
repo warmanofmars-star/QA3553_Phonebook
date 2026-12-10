@@ -1,0 +1,22 @@
+20:48:50 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+20:48:50 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+20:48:53 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (207 ms)
+20:48:53 [INFO   ] API: Токен добавлен в заголовки сессии
+20:48:53 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+20:48:53 [INFO   ] STEP: Войти как user_8ddfc3d3b8@example.com
+20:48:54 [INFO   ] API: POST /v1/contacts -> 200 (40 ms)
+20:48:54 [INFO   ] API: GET /v1/contacts -> 200 (36 ms)
+20:48:54 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+20:48:55 [INFO   ] STEP: Открыть карточку контакта 0532061127
+20:48:55 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+20:48:56 [INFO   ] STEP: Изменить поля формы редактирования
+20:48:56 [INFO   ] STEP: Изменить поле name на 'Robin'
+20:48:56 [INFO   ] STEP: Изменить поле last_name на 'Garcia'
+20:48:56 [INFO   ] STEP: Изменить поле phone на '0524058288'
+20:48:56 [INFO   ] STEP: Изменить поле email на 'user_3331e895e4@example.com'
+20:48:56 [INFO   ] STEP: Изменить поле address на '557 Karl Parks Apt. 614, Youngview, NH 39688'
+20:48:56 [INFO   ] STEP: Изменить поле description на 'Machine base admit moment court few.'
+20:49:01 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Machine base admit moment court few.', фактически '[object Undefined]'
+20:49:02 [INFO   ] API: GET /v1/contacts -> 200 (37 ms)
+20:49:02 [INFO   ] API: DELETE /v1/contacts/91026a4f-3138-4878-b2e7-f253f5060484 -> 200 (39 ms)
+20:49:05 [INFO   ] DRIVER: Видео 6e3e1a7b-3c30-4642-9df4-4f5f93dbd70d.mp4 прикреплено к отчёту

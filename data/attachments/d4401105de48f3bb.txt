@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f55f021d-4cb7-4c85-9630-13b4cc14c306",
+      "name": "Erin",
+      "lastName": "Dawson",
+      "email": "user_52938c4b4f@example.com",
+      "phone": "0531142368",
+      "address": "4959 Amanda Walks Suite 877, South Phillipmouth, FM 82909",
+      "description": "Admit fear agency push a fire."
+    },
+    {
+      "id": "5628b694-5fc7-4ace-9396-2cf493945e50",
+      "name": "Amy",
+      "lastName": "Edwards",
+      "email": "user_1d3dc50c12@example.com",
+      "phone": "0531142368",
+      "address": "5279 Allison Shores, Lisaton, FL 27653",
+      "description": "Raise can fine responsibility try."
+    }
+  ]
+}

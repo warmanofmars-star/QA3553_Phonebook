@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Regina",
+  "lastName": "Williams",
+  "phone": "0597409007",
+  "email": "user_aa8bb33c51@example.com",
+  "address": "USNS Moore, FPO AP 75868",
+  "description": "Recognize prepare same he factor husband."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1a0a19d3-70eb-480c-9fd6-ce9b9ac53f29"
+}

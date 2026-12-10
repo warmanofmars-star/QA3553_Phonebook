@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Erik",
+  "lastName": "Sanchez",
+  "phone": "0515189122",
+  "email": "user_2053c3a343@example.com",
+  "address": "96514 Brittney Mount, East Markmouth, WI 69946",
+  "description": "Want though list majority art expert truth another."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2b48bb9c-896f-44f9-bab7-186706414991"
+}

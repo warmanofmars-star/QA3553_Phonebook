@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rachel",
+  "lastName": "Serrano",
+  "phone": "0514227281",
+  "email": "user_8c1299a97b@example.com",
+  "address": "PSC 9885, Box 1957, APO AE 62608",
+  "description": "Call strong figure end government pretty pick choice."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cc6d3b82-ab5d-4160-8703-7c7a3cfed254"
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (6 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rachel",
+  "lastName": "Terry",
+  "phone": "0514392545",
+  "email": "user_4a04feb939@example.com",
+  "address": "   ",
+  "description": "Agent score lead surface real."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:26",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "address": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Isaiah",
+  "lastName": "Smith",
+  "phone": "0556346931",
+  "email": "user_60c52ecd1f@example.com",
+  "address": "1160 Clayton Summit, West Ryan, ID 25065",
+  "description": "Determine case nothing evidence."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 46090a11-53c3-4da0-b82a-7c012edf767a"
+}

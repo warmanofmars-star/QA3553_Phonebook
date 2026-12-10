@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christian",
+  "lastName": "Williams",
+  "phone": "0514627339",
+  "email": "user_2ea6e4f35c@example.com",
+  "address": "768 Cooper Greens Suite 759, South Rachel, AR 30511",
+  "description": "Phone kid close bit agent."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9143c9fe-9db5-4e93-b0db-05d1248362a8"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5961b5a2-a834-4e1a-aebb-4d03612dd4ac",
+      "name": "Norman",
+      "lastName": "Davis",
+      "email": "user_c70b49c539@example.com",
+      "phone": "0573199172",
+      "address": "274 Wang River Apt. 064, Taramouth, PW 64516",
+      "description": "Western book her seven she involve send."
+    }
+  ]
+}

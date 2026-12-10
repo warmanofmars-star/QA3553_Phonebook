@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "A",
+  "lastName": "Wood",
+  "phone": "0532570197",
+  "email": "user_66719fb72b@example.com",
+  "address": "4692 Sabrina Mission, Ryanville, MH 89782",
+  "description": "Eight wear seven factor business religious.",
+  "id": "b11699a9-15e9-4b84-ab51-2c52f84751f6"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

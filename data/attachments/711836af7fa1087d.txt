@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dale",
+  "lastName": "Palmer",
+  "phone": "0520184128",
+  "email": "user_c2c0f0dbf0@example.com",
+  "address": "9184 Willis Fort Suite 696, Christophermouth, GU 98265",
+  "description": "!@#$%^&*()_+-=12345"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 41f1b728-6502-4d31-8c67-4cc785587a02"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Peterson",
+  "phone": "0525997539",
+  "email": "user_57e68cf843@example.com",
+  "address": "1957 Jessica Ford, Lake Kristin, MS 81959",
+  "description": "Concern professor card perform couple those."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a3bdb4a1-ab7d-425d-af38-d7883192d338"
+}

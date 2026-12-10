@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "8853c7a1-458d-4343-a5a8-0b38d73c80ad",
+      "name": "Walter",
+      "lastName": "Fields",
+      "email": "",
+      "phone": "0574801551",
+      "address": "12617 Morse Island, Cooperbury, OK 77219",
+      "description": "Sense step response."
+    }
+  ]
+}

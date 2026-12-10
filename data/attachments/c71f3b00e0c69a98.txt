@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Morgan",
+  "lastName": "Rivas",
+  "phone": "0516656296",
+  "email": "user_1a643bf248@example.com",
+  "address": "957 Aaron Drive Apt. 845, Matthewbury, SD 58605",
+  "description": "Program be yet."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1e67b82c-da3f-43fd-88d4-bd75f9b49965"
+}

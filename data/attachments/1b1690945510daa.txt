@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sheryl",
+  "lastName": "Harris",
+  "phone": "0531384419",
+  "email": "user_fc2a6b8bb3@example.com",
+  "address": "259 Colon Throughway, Karenberg, WI 72848",
+  "description": "Field quality office yeah writer visit support."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f38a0ba8-ee77-4b8a-96a3-a11301167a62"
+}

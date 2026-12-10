@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brittany",
+  "lastName": "Howard",
+  "phone": "0536725175",
+  "email": "user_aa15206d6a@example.com",
+  "address": "84954 Trevor Terrace, Garciamouth, MT 95038",
+  "description": "Before own color explain spring.",
+  "id": "47e614b0-65a6-467c-b7d2-8e2836575e13"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

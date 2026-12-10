@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "189c2748-05a6-4481-9850-6ed12cc89298",
+      "name": "Lisa",
+      "lastName": "Nixon",
+      "email": "user_d0e821a4fb@example.com",
+      "phone": "0524897192",
+      "address": "02530 Johnson Mission, South Maryview, IL 54850",
+      "description": "Skill certain white too."
+    }
+  ]
+}

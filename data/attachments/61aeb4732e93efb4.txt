@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4f2c76bd-f959-452c-9c1e-9ff2fde2fff7",
+      "name": "Heather",
+      "lastName": "Levine",
+      "email": "user_f83bd2b847@example.com",
+      "phone": "0520311162",
+      "address": "6774 Potter Lane Apt. 473, Port Christina, TN 04034",
+      "description": "Citizen ok that so say suddenly car."
+    }
+  ]
+}

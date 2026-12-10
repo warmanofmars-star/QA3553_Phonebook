@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Meagan",
+  "lastName": "Baker",
+  "phone": "0517806405",
+  "email": "user_28f5c029c9@example.com",
+  "address": "798 Valdez Radial, Port Anitaport, MO 70839",
+  "description": "Piece other own statement."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ed6424c4-cc2e-4d8e-b6db-996e76b9a1a1"
+}

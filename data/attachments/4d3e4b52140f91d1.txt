@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ce1c847b-b602-414c-9aa2-7cf3d3c4568b",
+      "name": "Sharon",
+      "lastName": "Powell",
+      "email": "user_424043372a@example.com",
+      "phone": "0533191322",
+      "address": "42204 Denise Ridges, Garcialand, ID 09632",
+      "description": "May compare ball somebody artist tree author."
+    }
+  ]
+}

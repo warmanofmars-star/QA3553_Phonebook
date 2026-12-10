@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fe6d1bb8-f1d0-484c-88e8-4d033895d639",
+      "name": "Tiffany",
+      "lastName": "Williams",
+      "email": "user_f19a4b5636@example.com",
+      "phone": "0539738301",
+      "address": "63533 Sanders Plains, South Mark, WV 97677",
+      "description": ""
+    }
+  ]
+}

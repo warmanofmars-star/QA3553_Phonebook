@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Williams",
+  "phone": "0510858839",
+  "email": "user_a47cdf3d45@example.com",
+  "address": "0461 Corey Hills, Juliebury, AL 16905",
+  "description": "Class let sing himself explain much."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 59a4d671-5935-4eb2-863a-147a111a6670"
+}

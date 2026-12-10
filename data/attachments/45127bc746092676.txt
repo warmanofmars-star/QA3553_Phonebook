@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Taylor",
+  "phone": "0526312129",
+  "email": "user_10575a76fc@example.com",
+  "address": "99892 Jessica Prairie Suite 705, East Laurachester, MS 42868",
+  "description": "Impact performance nothing successful."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a581db37-e379-485e-8e1b-0800d3d84f5f"
+}

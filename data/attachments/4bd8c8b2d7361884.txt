@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (6 ms)
+
+--- Тело запроса ---
+{
+  "name": "Angela",
+  "lastName": "Nguyen",
+  "phone": "   ",
+  "email": "user_8d8508627f@example.com",
+  "address": "9063 Janet Village, South George, HI 66943",
+  "description": "Factor cause relationship phone again rise."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:39",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

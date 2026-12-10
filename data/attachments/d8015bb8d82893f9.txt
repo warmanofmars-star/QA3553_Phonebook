@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "26a7be52-de0a-4086-aa0a-c4dd6b5bba3a",
+      "name": "Miguel",
+      "lastName": "Mathis",
+      "email": "user_a575268874@example.com",
+      "phone": "0512261348",
+      "address": "182 Hayes Lodge, Lake Brittney, MO 70951",
+      "description": "Receive me impact office while."
+    }
+  ]
+}

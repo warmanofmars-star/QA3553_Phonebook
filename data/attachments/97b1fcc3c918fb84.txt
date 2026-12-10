@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Hunter",
+  "lastName": "Molina",
+  "phone": "0511776969",
+  "email": "user_cfa4872192@example.com",
+  "address": "72688 Taylor Highway, Finleyfort, PA 51139",
+  "description": "Them record husband my choice attack feeling."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cc0a0edf-9ccf-46f2-bc6c-9577edf5eae3"
+}

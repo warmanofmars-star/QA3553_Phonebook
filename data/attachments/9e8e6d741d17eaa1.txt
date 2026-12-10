@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (7 ms)
+
+--- Тело запроса ---
+{
+  "name": "Scott",
+  "lastName": "Peterson",
+  "phone": "+972501234567",
+  "email": "user_57e68cf843@example.com",
+  "address": "1957 Jessica Ford, Lake Kristin, MS 81959",
+  "description": "Concern professor card perform couple those.",
+  "id": "a3bdb4a1-ab7d-425d-af38-d7883192d338"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T20:46:31",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

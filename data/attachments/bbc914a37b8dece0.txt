@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1b328dc8-fbc1-4eb7-8617-26d612acb079",
+      "name": "Christopher",
+      "lastName": "Mercer",
+      "email": "user_b769f690d9@example.com",
+      "phone": "0531043383",
+      "address": "25132 Charles Knoll, Mirandafort, NY 89835",
+      "description": "Share to back peace no."
+    }
+  ]
+}

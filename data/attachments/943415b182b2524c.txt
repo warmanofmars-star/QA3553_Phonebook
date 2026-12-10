@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Hendricks",
+  "phone": "0557029549",
+  "email": "user_2d1f1a8135@example.com",
+  "address": "4631 Bennett Estate, Hudsontown, VI 88493",
+  "description": "My test draw former address."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 13d495e9-ecc7-43c1-b2fb-88d65d1be848"
+}

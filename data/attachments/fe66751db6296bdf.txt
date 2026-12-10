@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ea1e4039-915e-48e5-9cd5-1a476d304ed1",
+      "name": "Autumn",
+      "lastName": "Gray",
+      "email": "user_50b1295107@example.com",
+      "phone": "0513669002",
+      "address": "5919 Simon Field, Prestonbury, TX 03895",
+      "description": "Kind eight main experience argue fear appear."
+    }
+  ]
+}

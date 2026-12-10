@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cd76cdc9-8b3f-4a4e-83e9-d10562b19b62",
+      "name": "Amanda",
+      "lastName": "Huffman",
+      "email": "user_1fbbd59b3a@example.com",
+      "phone": "0527672032",
+      "address": "980 Taylor Forge Suite 425, Maryport, IL 55650",
+      "description": "Sell top seek interview organization anything."
+    }
+  ]
+}

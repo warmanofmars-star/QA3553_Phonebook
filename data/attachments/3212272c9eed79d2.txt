@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Janice",
+  "lastName": "Lewis",
+  "phone": "0514516382",
+  "email": "user_a076a3488e@example.com",
+  "address": "USNS Mcdaniel, FPO AE 29900",
+  "description": "Traditional should western hear use develop subject."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7e3c5d23-1565-4eea-bc13-470bd9463524"
+}

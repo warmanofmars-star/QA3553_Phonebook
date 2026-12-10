@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "72b76b21-d45b-4857-b74f-8af4a0b13b95",
+      "name": "Crystal",
+      "lastName": "Walker",
+      "email": "",
+      "phone": "0515470490",
+      "address": "92384 Gary Stravenue, South Crystal, AK 81857",
+      "description": "Require nice at type thousand face reveal."
+    }
+  ]
+}

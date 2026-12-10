@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f36c316e-9429-4865-a7c4-af9fa45750bb",
+      "name": "Jason",
+      "lastName": "Oliver",
+      "email": "user_a90cf10ec3@example.com",
+      "phone": "0533157906",
+      "address": "81432 Turner Center Suite 913, Lake Patrickborough, PR 44284",
+      "description": "Man ok remain break design with."
+    }
+  ]
+}

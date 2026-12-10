@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1b328dc8-fbc1-4eb7-8617-26d612acb079",
+      "name": "Michelle",
+      "lastName": "Ramirez",
+      "email": "user_3551d9ec7c@example.com",
+      "phone": "0516951536",
+      "address": "778 Samantha Rest Suite 244, Mirandafort, DE 27632",
+      "description": "Shake war staff trouble begin eye order."
+    }
+  ]
+}

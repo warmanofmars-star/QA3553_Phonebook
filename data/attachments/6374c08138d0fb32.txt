@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kristen",
+  "lastName": "Harding",
+  "phone": "0516338690",
+  "email": "user_89fbcd4edb@example.com",
+  "address": "0170 Monica Lock, Port Brooketon, MA 14980",
+  "description": "Agreement mention current sign long wear score."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a2b61c04-2b4d-47c0-ab88-b7af2c5d7576"
+}

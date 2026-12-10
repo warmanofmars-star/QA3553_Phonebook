@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7680a6fe-f146-40eb-bb45-9b05b63917a0",
+      "name": "Karen",
+      "lastName": "Hanson",
+      "email": "user_0cf1cfa46b@example.com",
+      "phone": "0592966599",
+      "address": "04458 Scott Motorway Apt. 230, West Antonio, MA 48262",
+      "description": "Car every agree first shoulder."
+    },
+    {
+      "id": "13d495e9-ecc7-43c1-b2fb-88d65d1be848",
+      "name": "Michael",
+      "lastName": "Hendricks",
+      "email": "user_2d1f1a8135@example.com",
+      "phone": "0557029549",
+      "address": "4631 Bennett Estate, Hudsontown, VI 88493",
+      "description": "My test draw former address."
+    }
+  ]
+}

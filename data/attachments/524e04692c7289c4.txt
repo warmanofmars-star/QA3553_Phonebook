@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Edward",
+  "lastName": "Baird",
+  "phone": "0514450083",
+  "email": "user_b1dd5aa148@example.com",
+  "address": "5376 Ernest Drives, Krauseburgh, MA 81391",
+  "description": "Film nothing necessary level."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b225c180-64c9-426f-939b-ef741b6b2751"
+}

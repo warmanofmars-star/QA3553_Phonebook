@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Wallace",
+  "phone": null,
+  "email": "user_45abba8336@example.com",
+  "address": "335 Zimmerman Ridges, Jonathanfort, MO 92096",
+  "description": "Home Mrs boy summer appear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7804c4e2-4492-421c-9626-17c4fab9c388"
+}

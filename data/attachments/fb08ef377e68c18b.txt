@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Patrick",
+  "lastName": "Christian",
+  "phone": "0530924562",
+  "email": "a@b",
+  "address": "472 Jason Harbor Apt. 060, Tammyfurt, NH 15214",
+  "description": "Two development and for major.",
+  "id": "19dee7df-983c-4826-8f1a-d76ff6abd585"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

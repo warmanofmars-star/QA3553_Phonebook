@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d6a517a3-e6db-4450-a3fd-b21800609313",
+      "name": "Carol",
+      "lastName": "Walton",
+      "email": "user_dd08bac0c8@example.com",
+      "phone": "0523764156",
+      "address": "452 Lucas Haven Apt. 742, East Karenside, KY 23749",
+      "description": "Occur arm learn remain."
+    }
+  ]
+}

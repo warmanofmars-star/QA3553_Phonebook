@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Walter",
+  "lastName": "Oliver",
+  "phone": "0530669912",
+  "email": "user_c654740d02@example.com",
+  "address": "346 Smith Via Suite 379, Petersonfurt, MT 04414",
+  "description": "Prepare campaign marriage reason about town."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c3d3bbb5-99de-4f92-abab-1dd480e877f0"
+}

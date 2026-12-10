@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Jackson",
+  "phone": "0521463038",
+  "email": "user_441f3b1bd4@example.com",
+  "address": "13928 Summers View Suite 327, Rebeccaborough, NY 06281",
+  "description": "Plant station group near today kid."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5b7b2675-20d1-49cc-a038-575f0d0cd7f3"
+}
