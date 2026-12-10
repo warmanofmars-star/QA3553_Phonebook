@@ -23,7 +23,9 @@
 иначе такой тест молча выпал бы из матрицы. Так же и справочник: неизвестный ключ,
 флаг не bool, reason без флага false — ошибка (см. validate_index). Непроверяемый,
 неприменимый и частичный пункт обязан иметь revisit — условие, при котором его надо
-перепроверить; у остальных revisit запрещён.
+перепроверить; у остальных revisit запрещён. Каждое текстовое поле справочника — пара:
+русский оригинал и *_en; поле без пары или пара без поля — ошибка (как в реестрах, без
+значений по умолчанию: иначе английская матрица молча показала бы русский текст или пустоту).
 
 README.md пишется руками, но цифры и таблицы реестров в нём генерируются — иначе расходятся
 с набором и реестрами:
@@ -205,14 +207,28 @@ class Item:
 # уровне иначе молча игнорировались бы — а это меняет статус пункта в матрице. После
 # перегенерации автор закоммитил бы неверную матрицу, так и не узнав причины.
 # Новый ключ в справочнике — сначала сюда, потом в код, который его читает.
+# Текстовые поля — пары «русский оригинал + *_en»: *_TEXT перечисляет оригиналы, *_KEYS — всё вместе.
+SRS_TEXT = ("document",)
+SECTION_TEXT = ("title",)
+GAP_TEXT = ("note",)
+REQUIREMENT_TEXT = ("summary", "note", "reason", "revisit")
+STD_TEXT = ("document",)
+CASE_TEXT = ("title", "note", "reason", "revisit")
+API_CHECK_TEXT = ("title", "note", "partial", "reason", "revisit")
+
+
+def _with_en(*keys: str, text: tuple[str, ...]) -> frozenset[str]:
+    return frozenset({*keys, *text, *(f"{key}_en" for key in text)})
+
+
 ROOT_KEYS = frozenset({"srs", "std", "api_checks"})
-SRS_KEYS = frozenset({"document", "sections", "numbering_gaps", "requirements"})
-SECTION_KEYS = frozenset({"id", "title"})
-GAP_KEYS = frozenset({"ids", "note"})
-REQUIREMENT_KEYS = frozenset({"id", "section", "summary", "note", "testable", "reason", "revisit"})
-STD_KEYS = frozenset({"document", "numbering_gaps", "cases"})
-CASE_KEYS = frozenset({"id", "title", "note", "testable", "reason", "revisit"})
-API_CHECK_KEYS = frozenset({"id", "title", "note", "applicable", "partial", "reason", "revisit"})
+SRS_KEYS = _with_en("sections", "numbering_gaps", "requirements", text=SRS_TEXT)
+SECTION_KEYS = _with_en("id", text=SECTION_TEXT)
+GAP_KEYS = _with_en("ids", text=GAP_TEXT)
+REQUIREMENT_KEYS = _with_en("id", "section", "testable", text=REQUIREMENT_TEXT)
+STD_KEYS = _with_en("numbering_gaps", "cases", text=STD_TEXT)
+CASE_KEYS = _with_en("id", "testable", text=CASE_TEXT)
+API_CHECK_KEYS = _with_en("id", "applicable", text=API_CHECK_TEXT)
 
 
 def _check_keys(entry: object, allowed: frozenset[str], place: str, problems: list[str]) -> bool:
@@ -222,6 +238,22 @@ def _check_keys(entry: object, allowed: frozenset[str], place: str, problems: li
         return False
     problems.extend(f"{place}: неизвестный ключ {key!r}" for key in sorted(set(entry) - allowed, key=str))
     return True
+
+
+def _check_pairs(entry: dict, text: tuple[str, ...], place: str, problems: list[str]) -> None:
+    """Есть поле — есть его *_en (непустая строка), и наоборот.
+
+    Без пары английская матрица показала бы русский текст или пропуск, и никто бы не заметил:
+    автор правит русский оригинал и смотрит русскую версию.
+    """
+    for key in text:
+        translated = f"{key}_en"
+        if key in entry and translated not in entry:
+            problems.append(f"{place}: есть {key}, но нет {translated}")
+        elif translated in entry and key not in entry:
+            problems.append(f"{place}: есть {translated}, но нет {key} (перевод без оригинала)")
+        elif translated in entry and not (isinstance(entry[translated], str) and entry[translated].strip()):
+            problems.append(f"{place}: {translated} должен быть непустой строкой, а не {entry[translated]!r}")
 
 
 def _check_flag(entry: dict, flag: str, place: str, problems: list[str]) -> None:
@@ -268,23 +300,27 @@ def validate_index(index: object) -> None:
     if not _check_keys(index, ROOT_KEYS, INDEX_PATH.name, problems):
         raise CoverageError("Справочник требований некорректен:\n  " + "\n  ".join(problems))
 
-    for part, part_keys, items_key, item_keys in (
-        ("srs", SRS_KEYS, "requirements", REQUIREMENT_KEYS),
-        ("std", STD_KEYS, "cases", CASE_KEYS),
+    for part, part_keys, part_text, items_key, item_keys, item_text in (
+        ("srs", SRS_KEYS, SRS_TEXT, "requirements", REQUIREMENT_KEYS, REQUIREMENT_TEXT),
+        ("std", STD_KEYS, STD_TEXT, "cases", CASE_KEYS, CASE_TEXT),
     ):
         block = index.get(part, {})
         if not _check_keys(block, part_keys, part, problems):
             continue
+        _check_pairs(block, part_text, part, problems)
         if part == "srs":
             for section in _entries(block, "sections", "srs.sections", problems):
                 place = f"srs.sections, раздел {section.get('id') if isinstance(section, dict) else section}"
-                _check_keys(section, SECTION_KEYS, place, problems)
+                if _check_keys(section, SECTION_KEYS, place, problems):
+                    _check_pairs(section, SECTION_TEXT, place, problems)
         for gap in _entries(block, "numbering_gaps", f"{part}.numbering_gaps", problems):
             place = f"{part}.numbering_gaps, пропуск {gap.get('ids') if isinstance(gap, dict) else gap}"
-            _check_keys(gap, GAP_KEYS, place, problems)
+            if _check_keys(gap, GAP_KEYS, place, problems):
+                _check_pairs(gap, GAP_TEXT, place, problems)
         for entry in _entries(block, items_key, f"{part}.{items_key}", problems):
             place = f"{part}.{items_key}, {entry.get('id') if isinstance(entry, dict) else entry}"
             if _check_keys(entry, item_keys, place, problems):
+                _check_pairs(entry, item_text, place, problems)
                 _check_flag(entry, "testable", place, problems)
                 _check_revisit(entry, "testable", place, problems)
 
@@ -292,6 +328,7 @@ def validate_index(index: object) -> None:
         place = f"api_checks, проверка {entry.get('id') if isinstance(entry, dict) else entry}"
         if not _check_keys(entry, API_CHECK_KEYS, place, problems):
             continue
+        _check_pairs(entry, API_CHECK_TEXT, place, problems)
         _check_flag(entry, "applicable", place, problems)
         _check_revisit(entry, "applicable", place, problems)
         if entry.get("applicable") is False and "partial" in entry:
