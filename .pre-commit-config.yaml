@@ -88,7 +88,7 @@ repos:
         pass_filenames: false
         files: (^docker-compose.*\.ya?ml$|^ci/check_selenium_images\.py$)
 
-      # docs/coverage.md актуален: та же проверка, что в job Lint, но до коммита — иначе
+      # docs/coverage.md и docs/coverage.ru.md актуальны: та же проверка, что в job Lint, но до коммита — иначе
       # устаревшая матрица всплыла бы только в CI. Тесты не запускаются, только собираются
       # (логи logs/*.log при этом не трогаются, см. pytest_configure в conftest.py).
       # pass_filenames: false — матрица строится по всему набору тестов сразу.
@@ -97,8 +97,8 @@ repos:
       # таблиц) и tests.yml (выражения -m и браузеры для цифр конвейера в README).
       # language: system — нужны pytest и pyyaml из .venv, как и хукам ruff
       - id: coverage-matrix
-        name: coverage matrix docs/coverage.md and README numbers are up to date
+        name: coverage matrices docs/coverage.md, docs/coverage.ru.md and README numbers are up to date
         entry: python ci/coverage_matrix.py --check
         language: system
         pass_filenames: false
-        files: (^(tests|api_tests|data)/|^docs/(requirements_index\.yml|coverage\.md)$|^ci/coverage_matrix\.py$|^conftest\.py$|^pytest\.ini$|^README\.md$|^\.github/workflows/tests\.yml$)
+        files: (^(tests|api_tests|data)/|^docs/(requirements_index\.yml|coverage\.md|coverage\.ru\.md)$|^ci/coverage_matrix\.py$|^conftest\.py$|^pytest\.ini$|^README\.md$|^\.github/workflows/tests\.yml$)

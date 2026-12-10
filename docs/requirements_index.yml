@@ -14,422 +14,583 @@
 # revisit — при каком изменении пункт надо перепроверить. Обязателен у непроверяемых (testable: false),
 # неприменимых (applicable: false) и частичных (partial) пунктов и запрещён у остальных:
 # без него «непроверяемо» становится вечным, даже когда причина уже исчезла.
+#
+# Каждое текстовое поле — пара: русский оригинал и английский текст с суффиксом _en
+# (summary_en, title_en, note_en, reason_en, revisit_en, partial_en, document_en).
+# Русский идёт в docs/coverage.ru.md, английский — в docs/coverage.md (на неё ссылается README).
+# Поменял русский — поменяй и _en: поле без пары (и пара без поля) — ошибка генератора.
 
 srs:
   document: Phone Book SRS 2.0 (docs/requirements/, только локально)
+  document_en: Phone Book SRS 2.0 (docs/requirements/, local only)
   sections:
     - id: Customer
       title: "Регистрация пользователя: email и пароль (T1–T15)"
+      title_en: "User registration: email and password (T1–T15)"
     - id: New Contact
       title: "Создание контакта: правила полей (T16–T48)"
+      title_en: "Contact creation: field rules (T16–T48)"
     - id: Update Contact
       title: "Редактирование контакта: правила полей (T54–T86)"
+      title_en: "Contact editing: field rules (T54–T86)"
     - id: Login
       title: "Регистрация и вход: сообщения об ошибках (F1–F4)"
+      title_en: "Registration and login: error messages (F1–F4)"
     - id: Add
       title: "Добавление контакта: сообщения об ошибках (F5–F9)"
+      title_en: "Adding a contact: error messages (F5–F9)"
     - id: Update
       title: "Редактирование контакта: невалидные данные не сохраняются (F10–F14)"
+      title_en: "Contact editing: invalid data is not saved (F10–F14)"
     - id: Manager
       title: "Действия менеджера (F15–F16)"
+      title_en: Manager actions (F15–F16)
   # Пропуски в нумерации самого документа: это не потерянные требования
   numbering_gaps:
     - ids: T49–T53
       note: В SRS этих номеров нет — после T48 сразу идёт T54
+      note_en: These numbers are not in the SRS — T48 is followed directly by T54
 
   requirements:
   # ---------- Customer: регистрация (T1–T15) ----------
   - id: T1
     section: Customer
     summary: Email при регистрации обязателен
+    summary_en: Email is required at registration
   - id: T2
     section: Customer
     summary: Email при регистрации не может быть пустым
+    summary_en: Email at registration cannot be empty
   - id: T3
     section: Customer
     summary: В email ровно один символ @
+    summary_en: Email contains exactly one @ symbol
   - id: T4
     section: Customer
     summary: До @ есть хотя бы один символ
+    summary_en: There is at least one character before @
   - id: T5
     section: Customer
     summary: После @ есть хотя бы один символ
+    summary_en: There is at least one character after @
   - id: T6
     section: Customer
     summary: Буквы в email — только латиница
+    summary_en: Letters in the email are Latin only
   - id: T7
     section: Customer
     summary: Пароль при регистрации обязателен
+    summary_en: Password is required at registration
   - id: T8
     section: Customer
     summary: Пароль не может быть пустым
+    summary_en: Password cannot be empty
   - id: T9
     section: Customer
     summary: "В пароле есть хотя бы один спецсимвол из набора @ $ # ^ & * !"
+    summary_en: "Password contains at least one special character from the set @ $ # ^ & * !"
   - id: T10
     section: Customer
     summary: Буквы в пароле — только латиница
+    summary_en: Letters in the password are Latin only
   - id: T11
     section: Customer
     summary: В пароле есть хотя бы одна заглавная буква
+    summary_en: Password contains at least one uppercase letter
   - id: T12
     section: Customer
     summary: В пароле есть хотя бы одна строчная буква
+    summary_en: Password contains at least one lowercase letter
   - id: T13
     section: Customer
     summary: В пароле есть хотя бы одна цифра
+    summary_en: Password contains at least one digit
   - id: T14
     section: Customer
     summary: Длина пароля — не меньше 8 символов
+    summary_en: Password is at least 8 characters long
   - id: T15
     section: Customer
     summary: Длина пароля — не больше 15 символов
+    summary_en: Password is at most 15 characters long
   # ---------- New Contact: создание контакта (T16–T48) ----------
   - id: T16
     section: New Contact
     summary: Имя контакта обязательно
+    summary_en: Contact name is required
   - id: T17
     section: New Contact
     summary: Имя не может быть пустым
+    summary_en: Name cannot be empty
   - id: T18
     section: New Contact
     summary: В имени допускаются цифры
+    summary_en: Digits are allowed in the name
   - id: T19
     section: New Contact
     summary: В имени допускаются спецсимволы
+    summary_en: Special characters are allowed in the name
   - id: T20
     section: New Contact
     summary: Имя — не короче 1 символа
+    summary_en: Name is at least 1 character long
   - id: T21
     section: New Contact
     summary: Фамилия обязательна
+    summary_en: Last name is required
   - id: T22
     section: New Contact
     summary: Фамилия не может быть пустой
+    summary_en: Last name cannot be empty
     note: "в SRS опечатка: «Contact name» вместо фамилии"
+    note_en: 'SRS typo: "Contact name" instead of the last name'
   - id: T23
     section: New Contact
     summary: В фамилии допускаются цифры
+    summary_en: Digits are allowed in the last name
   - id: T24
     section: New Contact
     summary: В фамилии допускаются спецсимволы
+    summary_en: Special characters are allowed in the last name
   - id: T25
     section: New Contact
     summary: Фамилия — не короче 1 символа
+    summary_en: Last name is at least 1 character long
   - id: T26
     section: New Contact
     summary: Email контакта обязателен
+    summary_en: Contact email is required
     note: "в SRS опечатка: «Customer email» вместо email контакта"
+    note_en: 'SRS typo: "Customer email" instead of the contact email'
   - id: T27
     section: New Contact
     summary: Email контакта не может быть пустым
+    summary_en: Contact email cannot be empty
   - id: T28
     section: New Contact
     summary: В email контакта ровно один символ @
+    summary_en: Contact email contains exactly one @ symbol
   - id: T29
     section: New Contact
     summary: До @ есть хотя бы один символ
+    summary_en: There is at least one character before @
   - id: T30
     section: New Contact
     summary: После @ есть хотя бы один символ
+    summary_en: There is at least one character after @
   - id: T31
     section: New Contact
     summary: Буквы в email контакта — только латиница
+    summary_en: Letters in the contact email are Latin only
   - id: T32
     section: New Contact
     summary: Email не совпадает с email ранее созданного контакта
+    summary_en: Email does not match the email of a previously created contact
   - id: T33
     section: New Contact
     summary: Адрес обязателен
+    summary_en: Address is required
   - id: T34
     section: New Contact
     summary: Адрес не может быть пустым
+    summary_en: Address cannot be empty
   - id: T35
     section: New Contact
     summary: В адресе допускаются цифры
+    summary_en: Digits are allowed in the address
   - id: T36
     section: New Contact
     summary: В адресе допускаются спецсимволы
+    summary_en: Special characters are allowed in the address
   - id: T37
     section: New Contact
     summary: Адрес — не короче 1 символа
+    summary_en: Address is at least 1 character long
     note: "в SRS опечатка: «Contact name» вместо адреса"
+    note_en: 'SRS typo: "Contact name" instead of the address'
   - id: T38
     section: New Contact
     summary: Телефон обязателен
+    summary_en: Phone is required
     note: "в SRS опечатка: «Phone Number address»"
+    note_en: 'SRS typo: "Phone Number address"'
   - id: T39
     section: New Contact
     summary: Телефон не может быть пустым
+    summary_en: Phone cannot be empty
   - id: T40
     section: New Contact
     summary: Телефон состоит только из цифр
+    summary_en: Phone consists of digits only
   - id: T41
     section: New Contact
     summary: Телефон — не короче 10 цифр
+    summary_en: Phone has at least 10 digits
   - id: T42
     section: New Contact
     summary: Телефон — не длиннее 15 цифр
+    summary_en: Phone has at most 15 digits
   - id: T43
     section: New Contact
     summary: Спецсимволы в телефоне запрещены
+    summary_en: Special characters in the phone are not allowed
   - id: T44
     section: New Contact
     summary: Буквы в телефоне запрещены
+    summary_en: Letters in the phone are not allowed
   - id: T45
     section: New Contact
     summary: Телефон не совпадает с телефоном ранее созданного контакта
+    summary_en: Phone does not match the phone of a previously created contact
   - id: T46
     section: New Contact
     summary: Описание необязательно
+    summary_en: Description is optional
   - id: T47
     section: New Contact
     summary: В описании допускаются цифры
+    summary_en: Digits are allowed in the description
   - id: T48
     section: New Contact
     summary: В описании допускаются спецсимволы и цифры
+    summary_en: Special characters and digits are allowed in the description
   # ---------- Update Contact: редактирование контакта (T54–T86) ----------
   - id: T54
     section: Update Contact
     summary: Имя контакта обязательно
+    summary_en: Contact name is required
   - id: T55
     section: Update Contact
     summary: Имя не может быть пустым
+    summary_en: Name cannot be empty
   - id: T56
     section: Update Contact
     summary: В имени допускаются цифры
+    summary_en: Digits are allowed in the name
   - id: T57
     section: Update Contact
     summary: В имени допускаются спецсимволы
+    summary_en: Special characters are allowed in the name
   - id: T58
     section: Update Contact
     summary: Имя — не короче 1 символа
+    summary_en: Name is at least 1 character long
   - id: T59
     section: Update Contact
     summary: Фамилия обязательна
+    summary_en: Last name is required
   - id: T60
     section: Update Contact
     summary: Фамилия не может быть пустой
+    summary_en: Last name cannot be empty
   - id: T61
     section: Update Contact
     summary: В фамилии допускаются цифры
+    summary_en: Digits are allowed in the last name
   - id: T62
     section: Update Contact
     summary: В фамилии допускаются спецсимволы
+    summary_en: Special characters are allowed in the last name
   - id: T63
     section: Update Contact
     summary: Фамилия — не короче 1 символа
+    summary_en: Last name is at least 1 character long
   - id: T64
     section: Update Contact
     summary: Email контакта обязателен
+    summary_en: Contact email is required
     note: "в SRS опечатка: «Customer email» вместо email контакта"
+    note_en: 'SRS typo: "Customer email" instead of the contact email'
   - id: T65
     section: Update Contact
     summary: Email контакта не может быть пустым
+    summary_en: Contact email cannot be empty
   - id: T66
     section: Update Contact
     summary: В email контакта ровно один символ @
+    summary_en: Contact email contains exactly one @ symbol
   - id: T67
     section: Update Contact
     summary: До @ есть хотя бы один символ
+    summary_en: There is at least one character before @
   - id: T68
     section: Update Contact
     summary: После @ есть хотя бы один символ
+    summary_en: There is at least one character after @
   - id: T69
     section: Update Contact
     summary: Буквы в email контакта — только латиница
+    summary_en: Letters in the contact email are Latin only
   - id: T70
     section: Update Contact
     summary: Email не совпадает с email ранее созданного контакта
+    summary_en: Email does not match the email of a previously created contact
   - id: T71
     section: Update Contact
     summary: Адрес обязателен
+    summary_en: Address is required
   - id: T72
     section: Update Contact
     summary: Адрес не может быть пустым
+    summary_en: Address cannot be empty
   - id: T73
     section: Update Contact
     summary: В адресе допускаются цифры
+    summary_en: Digits are allowed in the address
   - id: T74
     section: Update Contact
     summary: В адресе допускаются спецсимволы
+    summary_en: Special characters are allowed in the address
   - id: T75
     section: Update Contact
     summary: Адрес — не короче 1 символа
+    summary_en: Address is at least 1 character long
   - id: T76
     section: Update Contact
     summary: Телефон обязателен
+    summary_en: Phone is required
     note: "в SRS опечатка: «Phone Number address»"
+    note_en: 'SRS typo: "Phone Number address"'
   - id: T77
     section: Update Contact
     summary: Телефон не может быть пустым
+    summary_en: Phone cannot be empty
   - id: T78
     section: Update Contact
     summary: Телефон состоит только из цифр
+    summary_en: Phone consists of digits only
   - id: T79
     section: Update Contact
     summary: Телефон — не короче 10 цифр
+    summary_en: Phone has at least 10 digits
   - id: T80
     section: Update Contact
     summary: Телефон — не длиннее 15 цифр
+    summary_en: Phone has at most 15 digits
   - id: T81
     section: Update Contact
     summary: Спецсимволы в телефоне запрещены
+    summary_en: Special characters in the phone are not allowed
   - id: T82
     section: Update Contact
     summary: Буквы в телефоне запрещены
+    summary_en: Letters in the phone are not allowed
   - id: T83
     section: Update Contact
     summary: Телефон не совпадает с телефоном ранее созданного контакта
+    summary_en: Phone does not match the phone of a previously created contact
   - id: T84
     section: Update Contact
     summary: Описание необязательно
+    summary_en: Description is optional
   - id: T85
     section: Update Contact
     summary: В описании допускаются цифры
+    summary_en: Digits are allowed in the description
   - id: T86
     section: Update Contact
     summary: В описании допускаются спецсимволы
+    summary_en: Special characters are allowed in the description
   # ---------- Login: регистрация и вход, сообщения (F1–F4) ----------
   - id: F1
     section: Login
     summary: "Невалидные данные при регистрации — сообщение «Wrong email or password»"
+    summary_en: Invalid data at registration — message "Wrong email or password"
   - id: F2
     section: Login
     summary: "Невалидные данные при входе — сообщение «Wrong email or password»"
+    summary_en: Invalid data at login — message "Wrong email or password"
   - id: F3
     section: Login
     summary: "Регистрация уже существующего пользователя — сообщение «User already exists»"
+    summary_en: Registration of an existing user — message "User already exists"
   - id: F4
     section: Login
     summary: "Вход незарегистрированного пользователя — сообщение «Wrong email or password»"
+    summary_en: Login of an unregistered user — message "Wrong email or password"
   # ---------- Add: добавление контакта, сообщения (F5–F9) ----------
   - id: F5
     section: Add
     summary: "Пустое имя — сообщение «Name cannot be empty!»"
+    summary_en: Empty name — message "Name cannot be empty!"
   - id: F6
     section: Add
     summary: "Пустая фамилия — сообщение «Last Name cannot be empty!»"
+    summary_en: Empty last name — message "Last Name cannot be empty!"
   - id: F7
     section: Add
     summary: "Некорректный email — сообщение «Email not valid: must have format email!»"
+    summary_en: 'Invalid email — message "Email not valid: must have format email!"'
   - id: F8
     section: Add
     summary: "Некорректный телефон — сообщение о том, что нужны только цифры, длина от 10 до 15"
+    summary_en: Invalid phone — message that only digits are allowed, 10 to 15 long
   - id: F9
     section: Add
     summary: "Пустой адрес — сообщение «Address cannot be empty!»"
+    summary_en: Empty address — message "Address cannot be empty!"
   # ---------- Update: редактирование, невалидное не сохраняется (F10–F14) ----------
   # Все F10–F14 в SRS заканчиваются словами «to the name field» — копипаст, смысл — по названию поля
   - id: F10
     section: Update
     summary: Очищенное имя при редактировании не сохраняется
+    summary_en: Cleared name is not saved on edit
   - id: F11
     section: Update
     summary: Очищенная фамилия при редактировании не сохраняется
+    summary_en: Cleared last name is not saved on edit
   - id: F12
     section: Update
     summary: Некорректный email при редактировании не сохраняется
+    summary_en: Invalid email is not saved on edit
   - id: F13
     section: Update
     summary: Некорректный телефон при редактировании не сохраняется
+    summary_en: Invalid phone is not saved on edit
   - id: F14
     section: Update
     summary: Очищенный адрес при редактировании не сохраняется
+    summary_en: Cleared address is not saved on edit
   # ---------- Manager (F15–F16) ----------
   - id: F15
     section: Manager
     summary: "Менеджер удаляет контакт по несуществующему id — сообщение «Contact does not exist!»"
+    summary_en: Manager deletes a contact by a nonexistent id — message "Contact does not exist!"
     testable: false
     reason: Роль Manager — учётной записи менеджера у проекта нет
+    reason_en: Manager role — the project has no Manager account
     revisit: у проекта появится учётная запись с ролью Manager
+    revisit_en: the project gets an account with the Manager role
   - id: F16
     section: Manager
     summary: "Менеджер удаляет все контакты с неверным токеном — сообщение «Wrong authorization token!»"
+    summary_en: Manager deletes all contacts with a wrong token — message "Wrong authorization token!"
     testable: false
     reason: Роль Manager — учётной записи менеджера у проекта нет
+    reason_en: Manager role — the project has no Manager account
     revisit: у проекта появится учётная запись с ролью Manager
+    revisit_en: the project gets an account with the Manager role
 
 std:
   document: Phone Book STD (ручные тест-кейсы)
+  document_en: Phone Book STD (manual test cases)
   numbering_gaps:
     - ids: TC-0010
       note: В STD этого номера нет — после TC-0009 сразу идёт TC-0011
+      note_en: This number is not in the STD — TC-0009 is followed directly by TC-0011
     - ids: TC-0020
       note: В STD этого номера нет — после TC-0019 сразу идёт TC-0021
+      note_en: This number is not in the STD — TC-0019 is followed directly by TC-0021
   cases:
     - id: TC-0001
       title: Незарегистрированный пользователь регистрируется с валидными данными
+      title_en: An unregistered user registers with valid data
     - id: TC-0002
       title: Регистрация с невалидным email и валидным паролем отклоняется
+      title_en: Registration with an invalid email and a valid password is rejected
     - id: TC-0003
       title: Регистрация с валидным email и невалидным паролем отклоняется
+      title_en: Registration with a valid email and an invalid password is rejected
     - id: TC-0004
       title: Повторная регистрация с уже зарегистрированными данными отклоняется
+      title_en: Repeated registration with already registered data is rejected
     - id: TC-0005
       title: Зарегистрированный пользователь входит с валидными данными
+      title_en: A registered user logs in with valid data
     - id: TC-0006
       title: Вход с верным email и неверным паролем отклоняется
+      title_en: Login with a correct email and a wrong password is rejected
     - id: TC-0007
       title: Вход с невалидным email и верным паролем отклоняется
+      title_en: Login with an invalid email and a correct password is rejected
     - id: TC-0008
       title: Незарегистрированный пользователь не может войти
+      title_en: An unregistered user cannot log in
     - id: TC-0009
       title: Авторизованный пользователь выходит из системы
+      title_en: An authorized user logs out
     - id: TC-0011
       title: Добавление контакта со всеми полями
+      title_en: Adding a contact with all fields
       note: в STD название обрезано
+      note_en: the title is truncated in the STD
     - id: TC-0012
       title: Добавление контакта только с обязательными полями
+      title_en: Adding a contact with required fields only
     - id: TC-0013
       title: Контакт с невалидным именем не добавляется
+      title_en: A contact with an invalid name is not added
     - id: TC-0014
       title: Контакт с невалидной фамилией не добавляется
+      title_en: A contact with an invalid last name is not added
     - id: TC-0015
       title: Контакт с невалидным email не добавляется
+      title_en: A contact with an invalid email is not added
     - id: TC-0016
       title: Контакт с невалидным телефоном не добавляется
+      title_en: A contact with an invalid phone is not added
     - id: TC-0017
       title: Контакт с невалидным адресом не добавляется
+      title_en: A contact with an invalid address is not added
     - id: TC-0018
       title: Контакт с повторяющимся email не добавляется
+      title_en: A contact with a duplicate email is not added
     - id: TC-0019
       title: Контакт с повторяющимся телефоном не добавляется
+      title_en: A contact with a duplicate phone is not added
     - id: TC-0021
       title: Изменение только имени на валидное
+      title_en: Changing only the name to a valid one
     - id: TC-0022
       title: Изменение только фамилии на валидную
+      title_en: Changing only the last name to a valid one
     - id: TC-0023
       title: Изменение только email на валидный
+      title_en: Changing only the email to a valid one
     - id: TC-0024
       title: Изменение только телефона на валидный
+      title_en: Changing only the phone to a valid one
     - id: TC-0025
       title: Изменение только адреса на валидный
+      title_en: Changing only the address to a valid one
     - id: TC-0026
       title: Изменение только описания на валидное
+      title_en: Changing only the description to a valid one
     - id: TC-0027
       title: Изменение всех полей на валидные
+      title_en: Changing all fields to valid ones
     - id: TC-0028
       title: Имя, изменённое на некорректное, не сохраняется
+      title_en: A name changed to an invalid one is not saved
     - id: TC-0029
       title: Фамилия, изменённая на некорректную, не сохраняется
+      title_en: A last name changed to an invalid one is not saved
     - id: TC-0030
       title: Email, изменённый на некорректный, не сохраняется
+      title_en: An email changed to an invalid one is not saved
     - id: TC-0031
       title: Телефон, изменённый на некорректный, не сохраняется
+      title_en: A phone changed to an invalid one is not saved
     - id: TC-0032
       title: Описание, изменённое на некорректное, не сохраняется
+      title_en: A description changed to an invalid one is not saved
       testable: false
       reason: "Противоречит SRS T84–T86: описание необязательно и допускает любые символы — некорректного описания не бывает"
+      reason_en: "Contradicts SRS T84–T86: the description is optional and allows any characters — there is no invalid description"
       revisit: STD или SRS изменят правило для описания контакта (T84–T86)
+      revisit_en: the STD or SRS changes the rule for the contact description (T84–T86)
     - id: TC-0033
       title: Адрес, изменённый на некорректный, не сохраняется
+      title_en: An address changed to an invalid one is not saved
     - id: TC-0034
       title: Email, совпадающий с email другого контакта, при редактировании не сохраняется
+      title_en: An email matching another contact's email is not saved on edit
     - id: TC-0035
       title: Телефон, совпадающий с телефоном другого контакта, при редактировании не сохраняется
+      title_en: A phone matching another contact's phone is not saved on edit
     - id: TC-0036
       title: Удаление существующего контакта
+      title_en: Deleting an existing contact
 
 # Статья «Как тестировать API: 20 проверок» (Хабр, Нетология). Названия — пересказ.
 # applicable: false + reason — проверка не имеет смысла для нашего API;
@@ -438,52 +599,82 @@ std:
 api_checks:
   - id: 1
     title: Код успешного ответа соответствует контракту
+    title_en: Success response code matches the contract
   - id: 2
     title: "Структура ответа: обязательные поля на месте, лишних нет"
+    title_en: "Response structure: required fields are present, no extra ones"
     note: >-
       Swagger не запрещает дополнительные свойства, поэтому «лишние» поля контракт не нарушают;
       обязательные поля и типы проверяет JSON Schema
+    note_en: >-
+      Swagger does not forbid additional properties, so "extra" fields do not break the contract;
+      JSON Schema checks required fields and types
   - id: 3
     title: Типы и форматы полей ответа
+    title_en: Types and formats of response fields
   - id: 4
     title: Значения в ответе соответствуют запросу и данным системы
+    title_en: Response values match the request and the system data
   - id: 5
     title: Бизнес-логика ответа; в ответах нет закрытых данных (пароли, хеши, лишние поля)
+    title_en: Response business logic; responses contain no private data (passwords, hashes, extra fields)
   - id: 6
     title: Обязательные поля запроса
+    title_en: Required request fields
   - id: 7
     title: Пустые строки, строки из пробелов, null
+    title_en: Empty strings, whitespace-only strings, null
   - id: 8
     title: Неверный тип или формат входных данных — без молчаливого приведения
+    title_en: Wrong input type or format — without silent coercion
   - id: 9
     title: Граничные значения и классы эквивалентности
+    title_en: Boundary values and equivalence classes
   - id: 10
     title: "Неизвестные и серверные поля в запросе: клиент не меняет защищённые свойства"
+    title_en: "Unknown and server-side fields in the request: the client does not change protected properties"
     note: >-
       Неизвестные поля Swagger не запрещает — их игнорирование нормально; подмену серверного
       поля id проверяет тест mass assignment
+    note_en: >-
+      Swagger does not forbid unknown fields, so ignoring them is fine; the mass assignment test
+      checks substitution of the server-side id field
   - id: 11
     title: Свой корректный код ошибки для каждой причины
+    title_en: A distinct correct error code for each cause
   - id: 12
     title: "Тело ошибки: стабильная структура, status в теле равен HTTP-статусу"
+    title_en: "Error body: stable structure, status in the body equals the HTTP status"
   - id: 13
     title: Ошибка не раскрывает стек, SQL, пути, секреты
+    title_en: Errors do not expose stack traces, SQL, paths or secrets
   - id: 14
     title: "Аутентификация: токена нет, токен испорчен, токен истёк"
+    title_en: "Authentication: no token, corrupted token, expired token"
     partial: Истёкший токен получить нельзя — срок жизни токена нами не управляется
+    partial_en: An expired token cannot be obtained — we do not control the token lifetime
     revisit: появится способ получить истёкший токен — управляемый срок жизни или тестовый эндпоинт
+    revisit_en: a way to get an expired token appears — a controllable lifetime or a test endpoint
   - id: 15
     title: "Доступ к чужому объекту (BOLA): чтение, изменение, удаление"
+    title_en: "Access to another user's object (BOLA): read, update, delete"
   - id: 16
     title: Доступ к функции по роли (BFLA)
+    title_en: Role-based access to functions (BFLA)
   - id: 17
     title: Состояние объекта после операции
+    title_en: Object state after the operation
   - id: 18
     title: Побочные эффекты в связанных сущностях
+    title_en: Side effects in related entities
     applicable: false
     reason: В нашем API нет связанных сущностей (склада, платежей и т.п.) — только контакты пользователя
+    reason_en: Our API has no related entities (stock, payments, etc.) — only the user's contacts
     revisit: в API появятся сущности, связанные с контактами
+    revisit_en: the API gets entities related to contacts
   - id: 19
     title: Повтор запроса и идемпотентность
+    title_en: Request repeats and idempotency
   - id: 20
     title: Согласованность эндпоинтов в цепочке операций
+    title_en: Consistency of endpoints in a chain of operations

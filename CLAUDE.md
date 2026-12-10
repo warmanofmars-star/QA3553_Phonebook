@@ -122,10 +122,15 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   (и его хук pre-commit) логи не трогают.
 - **Матрица покрытия:** после изменения тегов тестов, `data/known_bugs.py`, `data/observations.py`,
   `docs/requirements_index.yml` или разбиения в `.github/workflows/tests.yml` — `python ci/coverage_matrix.py`,
-  и `docs/coverage.md` и `README.md` в тот же коммит (хук pre-commit `coverage-matrix` и job Lint
-  проверят `--check`). Справочник проверяется закрыто: неизвестный ключ или флаг не bool — ошибка;
-  новый ключ — сначала в константы генератора. `revisit` обязателен у пунктов с `testable: false`,
-  `applicable: false` или `partial` (и запрещён у остальных); `fixed_when` — у каждого наблюдения.
+  и `docs/coverage.md`, `docs/coverage.ru.md` и `README.md` в тот же коммит (хук pre-commit
+  `coverage-matrix` и job Lint проверят `--check`). Матрица — в двух версиях: `docs/coverage.md`
+  (английская, на неё ссылается README) и `docs/coverage.ru.md` (русская); обе генерирует один скрипт,
+  обе коммитятся вместе. Справочник проверяется закрыто: неизвестный ключ или флаг не bool — ошибка;
+  новый ключ — сначала в константы генератора. Как и у реестров, каждое текстовое поле справочника —
+  пара: русский оригинал и `_en` (`summary_en`, `title_en`, `note_en`...), правятся вместе; поле без
+  пары или пара без поля — ошибка генератора. Подписи генератора — словарь `LABELS` на два языка.
+  `revisit` обязателен у пунктов с `testable: false`, `applicable: false` или `partial` (и запрещён
+  у остальных); `fixed_when` — у каждого наблюдения.
 - **README тоже генерируется:** текст между `<!-- generated:NAME -->` и `<!-- /generated:NAME -->`
   руками не правится — только генератором. Таблицы багов и наблюдений (`generated:known_bugs`,
   `generated:observations`) тоже генерируются — из реестров, в порядке словаря. У реестров каждое
