@@ -33,7 +33,8 @@ STD cases (`TC-0012`) and API checks (`API-CHECK-15`) they verify.
 
 ## Coverage
 
-The requirements coverage matrix — **[docs/coverage.md](docs/coverage.md)** — is generated from the test tags
+The requirements coverage matrix — **[docs/coverage.md](docs/coverage.md)** (Russian version:
+[docs/coverage.ru.md](docs/coverage.ru.md)) — is generated from the test tags
 by [`ci/coverage_matrix.py`](ci/coverage_matrix.py) (tests are collected, not run); requirement summaries live in
 [`docs/requirements_index.yml`](docs/requirements_index.yml). CI fails if the matrix or the numbers in this README are out of date.
 

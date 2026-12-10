@@ -34,8 +34,9 @@
      (source_en, description_en, rationale_en, fixed_when_en). Английский идёт в таблицу
      README, её генерирует ci/coverage_matrix.py. Поменял русский — поменяй и _en: иначе
      README тихо устареет. fixed_when_en так же проверяем, как оригинал. Значений по
-     умолчанию нет — запись без перевода не импортируется. Причина xfail в отчёте
-     по-прежнему берётся из русских полей.
+     умолчанию нет — запись без перевода не импортируется. Причина xfail в отчёте Allure
+     тоже английская: "[OBS-KEY] <description_en>. Not a requirement violation, but an
+     expectation: <source_en>".
 """
 
 from dataclasses import dataclass
@@ -155,5 +156,5 @@ def observation(key: str) -> pytest.MarkDecorator:
     return pytest.mark.xfail(
         strict=True,
         raises=AssertionError,
-        reason=f"[OBS-{key}] {item.description}. Не нарушение требования, а ожидание: {item.source}",
+        reason=f"[OBS-{key}] {item.description_en}. Not a requirement violation, but an expectation: {item.source_en}",
     )

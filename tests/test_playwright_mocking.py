@@ -24,7 +24,7 @@ FAKE = Contact(
 @allure.epic("Playwright Testing")
 @allure.feature("Network Interception")
 @allure.story("Mocking Contacts List")
-@allure.title("Изоляция UI: подмена ответа бэкенда (Mocking)")
+@allure.title("UI isolation: mocked backend response")
 def test_mock_contacts_list(page: Page, network_faults, temp_user):
     """UI корректно отрисовывает данные, которые вернул бэкенд.
 

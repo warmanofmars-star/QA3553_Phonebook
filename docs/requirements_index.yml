@@ -185,7 +185,7 @@ srs:
   - id: T32
     section: New Contact
     summary: Email не совпадает с email ранее созданного контакта
-    summary_en: Email does not match the email of a previously created contact
+    summary_en: "Email is unique: no existing contact has the same email"
   - id: T33
     section: New Contact
     summary: Адрес обязателен
@@ -241,7 +241,7 @@ srs:
   - id: T45
     section: New Contact
     summary: Телефон не совпадает с телефоном ранее созданного контакта
-    summary_en: Phone does not match the phone of a previously created contact
+    summary_en: "Phone is unique: no existing contact has the same phone"
   - id: T46
     section: New Contact
     summary: Описание необязательно
@@ -324,7 +324,7 @@ srs:
   - id: T70
     section: Update Contact
     summary: Email не совпадает с email ранее созданного контакта
-    summary_en: Email does not match the email of a previously created contact
+    summary_en: "Email is unique: no existing contact has the same email"
   - id: T71
     section: Update Contact
     summary: Адрес обязателен
@@ -378,7 +378,7 @@ srs:
   - id: T83
     section: Update Contact
     summary: Телефон не совпадает с телефоном ранее созданного контакта
-    summary_en: Phone does not match the phone of a previously created contact
+    summary_en: "Phone is unique: no existing contact has the same phone"
   - id: T84
     section: Update Contact
     summary: Описание необязательно
@@ -458,7 +458,7 @@ srs:
     summary_en: Manager deletes a contact by a nonexistent id — message "Contact does not exist!"
     testable: false
     reason: Роль Manager — учётной записи менеджера у проекта нет
-    reason_en: Manager role — the project has no Manager account
+    reason_en: The project has no account with the Manager role
     revisit: у проекта появится учётная запись с ролью Manager
     revisit_en: the project gets an account with the Manager role
   - id: F16
@@ -467,7 +467,7 @@ srs:
     summary_en: Manager deletes all contacts with a wrong token — message "Wrong authorization token!"
     testable: false
     reason: Роль Manager — учётной записи менеджера у проекта нет
-    reason_en: Manager role — the project has no Manager account
+    reason_en: The project has no account with the Manager role
     revisit: у проекта появится учётная запись с ролью Manager
     revisit_en: the project gets an account with the Manager role
 

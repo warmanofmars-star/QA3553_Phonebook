@@ -68,7 +68,7 @@ Covered — the item has at least one automated test (✅ and 🐞). Automated t
 | T29 | There is at least one character before @ | `test_api_contact_field_validation` [email-min-a@b, email-nothing-before-at] | ✅ covered |
 | T30 | There is at least one character after @ | `test_api_contact_field_validation` [email-min-a@b, email-nothing-after-at] | ✅ covered |
 | T31 | Letters in the contact email are Latin only | `test_api_contact_field_validation` [email-cyrillic] | 🐞 covered, known bug `EMAIL_NON_LATIN_ALLOWED` |
-| T32 | Email does not match the email of a previously created contact | `test_api_add_contact_duplicate` [email] | 🐞 covered, known bug `DUPLICATE_CONTACT` |
+| T32 | Email is unique: no existing contact has the same email | `test_api_add_contact_duplicate` [email] | 🐞 covered, known bug `DUPLICATE_CONTACT` |
 | T33 | Address is required | `test_api_contact_field_validation` [address-null] | ✅ covered |
 | T34 | Address cannot be empty | `test_api_contact_field_validation` [address-spaces] | ✅ covered |
 | T35 | Digits are allowed in the address | `test_api_contact_field_validation` [address-digits] | ✅ covered |
@@ -81,7 +81,7 @@ Covered — the item has at least one automated test (✅ and 🐞). Automated t
 | T42 | Phone has at most 15 digits | `test_api_contact_field_validation` [phone-len-15, phone-len-16] | ✅ covered |
 | T43 | Special characters in the phone are not allowed | `test_api_contact_field_validation` [phone-plus, phone-dash] | ✅ covered |
 | T44 | Letters in the phone are not allowed | `test_api_contact_field_validation` [phone-letters] | ✅ covered |
-| T45 | Phone does not match the phone of a previously created contact | `test_api_add_contact_duplicate` [phone]<br>`test_add_contact_duplicate_phone`<br>`test_double_click_creates_one_contact` | 🐞 covered, known bug `DUPLICATE_CONTACT` |
+| T45 | Phone is unique: no existing contact has the same phone | `test_api_add_contact_duplicate` [phone]<br>`test_add_contact_duplicate_phone`<br>`test_double_click_creates_one_contact` | 🐞 covered, known bug `DUPLICATE_CONTACT` |
 | T46 | Description is optional | `test_add_contact_success_required_fields_only` | ✅ covered |
 | T47 | Digits are allowed in the description | `test_api_contact_field_validation` [description-digits] | ✅ covered |
 | T48 | Special characters and digits are allowed in the description | `test_api_contact_field_validation` [description-special] | ✅ covered |
@@ -106,7 +106,7 @@ Covered — the item has at least one automated test (✅ and 🐞). Automated t
 | T67 | There is at least one character before @ | `test_api_update_contact_field_validation` [email-min-a@b, email-nothing-before-at] | ✅ covered |
 | T68 | There is at least one character after @ | `test_api_update_contact_field_validation` [email-min-a@b, email-nothing-after-at] | ✅ covered |
 | T69 | Letters in the contact email are Latin only | `test_api_update_contact_field_validation` [email-cyrillic] | 🐞 covered, known bug `EMAIL_NON_LATIN_ALLOWED` |
-| T70 | Email does not match the email of a previously created contact | `test_edit_contact_duplicate_email` | 🐞 covered, known bug `DUPLICATE_CONTACT` |
+| T70 | Email is unique: no existing contact has the same email | `test_edit_contact_duplicate_email` | 🐞 covered, known bug `DUPLICATE_CONTACT` |
 | T71 | Address is required | `test_api_update_contact_field_validation` [address-null, address-absent] | ✅ covered |
 | T72 | Address cannot be empty | `test_api_update_contact_field_validation` [address-spaces]<br>`test_edit_contact_clear_required_fields` [address]<br>`test_edit_contact_blank_address` | ✅ covered |
 | T73 | Digits are allowed in the address | `test_api_update_contact_field_validation` [address-digits] | ✅ covered |
@@ -119,7 +119,7 @@ Covered — the item has at least one automated test (✅ and 🐞). Automated t
 | T80 | Phone has at most 15 digits | `test_api_update_contact_field_validation` [phone-len-15, phone-len-16] | ✅ covered |
 | T81 | Special characters in the phone are not allowed | `test_api_update_contact_field_validation` [phone-plus, phone-dash] | ✅ covered |
 | T82 | Letters in the phone are not allowed | `test_api_update_contact_field_validation` [phone-letters] | ✅ covered |
-| T83 | Phone does not match the phone of a previously created contact | `test_edit_contact_duplicate_phone` | 🐞 covered, known bug `DUPLICATE_CONTACT` |
+| T83 | Phone is unique: no existing contact has the same phone | `test_edit_contact_duplicate_phone` | 🐞 covered, known bug `DUPLICATE_CONTACT` |
 | T84 | Description is optional | `test_api_update_contact_field_validation` [description-absent] | ✅ covered |
 | T85 | Digits are allowed in the description | `test_api_update_contact_field_validation` [description-digits] | ✅ covered |
 | T86 | Special characters are allowed in the description | `test_api_update_contact_field_validation` [description-special] | ✅ covered |
@@ -157,8 +157,8 @@ Covered — the item has at least one automated test (✅ and 🐞). Automated t
 
 | Item | Summary | Automated tests | Status |
 |---|---|---|---|
-| F15 | Manager deletes a contact by a nonexistent id — message "Contact does not exist!" | — | ⚪ not testable — Manager role — the project has no Manager account. Revisit when: the project gets an account with the Manager role |
-| F16 | Manager deletes all contacts with a wrong token — message "Wrong authorization token!" | — | ⚪ not testable — Manager role — the project has no Manager account. Revisit when: the project gets an account with the Manager role |
+| F15 | Manager deletes a contact by a nonexistent id — message "Contact does not exist!" | — | ⚪ not testable — The project has no account with the Manager role. Revisit when: the project gets an account with the Manager role |
+| F16 | Manager deletes all contacts with a wrong token — message "Wrong authorization token!" | — | ⚪ not testable — The project has no account with the Manager role. Revisit when: the project gets an account with the Manager role |
 
 ## STD test cases
 

@@ -37,6 +37,8 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
 
 - **Комментарии, docstring'и, сообщения в assert'ах и логах — на русском.** Комментарий объясняет,
   ПОЧЕМУ код такой, а не пересказывает его.
+- **В отчёте Allure по-английски:** названия (`allure.title` / `description` / `feature` / `story` / `epic`)
+  и причины xfail (из полей `*_en` реестров); шаги (`@step`, `allure.step`) и сообщения проверок пока по-русски.
 - **Коммиты — Conventional Commits** (`feat`, `fix`, `refactor`, `test`, `ci`, `build`, `chore`, `docs`),
   заголовок на английском, без даты.
 - **Переменные окружения читаются только в `config.py`.** Остальной код импортирует `settings`.
