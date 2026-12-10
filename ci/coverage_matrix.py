@@ -1,8 +1,12 @@
 """
-Матрица покрытия требований: docs/coverage.md из тегов автотестов и цифры в README.md.
+Матрица покрытия требований из тегов автотестов — на двух языках — и цифры в README.md.
 
-    python ci/coverage_matrix.py           # пересобрать docs/coverage.md и блоки README.md
-    python ci/coverage_matrix.py --check   # только проверить, что оба файла актуальны (для CI)
+    python ci/coverage_matrix.py           # пересобрать обе матрицы и блоки README.md
+    python ci/coverage_matrix.py --check   # только проверить, что все три файла актуальны (для CI)
+
+Матрица: docs/coverage.md — английская (на неё ссылается README), docs/coverage.ru.md — русская.
+Обе строятся из одних данных одним проходом, отличаются только текстами: подписи генератора —
+словарь LABELS, тексты справочника и реестров — русские поля или их пары *_en.
 
 Тесты НЕ запускаются: pytest только собирает их (как --collect-only), а генератор
 читает у каждого теста теги и маркеры известных багов. Поэтому матрица показывает,
@@ -59,7 +63,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX_PATH = ROOT / "docs" / "requirements_index.yml"
-OUTPUT_PATH = ROOT / "docs" / "coverage.md"
+# Английская — под прежним именем: на docs/coverage.md ссылаются README и внешние ссылки
+OUTPUT_PATHS = {"en": ROOT / "docs" / "coverage.md", "ru": ROOT / "docs" / "coverage.ru.md"}
 README_PATH = ROOT / "README.md"
 WORKFLOW_PATH = ROOT / ".github" / "workflows" / "tests.yml"
 TEST_DIRS = ("api_tests", "tests")
@@ -181,7 +186,7 @@ class Item:
     group: str | None = None
     note: str | None = None
     untestable: str | None = None  # причина, если проверить нельзя
-    untestable_word: str = "непроверяемо"  # для проверок API — «неприменимо»
+    untestable_kind: str = "untestable"  # ключ подписи в LABELS; для проверок API — "not_applicable"
     partial: str | None = None  # что из пункта проверить нельзя
     revisit: str | None = None  # когда пересмотреть непроверяемый или частичный пункт
     tests: list[CollectedTest] = field(default_factory=list)
@@ -339,23 +344,39 @@ def validate_index(index: object) -> None:
         raise CoverageError("Справочник требований некорректен:\n  " + "\n  ".join(problems))
 
 
-def load_items() -> tuple[dict, dict[str, list[Item]]]:
+LANGUAGES = ("en", "ru")
+
+
+def text(entry: dict, key: str, lang: str) -> str | None:
+    """Текстовое поле справочника на языке матрицы: русский оригинал или его пара *_en.
+
+    Пары проверены validate_index, поэтому отсутствие одного из двух здесь невозможно.
+    """
+    return entry.get(key if lang == "ru" else f"{key}_en")
+
+
+def load_index() -> dict:
     index = yaml.safe_load(INDEX_PATH.read_text(encoding="utf-8"))
     validate_index(index)
+    return index
+
+
+def load_items(index: dict, lang: str) -> dict[str, list[Item]]:
+    """Пункты справочника с текстами на языке lang (у каждого языка — свои объекты Item)."""
 
     def reason(entry: dict, flag: str) -> str | None:
         # Схема уже проверена validate_index: флаг — bool, при false есть reason
-        return entry["reason"] if entry.get(flag) is False else None
+        return text(entry, "reason", lang) if entry.get(flag) is False else None
 
     srs = [
         Item(
             tag=f"SRS-{r['id']}",
             label=r["id"],
-            title=r["summary"],
+            title=text(r, "summary", lang),
             group=r["section"],
-            note=r.get("note"),
+            note=text(r, "note", lang),
             untestable=reason(r, "testable"),
-            revisit=r.get("revisit"),
+            revisit=text(r, "revisit", lang),
         )
         for r in index["srs"]["requirements"]
     ]
@@ -363,10 +384,10 @@ def load_items() -> tuple[dict, dict[str, list[Item]]]:
         Item(
             tag=c["id"],
             label=c["id"],
-            title=c["title"],
-            note=c.get("note"),
+            title=text(c, "title", lang),
+            note=text(c, "note", lang),
             untestable=reason(c, "testable"),
-            revisit=c.get("revisit"),
+            revisit=text(c, "revisit", lang),
         )
         for c in index["std"]["cases"]
     ]
@@ -374,12 +395,12 @@ def load_items() -> tuple[dict, dict[str, list[Item]]]:
         Item(
             tag=f"API-CHECK-{c['id']}",
             label=str(c["id"]),
-            title=c["title"],
-            note=c.get("note"),
+            title=text(c, "title", lang),
+            note=text(c, "note", lang),
             untestable=reason(c, "applicable"),
-            untestable_word="неприменимо",
-            partial=c.get("partial"),
-            revisit=c.get("revisit"),
+            untestable_kind="not_applicable",
+            partial=text(c, "partial", lang),
+            revisit=text(c, "revisit", lang),
         )
         for c in index["api_checks"]
     ]
@@ -388,7 +409,7 @@ def load_items() -> tuple[dict, dict[str, list[Item]]]:
     unknown_sections = {i.group for i in srs} - sections
     if unknown_sections:
         raise CoverageError(f"Разделы требований не описаны в srs.sections: {sorted(unknown_sections)}")
-    return index, {"srs": srs, "std": std, "api": api}
+    return {"srs": srs, "std": std, "api": api}
 
 
 def link_observations(tests: list[CollectedTest]) -> dict[str, list[CollectedTest]]:
@@ -441,6 +462,121 @@ def _full_name(test: CollectedTest) -> str:
 # ==========================================
 # Markdown
 # ==========================================
+# Подписи генератора на обоих языках. Ключи у языков одинаковые — это проверяет assert ниже:
+# подпись, забытая в одном языке, иначе всплыла бы KeyError только при рендере.
+LABELS: dict[str, dict[str, str]] = {
+    "ru": {
+        "title": "Матрица покрытия требований",
+        "generated": "Файл сгенерирован `ci/coverage_matrix.py`, руками не править.",
+        "index": "Справочник требований — [`requirements_index.yml`](requirements_index.yml),",
+        "sources": "покрытие — теги автотестов (`SRS-T41`, `TC-0012`, `API-CHECK-15`) и маркеры `known_bug`.",
+        "update": "Обновить: `python ci/coverage_matrix.py`. CI проверяет актуальность: `--check`.",
+        "other": "Английская версия — [coverage.md](coverage.md).",
+        "legend": "Статусы: {covered} покрыто · {bug} покрыто, но тест упирается в известный баг "
+        "(строгий xfail) · {partial} покрыто частично · {missing} не покрыто · "
+        "{untestable} непроверяемо или неприменимо (причина и условие пересмотра — в строке).",
+        "summary": "Сводка",
+        "summary_head": "| | Всего | Проверяемых | Покрыто | из них 🐞 с известным багом | ⬜ Не покрыто "
+        "| ⚪ Непроверяемо / неприменимо |",
+        "row_srs": "Требования SRS",
+        "row_std": "Тест-кейсы STD",
+        "row_api": "Проверки API из статьи",
+        "covered_means": "Покрыто — на пункт есть хотя бы один автотест (✅ и 🐞). Всего автотестов: {total}.",
+        "bugs_line": "- **Известные баги:** {registry} в реестре `data/known_bugs.py`, "
+        "на тестах из матрицы — {on_tests}; затрагивают пункты SRS — {srs}: {keys}.",
+        "observations_line": "- **Наблюдения без требований:** {registry} в реестре `data/observations.py`, "
+        "с тестами — {with_tests} (в покрытие SRS не входят, см. раздел в конце).",
+        "missing_srs": "- **Не покрыты пункты SRS ({count}):** {ids}.",
+        "missing_std": "- **Не покрыты кейсы STD ({count}):** {ids}.",
+        "missing_api": "- **Не покрыты проверки API ({count}):** {ids}",
+        "partial_api": "; частично — {ids}.",
+        "none": "нет",
+        "srs": "Требования SRS",
+        "srs_head": "Пункт | Пересказ",
+        "std": "Тест-кейсы STD",
+        "std_head": "Кейс | Название",
+        "api": "20 проверок API",
+        "api_source": "По статье «Как тестировать API: 20 проверок» (Хабр, Нетология).",
+        "api_head": "№ | Проверка",
+        "tests": "Автотесты",
+        "status": "Статус",
+        "covered": "покрыто",
+        "covered_bug": "покрыто, известный баг {bugs}",
+        "missing": "не покрыто",
+        "partial": "частично — {partial}",
+        "partial_bug": "; известный баг {bugs}",
+        "revisit": ". Пересмотреть, если: {revisit}",
+        "untestable": "непроверяемо",
+        "not_applicable": "неприменимо",
+        "obs": "Наблюдения без требований",
+        "obs_intro": "Плохое поведение, о котором в требованиях ничего не сказано: это не нарушение требования,\n"
+        "а обоснованное ожидание (источник — в таблице). Реестр — `data/observations.py`, тег теста — `OBS-<KEY>`.",
+        "obs_legend": "Статусы: {observed} наблюдается (строгий xfail) · {covered} поведение соответствует "
+        "ожиданию · {missing} нет тестов.",
+        "obs_head": "| Ключ | Источник ожидания | Автотесты | Статус | Исправлено, когда |",
+        "obs_none": "нет тестов",
+        "obs_observed": "наблюдается — {description}",
+        "obs_fixed": "поведение соответствует ожиданию",
+    },
+    "en": {
+        "title": "Requirements coverage matrix",
+        "generated": "Generated by `ci/coverage_matrix.py`, do not edit by hand.",
+        "index": "Requirements index — [`requirements_index.yml`](requirements_index.yml),",
+        "sources": "coverage — test tags (`SRS-T41`, `TC-0012`, `API-CHECK-15`) and `known_bug` markers.",
+        "update": "Update: `python ci/coverage_matrix.py`. CI checks that it is up to date: `--check`.",
+        "other": "Russian version: [coverage.ru.md](coverage.ru.md).",
+        "legend": "Statuses: {covered} covered · {bug} covered, blocked by a known bug "
+        "(strict xfail) · {partial} partially covered · {missing} not covered · "
+        "{untestable} not testable or not applicable (the reason and the revisit condition are in the row).",
+        "summary": "Summary",
+        "summary_head": "| | Total | Testable | Covered | of them 🐞 with a known bug | ⬜ Not covered "
+        "| ⚪ Not testable / not applicable |",
+        "row_srs": "SRS items",
+        "row_std": "STD test cases",
+        "row_api": "API checks from the article",
+        "covered_means": "Covered — the item has at least one automated test (✅ and 🐞). "
+        "Automated tests in total: {total}.",
+        "bugs_line": "- **Known bugs:** {registry} in the `data/known_bugs.py` registry, "
+        "{on_tests} on tests in the matrix; {srs} affect SRS items: {keys}.",
+        "observations_line": "- **Observations without requirements:** {registry} in the `data/observations.py` "
+        "registry, {with_tests} with tests (not counted in SRS coverage, see the last section).",
+        "missing_srs": "- **SRS items not covered ({count}):** {ids}.",
+        "missing_std": "- **STD test cases not covered ({count}):** {ids}.",
+        "missing_api": "- **API checks not covered ({count}):** {ids}",
+        "partial_api": "; partially covered — {ids}.",
+        "none": "none",
+        "srs": "SRS items",
+        "srs_head": "Item | Summary",
+        "std": "STD test cases",
+        "std_head": "Case | Title",
+        "api": "20 API checks",
+        "api_source": 'Based on the Netology article on Habr "How to test an API: 20 checks" (in Russian).',
+        "api_head": "# | Check",
+        "tests": "Automated tests",
+        "status": "Status",
+        "covered": "covered",
+        "covered_bug": "covered, known bug {bugs}",
+        "missing": "not covered",
+        "partial": "partially covered — {partial}",
+        "partial_bug": "; known bug {bugs}",
+        "revisit": ". Revisit when: {revisit}",
+        "untestable": "not testable",
+        "not_applicable": "not applicable",
+        "obs": "Observations without requirements",
+        "obs_intro": "Bad behaviour the requirements say nothing about: it does not violate a requirement,\n"
+        "but breaks a reasonable expectation (its source is in the table). "
+        "Registry — `data/observations.py`, test tag — `OBS-<KEY>`.",
+        "obs_legend": "Statuses: {observed} observed (strict xfail) · {covered} behaviour matches "
+        "the expectation · {missing} no tests.",
+        "obs_head": "| Key | Source of the expectation | Automated tests | Status | Fixed when |",
+        "obs_none": "no tests",
+        "obs_observed": "observed — {description}",
+        "obs_fixed": "behaviour matches the expectation",
+    },
+}
+assert LABELS["ru"].keys() == LABELS["en"].keys(), "у языков LABELS разные ключи"
+
+
 def _cell(text: str) -> str:
     return text.replace("|", "\\|").replace("\n", " ")
 
@@ -471,7 +607,10 @@ class Renderer:
         items: dict[str, list[Item]],
         tests: list[CollectedTest],
         observations: dict[str, list[CollectedTest]],
+        lang: str = "en",
     ) -> None:
+        self.lang = lang
+        self.labels = LABELS[lang]
         self.index = index
         self.items = items
         self.tests = tests
@@ -506,21 +645,21 @@ class Renderer:
             lines.append(line)
         return "<br>".join(lines)
 
-    @staticmethod
-    def status_cell(item: Item) -> str:
+    def status_cell(self, item: Item) -> str:
+        label = self.labels
         bugs = ", ".join(f"`{b}`" for b in item.bugs)
         # Схема гарантирует revisit у непроверяемых и частичных пунктов (validate_index)
-        revisit = f". Пересмотреть, если: {item.revisit}" if item.revisit else ""
+        revisit = label["revisit"].format(revisit=item.revisit) if item.revisit else ""
         if item.status == "untestable":
-            return _cell(f"{ICON_UNTESTABLE} {item.untestable_word} — {item.untestable}{revisit}")
+            return _cell(f"{ICON_UNTESTABLE} {label[item.untestable_kind]} — {item.untestable}{revisit}")
         if item.status == "missing":
-            return f"{ICON_MISSING} не покрыто"
+            return f"{ICON_MISSING} {label['missing']}"
         if item.partial:
-            text = f"{ICON_PARTIAL} частично — {item.partial}"
-            return _cell((f"{text}; известный баг {bugs}" if bugs else text) + revisit)
+            text = f"{ICON_PARTIAL} " + label["partial"].format(partial=item.partial)
+            return _cell(text + (label["partial_bug"].format(bugs=bugs) if bugs else "") + revisit)
         if item.status == "bug":
-            return f"{ICON_BUG} покрыто, известный баг {bugs}"
-        return f"{ICON_COVERED} покрыто"
+            return f"{ICON_BUG} " + label["covered_bug"].format(bugs=bugs)
+        return f"{ICON_COVERED} {label['covered']}"
 
     @staticmethod
     def title_cell(item: Item) -> str:
@@ -543,16 +682,16 @@ class Renderer:
         return round(100 * counts["with_tests"] / counts["testable"]) if counts["testable"] else 0
 
     def summary(self) -> list[str]:
+        label = self.labels
         rows = [
-            ("Требования SRS", self.items["srs"]),
-            ("Тест-кейсы STD", self.items["std"]),
-            ("Проверки API из статьи", self.items["api"]),
+            (label["row_srs"], self.items["srs"]),
+            (label["row_std"], self.items["std"]),
+            (label["row_api"], self.items["api"]),
         ]
         lines = [
-            "## Сводка",
+            f"## {label['summary']}",
             "",
-            "| | Всего | Проверяемых | Покрыто | из них 🐞 с известным багом | ⬜ Не покрыто "
-            "| ⚪ Непроверяемо / неприменимо |",
+            label["summary_head"],
             "|---|---:|---:|---:|---:|---:|---:|",
         ]
         for title, items in rows:
@@ -569,54 +708,60 @@ class Renderer:
         missing_std = [i.label for i in self.items["std"] if i.status == "missing"]
         missing_api = [i.label for i in self.items["api"] if i.status == "missing"]
         partial_api = [i.label for i in self.items["api"] if i.partial and i.tests]
+        none = label["none"]
         lines += [
             "",
-            f"Покрыто — на пункт есть хотя бы один автотест (✅ и 🐞). Всего автотестов: {len(self.tests)}.",
+            label["covered_means"].format(total=len(self.tests)),
             "",
-            f"- **Известные баги:** {len(KNOWN_BUGS)} в реестре `data/known_bugs.py`, "
-            f"на тестах из матрицы — {len(all_bugs)}; затрагивают пункты SRS — {len(srs_bugs)}: "
-            + ", ".join(f"`{b}`" for b in srs_bugs)
-            + ".",
-            f"- **Наблюдения без требований:** {len(OBSERVATIONS)} в реестре `data/observations.py`, "
-            f"с тестами — {sum(1 for tests in self.observations.values() if tests)} "
-            "(в покрытие SRS не входят, см. раздел в конце).",
-            f"- **Не покрыты пункты SRS ({len(missing_srs)}):** {_compress_ids(missing_srs) or 'нет'}.",
-            f"- **Не покрыты кейсы STD ({len(missing_std)}):** {_compress_ids(missing_std) or 'нет'}.",
-            f"- **Не покрыты проверки API ({len(missing_api)}):** {', '.join(missing_api) or 'нет'}"
-            + (f"; частично — {', '.join(partial_api)}." if partial_api else "."),
+            label["bugs_line"].format(
+                registry=len(KNOWN_BUGS),
+                on_tests=len(all_bugs),
+                srs=len(srs_bugs),
+                keys=", ".join(f"`{b}`" for b in srs_bugs),
+            ),
+            label["observations_line"].format(
+                registry=len(OBSERVATIONS),
+                with_tests=sum(1 for tests in self.observations.values() if tests),
+            ),
+            label["missing_srs"].format(count=len(missing_srs), ids=_compress_ids(missing_srs) or none),
+            label["missing_std"].format(count=len(missing_std), ids=_compress_ids(missing_std) or none),
+            label["missing_api"].format(count=len(missing_api), ids=", ".join(missing_api) or none)
+            + (label["partial_api"].format(ids=", ".join(partial_api)) if partial_api else "."),
         ]
         return lines
 
     # ---------- таблицы ----------
     def table(self, header: str, items: list[Item]) -> list[str]:
-        lines = [f"| {header} | Автотесты | Статус |", "|---|---|---|---|"]
+        lines = [f"| {header} | {self.labels['tests']} | {self.labels['status']} |", "|---|---|---|---|"]
         lines += [f"| {i.label} | {self.title_cell(i)} | {self.tests_cell(i)} | {self.status_cell(i)} |" for i in items]
         return lines
 
     def observations_section(self) -> list[str]:
+        label = self.labels
         lines = [
-            "## Наблюдения без требований",
+            f"## {label['obs']}",
             "",
-            "Плохое поведение, о котором в требованиях ничего не сказано: это не нарушение требования,",
-            "а обоснованное ожидание (источник — в таблице). Реестр — `data/observations.py`, тег теста — `OBS-<KEY>`.",
+            label["obs_intro"],
             "",
-            f"Статусы: {ICON_OBSERVED} наблюдается (строгий xfail) · {ICON_COVERED} поведение соответствует "
-            f"ожиданию · {ICON_MISSING} нет тестов.",
+            label["obs_legend"].format(observed=ICON_OBSERVED, covered=ICON_COVERED, missing=ICON_MISSING),
             "",
-            "| Ключ | Источник ожидания | Автотесты | Статус | Исправлено, когда |",
+            label["obs_head"],
             "|---|---|---|---|---|",
         ]
+        # Поля реестра на языке матрицы: русский оригинал или его пара *_en (обе обязательны в реестре)
+        suffix = "" if self.lang == "ru" else "_en"
         for key, item in OBSERVATIONS.items():
             tests = self.observations[key]
+            source = getattr(item, f"source{suffix}")
+            description = getattr(item, f"description{suffix}")
+            fixed_when = getattr(item, f"fixed_when{suffix}")
             if not tests:
-                status = f"{ICON_MISSING} нет тестов"
+                status = f"{ICON_MISSING} {label['obs_none']}"
             elif any(key in test.observations for test in tests):
-                status = f"{ICON_OBSERVED} наблюдается — {_cell(item.description)}"
+                status = f"{ICON_OBSERVED} " + label["obs_observed"].format(description=_cell(description))
             else:
-                status = f"{ICON_COVERED} поведение соответствует ожиданию"
-            lines.append(
-                f"| `{key}` | {_cell(item.source)} | {self.tests_list(tests)} | {status} | {_cell(item.fixed_when)} |"
-            )
+                status = f"{ICON_COVERED} {label['obs_fixed']}"
+            lines.append(f"| `{key}` | {_cell(source)} | {self.tests_list(tests)} | {status} | {_cell(fixed_when)} |")
         return lines
 
     # ---------- блоки README (английский: README на английском) ----------
@@ -694,35 +839,44 @@ class Renderer:
         return "\n".join(lines)
 
     def gaps(self, section: str) -> list[str]:
-        return [f"- **{g['ids']}** — {g['note']}" for g in self.index[section].get("numbering_gaps", [])]
+        return [
+            f"- **{g['ids']}** — {text(g, 'note', self.lang)}" for g in self.index[section].get("numbering_gaps", [])
+        ]
 
     def render(self) -> str:
+        label = self.labels
         lines = [
-            "# Матрица покрытия требований",
+            f"# {label['title']}",
             "",
-            "> **Файл сгенерирован `ci/coverage_matrix.py`, руками не править.**",
-            "> Справочник требований — [`requirements_index.yml`](requirements_index.yml),",
-            "> покрытие — теги автотестов (`SRS-T41`, `TC-0012`, `API-CHECK-15`) и маркеры `known_bug`.",
-            "> Обновить: `python ci/coverage_matrix.py`. CI проверяет актуальность: `--check`.",
+            f"> **{label['generated']}**",
+            f"> {label['index']}",
+            f"> {label['sources']}",
+            f"> {label['update']}",
+            f"> {label['other']}",
             "",
-            f"Статусы: {ICON_COVERED} покрыто · {ICON_BUG} покрыто, но тест упирается в известный баг "
-            f"(строгий xfail) · {ICON_PARTIAL} покрыто частично · {ICON_MISSING} не покрыто · "
-            f"{ICON_UNTESTABLE} непроверяемо или неприменимо (причина и условие пересмотра — в строке).",
+            label["legend"].format(
+                covered=ICON_COVERED,
+                bug=ICON_BUG,
+                partial=ICON_PARTIAL,
+                missing=ICON_MISSING,
+                untestable=ICON_UNTESTABLE,
+            ),
             "",
             *self.summary(),
             "",
-            "## Требования SRS",
+            f"## {label['srs']}",
             "",
             *self.gaps("srs"),
         ]
         for section in self.index["srs"]["sections"]:
             items = [i for i in self.items["srs"] if i.group == section["id"]]
-            lines += ["", f"### {section['id']} — {section['title']}", "", *self.table("Пункт | Пересказ", items)]
+            title = text(section, "title", self.lang)
+            lines += ["", f"### {section['id']} — {title}", "", *self.table(label["srs_head"], items)]
 
-        lines += ["", "## Тест-кейсы STD", "", *self.gaps("std"), ""]
-        lines += self.table("Кейс | Название", self.items["std"])
-        lines += ["", "## 20 проверок API", "", "По статье «Как тестировать API: 20 проверок» (Хабр, Нетология).", ""]
-        lines += self.table("№ | Проверка", self.items["api"])
+        lines += ["", f"## {label['std']}", "", *self.gaps("std"), ""]
+        lines += self.table(label["std_head"], self.items["std"])
+        lines += ["", f"## {label['api']}", "", label["api_source"], ""]
+        lines += self.table(label["api_head"], self.items["api"])
         lines += ["", *self.observations_section()]
         return "\n".join(lines) + "\n"
 
@@ -905,20 +1059,25 @@ def check_split(
 
 def build() -> dict[Path, str]:
     """Содержимое каждого генерируемого файла."""
-    index, items = load_items()
+    index = load_index()
     pipeline = read_pipeline()
     tests = collect_tests()
-    link_tests(items, tests)
+    # Тесты собираются один раз; у каждого языка свои пункты, и привязка — к обоим
+    renderers = {}
     observations = link_observations(tests)
+    for lang in LANGUAGES:
+        items = load_items(index, lang)
+        link_tests(items, tests)
+        renderers[lang] = Renderer(index, items, tests, observations, lang)
     once = collect_tests(pipeline.once_marker, paths=())
     per_browser = collect_tests(pipeline.browser_marker, paths=())
     check_split(pipeline, tests, once, per_browser)
     pipeline.once = len(once)
     pipeline.per_browser = len(per_browser)
-    renderer = Renderer(index, items, tests, observations)
     return {
-        OUTPUT_PATH: renderer.render(),
-        README_PATH: render_readme(_read(README_PATH), renderer, pipeline),
+        **{OUTPUT_PATHS[lang]: renderer.render() for lang, renderer in renderers.items()},
+        # README на английском: его блоки строит английский рендерер
+        README_PATH: render_readme(_read(README_PATH), renderers["en"], pipeline),
     }
 
 
