@@ -226,8 +226,9 @@ More commands: [`commands.md`](commands.md).
 **GitHub Actions** ([`.github/workflows/tests.yml`](.github/workflows/tests.yml)) runs on every push to `main`
 and on every pull request:
 
-- a lint job: `ruff check` and `ruff format --check`; the traceability matrix
-  [`docs/coverage.md`](docs/coverage.md) and the generated numbers in this README are up to date
+- a lint job: `ruff check` and `ruff format --check`; the traceability matrix in both languages
+  ([`docs/coverage.md`](docs/coverage.md), Russian: [`docs/coverage.ru.md`](docs/coverage.ru.md)) and the generated
+  numbers in both READMEs (README.md and README.ru.md) are up to date
   (`ci/coverage_matrix.py --check`, which also checks the bug and observation table keys against the registries); all `selenium/*` images
   in `docker-compose*.yml` share one Selenium Grid 4 tag (`ci/check_selenium_images.py`); the lock files match
   `requirements*.in` (`ci/lock_requirements.sh --check`, compares pinned versions); `.github/dependabot.yml`

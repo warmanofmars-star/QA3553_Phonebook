@@ -218,7 +218,7 @@ COMPOSE_PROFILES=edge BROWSER=edge PYTEST_ADDOPTS='-m "smoke"' docker compose up
 Порт на хосте задаёт `GRID_HOST_PORT` (по умолчанию `4444`); сборки Jenkins используют `4445`, чтобы локальный
 стек и сборка Jenkins на одной машине не занимали порт друг друга. Тесты обращаются к хабу внутри сети
 compose как `selenium-hub:4444`, поэтому порт на хосте на них не влияет.
-Раньше стек работал на Selenoid; его заменили, потому что проект Selenoid закрыт.
+Раньше стек работал на Selenoid; его заменили, потому что проект Selenoid больше не развивается.
 Другие команды: [`commands.md`](commands.md).
 
 ## CI
@@ -226,8 +226,9 @@ compose как `selenium-hub:4444`, поэтому порт на хосте на
 **GitHub Actions** ([`.github/workflows/tests.yml`](.github/workflows/tests.yml)) запускается на каждый push в `main`
 и на каждый pull request:
 
-- job линтера: `ruff check` и `ruff format --check`; актуальность матрицы трассировки
-  [`docs/coverage.md`](docs/coverage.md) и сгенерированных цифр в этом README
+- job линтера: `ruff check` и `ruff format --check`; актуальность матрицы трассировки на обоих языках
+  ([`docs/coverage.ru.md`](docs/coverage.ru.md), английская — [`docs/coverage.md`](docs/coverage.md)) и сгенерированных
+  цифр в обоих README (README.md и README.ru.md)
   (`ci/coverage_matrix.py --check`, который заодно сверяет ключи таблиц багов и наблюдений с реестрами); все образы
   `selenium/*` в `docker-compose*.yml` на одном теге Selenium Grid 4 (`ci/check_selenium_images.py`); lock-файлы
   соответствуют `requirements*.in` (`ci/lock_requirements.sh --check`, сравнивает закреплённые версии);
