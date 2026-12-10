@@ -93,7 +93,7 @@ def _add_contact_via_form(
 # ЗАЩИТА ХОРОШЕГО ПОВЕДЕНИЯ
 # ==========================================
 @allure.story("Good behaviour")
-@allure.title("Сбой PUT: карточка и бэкенд хранят старое значение")
+@allure.title("PUT failure: the card and the backend keep the old value")
 def test_put_failure_keeps_old_value(page: Page, network_faults, temp_user, created_contact, auth_api):
     faults = network_faults
     puts = faults.respond(CONTACTS, "PUT", 500)
@@ -112,7 +112,7 @@ def test_put_failure_keeps_old_value(page: Page, network_faults, temp_user, crea
 
 
 @allure.story("Good behaviour")
-@allure.title("Сбой DELETE: карточка осталась, контакт на бэкенде на месте")
+@allure.title("DELETE failure: the card stays, the contact is still on the backend")
 def test_delete_failure_keeps_contact(page: Page, network_faults, temp_user, created_contact, auth_api):
     faults = network_faults
     deletes = faults.respond(CONTACT_BY_ID, "DELETE", 500)
@@ -128,7 +128,7 @@ def test_delete_failure_keeps_contact(page: Page, network_faults, temp_user, cre
 
 
 @allure.story("Good behaviour")
-@allure.title("Сбой POST: контакт не создан, введённые данные остались в форме")
+@allure.title("POST failure: no contact is created, the entered data stays in the form")
 def test_post_failure_keeps_form_data(page: Page, network_faults, temp_user, auth_api):
     faults = network_faults
     posts = faults.respond(CONTACTS, "POST", 500)
@@ -143,7 +143,7 @@ def test_post_failure_keeps_form_data(page: Page, network_faults, temp_user, aut
 
 
 @allure.story("Good behaviour")
-@allure.title("Пустой список: видно сообщение о пустом списке")
+@allure.title("Empty list: the empty-list message is shown")
 def test_empty_list_shows_message(page: Page, network_faults, temp_user, created_contact):
     # Настоящий контакт на бэкенде есть: сообщение появляется именно из-за ответа сервера
     gets = network_faults.respond(CONTACTS, "GET", 200, {"contacts": []})
@@ -154,7 +154,7 @@ def test_empty_list_shows_message(page: Page, network_faults, temp_user, created
 
 
 @allure.story("Good behaviour")
-@allure.title("Медленный список: сначала индикатор загрузки, потом контакты")
+@allure.title("Slow list: the loading indicator first, then the contacts")
 def test_slow_list_shows_loading_then_contacts(page: Page, network_faults, temp_user, created_contact):
     faults = network_faults
     held = faults.hold(CONTACTS, "GET")
@@ -207,14 +207,14 @@ def _fail_delete(page, temp_user, created_contact, faults, feedback):
 
 
 @allure.story("Observations")
-@allure.title("Сбой действия виден пользователю: {action}")
+@allure.title("A failed action is shown to the user: {action}")
 @allure.tag("OBS-SILENT_FAILURE")
 @observation("SILENT_FAILURE")
 @pytest.mark.parametrize(
     "action, perform",
     [
         pytest.param("POST 500", _fail_post, id="post-500"),
-        pytest.param("POST обрыв сети", _abort_post, id="post-abort"),
+        pytest.param("POST network drop", _abort_post, id="post-abort"),
         pytest.param("PUT 500", _fail_put, id="put-500"),
         pytest.param("DELETE 500", _fail_delete, id="delete-500"),
     ],
@@ -229,7 +229,7 @@ def test_failure_is_shown_to_user(page: Page, network_faults, temp_user, created
 
 
 @allure.story("Observations")
-@allure.title("Сбой PUT: форма редактирования не закрывается, введённое не теряется")
+@allure.title("PUT failure: the edit form stays open, the input is not lost")
 @allure.tag("OBS-EDIT_FORM_CLOSES_ON_FAILURE")
 @observation("EDIT_FORM_CLOSES_ON_FAILURE")
 def test_edit_form_stays_open_on_put_failure(page: Page, network_faults, temp_user, created_contact):
@@ -248,7 +248,7 @@ def test_edit_form_stays_open_on_put_failure(page: Page, network_faults, temp_us
 
 
 @allure.story("Observations")
-@allure.title("Сбой списка: нет вечной загрузки")
+@allure.title("List failure: no endless loading")
 @allure.tag("OBS-ENDLESS_LOADING")
 @observation("ENDLESS_LOADING")
 def test_list_failure_does_not_load_forever(page: Page, network_faults, temp_user, created_contact):
@@ -263,7 +263,7 @@ def test_list_failure_does_not_load_forever(page: Page, network_faults, temp_use
 
 
 @allure.story("Observations")
-@allure.title("401 на список: переход на страницу входа")
+@allure.title("401 on the list: redirect to the login page")
 @allure.tag("OBS-EXPIRED_SESSION_NO_REDIRECT")
 @observation("EXPIRED_SESSION_NO_REDIRECT")
 def test_expired_session_redirects_to_login(page: Page, network_faults, temp_user, created_contact):
@@ -279,7 +279,7 @@ def test_expired_session_redirects_to_login(page: Page, network_faults, temp_use
 
 
 @allure.story("Observations")
-@allure.title("Двойной клик по Save: ровно один POST")
+@allure.title("Double click on Save: exactly one POST")
 @allure.tag("OBS-DOUBLE_SUBMIT")
 @observation("DOUBLE_SUBMIT")
 def test_double_click_sends_one_post(page: Page, network_faults, temp_user):
@@ -294,7 +294,7 @@ def test_double_click_sends_one_post(page: Page, network_faults, temp_user):
 
 
 @allure.story("Observations")
-@allure.title("Обрыв сети: нет необработанных исключений страницы")
+@allure.title("Network drop: no unhandled page exceptions")
 @allure.tag("OBS-UNHANDLED_NETWORK_ERROR")
 @observation("UNHANDLED_NETWORK_ERROR")
 def test_network_error_is_handled(page: Page, network_faults, temp_user):
@@ -312,7 +312,7 @@ def test_network_error_is_handled(page: Page, network_faults, temp_user):
 # ИЗВЕСТНЫЙ БАГ (нарушение требования SRS)
 # ==========================================
 @allure.story("Double submit")
-@allure.title("Двойной клик по Save: на бэкенде ровно один контакт")
+@allure.title("Double click on Save: exactly one contact on the backend")
 @allure.tag("SRS-T45")
 @known_bug("DUPLICATE_CONTACT")
 def test_double_click_creates_one_contact(page: Page, network_faults, temp_user, auth_api):

@@ -25,9 +25,10 @@
   3. description — что приложение делает на самом деле.
   4. Каждое текстовое поле — пара: русский оригинал и английский текст с суффиксом _en
      (requirement_en, description_en). Английский идёт в таблицу README, её генерирует
-     ci/coverage_matrix.py. Поменял русский — поменяй и _en: иначе README тихо устареет.
+     ci/coverage_matrix.py, и в причину xfail в отчёте Allure:
+     "[KEY] <description_en>. Requirement: <requirement_en>" (префикс [KEY] ищет генератор матрицы).
+     Поменял русский — поменяй и _en: иначе README и отчёт тихо устареют.
      Значений по умолчанию нет — запись без перевода не импортируется.
-     Причина xfail в отчёте по-прежнему берётся из русских полей.
 """
 
 from dataclasses import dataclass
@@ -169,5 +170,5 @@ def known_bug(key: str) -> pytest.MarkDecorator:
     return pytest.mark.xfail(
         strict=True,
         raises=AssertionError,
-        reason=f"[{key}] {bug.description}. Требование: {bug.requirement}",
+        reason=f"[{key}] {bug.description_en}. Requirement: {bug.requirement_en}",
     )
