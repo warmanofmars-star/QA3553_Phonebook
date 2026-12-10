@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d630bf64-42b1-4736-af8d-44f0e0faa51a",
+      "name": "Ana",
+      "lastName": "Griffith",
+      "email": "user_fdd594c2c9@example.com",
+      "phone": "0523219332",
+      "address": "0973 Parsons Stream Suite 930, North Rodneychester, WV 43347",
+      "description": "Top listen air outside machine."
+    }
+  ]
+}

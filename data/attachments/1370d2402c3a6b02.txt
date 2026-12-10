@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (46 ms)
+
+--- Тело запроса ---
+{
+  "name": "Elizabeth",
+  "lastName": "Freeman",
+  "phone": "0532966764",
+  "email": "user_a4d3d634a6@example.com",
+  "address": "0779 Gabriela Heights, Port Kimberlyfort, SC 10491",
+  "description": "Blood boy hard less rock."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f40072a2-457b-4f78-ab76-d288fe5f42ad"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2c1fe02c-600c-4e0f-9567-1049009f9921",
+      "name": "Joanne",
+      "lastName": "Delacruz",
+      "email": "user_3de866175a@example.com",
+      "phone": "0515108159",
+      "address": "77539 Angela Walks Apt. 159, Wardtown, NE 21804",
+      "description": "Still its public white."
+    },
+    {
+      "id": "ed2b3ddf-4dca-4e8f-b2d2-03721595eaab",
+      "name": "Andrew",
+      "lastName": "Brewer",
+      "email": "user_2830ba045c@example.com",
+      "phone": "0515108159",
+      "address": "Unit 9599 Box 9921, DPO AA 83125",
+      "description": "School ok open cell."
+    }
+  ]
+}

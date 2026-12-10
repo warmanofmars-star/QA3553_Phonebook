@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "dfbf6e10-5543-4024-a357-01a40548da6d",
+      "name": "Tina",
+      "lastName": "Jones",
+      "email": "user_b7277a3508@example.com",
+      "phone": "0589653447",
+      "address": "84022 Candice Mount Apt. 820, Jefferyfurt, RI 25734",
+      "description": "Indeed right minute others result radio discover now."
+    }
+  ]
+}

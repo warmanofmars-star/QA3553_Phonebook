@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Antonio",
+  "lastName": "Rodriguez",
+  "phone": "0510551162",
+  "email": "user_ee2b19ad2b@example.com",
+  "address": "00572 Jenna Lodge, Collinsfurt, CO 42097",
+  "description": "Listen understand class."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 844876db-0224-42bc-8600-333cc3fe2fdb"
+}

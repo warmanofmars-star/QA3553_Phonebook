@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tina",
+  "lastName": "Jones",
+  "phone": "0589653447",
+  "email": "user_b7277a3508@example.com",
+  "address": "74852 Smith Spurs, Brittanymouth, IL 12610",
+  "description": "Indeed right minute others result radio discover now."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dfbf6e10-5543-4024-a357-01a40548da6d"
+}

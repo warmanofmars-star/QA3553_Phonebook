@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "48f59f65-d20c-41e6-9e65-cc3085f464e9",
+      "name": "Jennifer",
+      "lastName": "Soto",
+      "email": "user_0997560925@example.com",
+      "phone": "0512362868",
+      "address": "USS Nguyen, FPO AA 73859",
+      "description": "Hold work though serve level single sit."
+    }
+  ]
+}

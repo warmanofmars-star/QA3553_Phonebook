@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b95d5e20-f7c9-4e2f-8031-98ede8b67d90",
+      "name": "Jennifer",
+      "lastName": "Perez",
+      "email": "user_7d7f77582b@example.com",
+      "phone": "0523094452",
+      "address": "45997 Justin Highway Suite 169, Susanfort, HI 73639",
+      "description": "Bill finish resource exactly town."
+    },
+    {
+      "id": "43f22954-308e-4934-918f-a3385dc152c3",
+      "name": "Ryan",
+      "lastName": "Martinez",
+      "email": "user_935a0948b7@example.com",
+      "phone": "0521596855",
+      "address": "431 William Inlet Apt. 246, Andreaport, PR 81205",
+      "description": "Or forget challenge forward indicate present low."
+    }
+  ]
+}

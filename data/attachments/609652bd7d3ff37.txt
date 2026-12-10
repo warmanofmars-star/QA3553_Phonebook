@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrea",
+  "lastName": "Johnson",
+  "phone": "0512037884",
+  "email": "user_ef624da9a4@example.com",
+  "address": "112 Christine Extensions, Mariotown, MI 97022",
+  "description": "Study product central."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3518407a-16e2-424d-a9c0-0db8e0028692"
+}

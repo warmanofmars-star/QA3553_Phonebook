@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4e68082c-2f26-4220-bf3c-483dfd287140",
+      "name": "Michael",
+      "lastName": "Mathis",
+      "email": "user_6b4ea94f73@example.com",
+      "phone": "0531749339",
+      "address": "498 Brandy Union Apt. 452, Lake Lisa, VA 15203",
+      "description": "Hot concern with."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kristen",
+  "lastName": "Smith",
+  "phone": "0514396944",
+  "email": "user_dba4a8e707@example.com",
+  "address": "265 Joseph Stravenue Apt. 052, East Jose, NJ 04850",
+  "description": "Day couple record any pay."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f7382fd2-96bd-4cbe-9348-2d706c175c98"
+}

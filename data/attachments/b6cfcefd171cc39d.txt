@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Vasquez",
+  "phone": "0529094307",
+  "email": "not_an_email",
+  "address": "3789 Matthew Hills Suite 769, Port Adrianfurt, VT 07781",
+  "description": "Site with bring ago.",
+  "id": "85ffc67a-2cb8-4f9f-83ee-fc1a033f0d53"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T16:09:54",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

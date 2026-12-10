@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "16fbf88f-9b56-4a8d-97ae-f7707f770c15",
+      "name": "12345",
+      "lastName": "Collier",
+      "email": "user_15cb1001a6@example.com",
+      "phone": "0514162458",
+      "address": "31843 Amanda Island Apt. 143, South William, MP 90254",
+      "description": "Mention yes pass own."
+    }
+  ]
+}

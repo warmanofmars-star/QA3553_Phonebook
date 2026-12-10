@@ -1,0 +1,17 @@
+16:12:01 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+16:12:01 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+16:12:04 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (291 ms)
+16:12:04 [INFO   ] API: Токен добавлен в заголовки сессии
+16:12:04 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+16:12:04 [INFO   ] STEP: Войти как user_8a577e829b@example.com
+16:12:06 [INFO   ] API: POST /v1/contacts -> 200 (67 ms)
+16:12:06 [INFO   ] API: GET /v1/contacts -> 200 (64 ms)
+16:12:06 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+16:12:06 [INFO   ] STEP: Открыть карточку контакта 0515866332
+16:12:06 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+16:12:07 [INFO   ] STEP: Изменить поля формы редактирования
+16:12:07 [INFO   ] STEP: Изменить поле description на 'Detail during learn night section.'
+16:12:12 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Detail during learn night section.', фактически '[object Undefined]'
+16:12:12 [INFO   ] API: GET /v1/contacts -> 200 (60 ms)
+16:12:12 [INFO   ] API: DELETE /v1/contacts/6c498b62-c1af-40a3-b4f1-74411dcb40ab -> 200 (67 ms)
+16:12:15 [INFO   ] DRIVER: Видео ebc65dd3-703e-4064-ac09-2c3a8ed9130f.mp4 прикреплено к отчёту

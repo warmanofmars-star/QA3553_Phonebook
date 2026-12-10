@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sandra",
+  "lastName": "Johnson",
+  "email": "user_17763ad4a4@example.com",
+  "address": "642 Christopher Cliff Suite 229, Freemanside, WA 73875",
+  "description": "Former listen fight but face."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 805c8872-13dc-4bf7-9629-9445c409ff13"
+}

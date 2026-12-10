@@ -1,0 +1,4 @@
+16:10:03 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (186 ms)
+16:10:03 [INFO   ] API: Токен добавлен в заголовки сессии
+16:10:03 [INFO   ] API: POST /v1/user/login/usernamepassword -> 200 (154 ms)
+16:10:03 [INFO   ] API: Токен добавлен в заголовки сессии

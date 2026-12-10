@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Evans",
+  "phone": "0513440133",
+  "email": "user_b286558adf@example.com",
+  "address": "344 Cynthia Tunnel Suite 106, Mariemouth, ND 89120",
+  "description": "Upon environment environmental course sit before."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 72d30ee6-0bbf-44a8-a86a-26499526a611"
+}

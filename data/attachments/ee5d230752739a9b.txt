@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4a52b322-2d97-4375-8a4c-c366b4a71c65",
+      "name": "Ashley",
+      "lastName": "Armstrong",
+      "email": "user_ddac4b93d8@example.com",
+      "phone": "0515688480",
+      "address": "53475 Sean Lane, North Gregoryton, KY 72890",
+      "description": "Give suffer couple thank environmental what local."
+    },
+    {
+      "id": "43a3ede4-78dd-4646-be01-61adfc94ce1f",
+      "name": "Melinda",
+      "lastName": "Blackburn",
+      "email": "user_6744802185@example.com",
+      "phone": "0531717922",
+      "address": "4988 Richards Streets Apt. 145, South Diane, NJ 57054",
+      "description": "Risk face wind image."
+    }
+  ]
+}

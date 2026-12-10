@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d24e2677-0abd-4c10-b6cf-15b66b047b72",
+      "name": "Justin",
+      "lastName": "Lester",
+      "email": "user_cb44d9fa5a@example.com",
+      "phone": "0524424863",
+      "address": "PSC 2854, Box 3402, APO AP 17196",
+      "description": "Nothing peace green meet know coach bill."
+    }
+  ]
+}

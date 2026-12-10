@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ryan",
+  "lastName": "Stephens",
+  "phone": "0516664683",
+  "email": "user_5d73fbe8d6@example.com",
+  "address": "60387 Campbell Locks, South Johnchester, VI 63932",
+  "description": "Yet candidate memory unit anything."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: aafaea7c-7f46-45ea-a611-bce9d81c1d6f"
+}

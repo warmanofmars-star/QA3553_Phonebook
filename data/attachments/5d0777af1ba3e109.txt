@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Katrina",
+  "lastName": "Nelson",
+  "phone": "0534709554",
+  "email": "user_02df1aff1b@example.com",
+  "address": "Unit 1497 Box 6812, DPO AP 08401",
+  "description": "Article support car main."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1e8e4817-d084-42ca-aa4c-3fcb9d7f2742"
+}

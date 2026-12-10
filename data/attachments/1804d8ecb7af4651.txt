@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Strickland",
+  "phone": "0522983127",
+  "email": "user_93268b1607@example.com",
+  "address": "94280 Summers Radial Apt. 381, West Ralphfurt, GU 91792",
+  "description": "Threat talk ball light great."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 354930ff-8a15-4e9f-a065-2f4fd2f7f7dd"
+}

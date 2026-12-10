@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "baf0ddb8-5e47-48e1-b464-28f0eaf5c733",
+      "name": "A",
+      "lastName": "Wood",
+      "email": "user_0de6010b69@example.com",
+      "phone": "0510185048",
+      "address": "37240 Robinson Radial, Port Maria, SD 78540",
+      "description": "Teach seat those president car into."
+    }
+  ]
+}

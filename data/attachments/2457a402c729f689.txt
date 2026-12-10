@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (11 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kimberly",
+  "lastName": "Mcdaniel",
+  "phone": "0554280001",
+  "email": "not_an_email",
+  "address": "8311 Mccarthy Shoal Apt. 010, Port Markfurt, NH 57357",
+  "description": "Southern red owner wife particular sister."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T16:10:00",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

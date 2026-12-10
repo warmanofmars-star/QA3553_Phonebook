@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eileen",
+  "lastName": "Robinson",
+  "phone": "0531759766",
+  "email": "user_cdda620c75@example.com",
+  "address": "986 Smith Falls Apt. 785, New Marcusmouth, GU 70530",
+  "description": "Ok a father rate structure husband opportunity."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 98273d5a-08b1-4473-a8ab-7f910fcd7737"
+}

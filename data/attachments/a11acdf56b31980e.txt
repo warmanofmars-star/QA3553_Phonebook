@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "3518407a-16e2-424d-a9c0-0db8e0028692",
+      "name": "Andrea",
+      "lastName": "Johnson",
+      "email": "user_ef624da9a4@example.com",
+      "phone": "0512037884",
+      "address": "112 Christine Extensions, Mariotown, MI 97022",
+      "description": "Study product central."
+    }
+  ]
+}

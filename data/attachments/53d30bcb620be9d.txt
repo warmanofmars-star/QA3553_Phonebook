@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": null,
+  "lastName": "Mathis",
+  "phone": "0531749339",
+  "email": "user_6b4ea94f73@example.com",
+  "address": "498 Brandy Union Apt. 452, Lake Lisa, VA 15203",
+  "description": "Hot concern with.",
+  "id": "4e68082c-2f26-4220-bf3c-483dfd287140"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T16:09:57",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

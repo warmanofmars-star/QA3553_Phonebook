@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Maria",
+  "lastName": "Cummings",
+  "phone": "0572381658",
+  "email": "user_5c4dc69a5f@example.com",
+  "address": "62417 Lauren Roads Apt. 073, Nelsontown, MN 49075",
+  "description": "Shake meet church push."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4915a4de-1150-490a-918f-421ad101dafc"
+}

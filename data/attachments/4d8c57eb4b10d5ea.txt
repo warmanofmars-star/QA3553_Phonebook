@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Daniel",
+  "lastName": "Anderson",
+  "phone": "0519950058",
+  "email": "user_8bc1de1e41@example.com",
+  "address": "9281 Timothy Greens Suite 447, Carolineside, CO 43452",
+  "description": "Get manager unit month require join per."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f6efceac-22d2-485b-9aa1-e3aafbb59807"
+}

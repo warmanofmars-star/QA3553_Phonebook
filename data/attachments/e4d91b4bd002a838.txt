@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f7382fd2-96bd-4cbe-9348-2d706c175c98",
+      "name": "Kristen",
+      "lastName": "Smith",
+      "email": "user_dba4a8e707@example.com",
+      "phone": "0514396944",
+      "address": "265 Joseph Stravenue Apt. 052, East Jose, NJ 04850",
+      "description": "Day couple record any pay."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (69 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carlos",
+  "lastName": "Oneill",
+  "phone": "0511482382",
+  "email": null,
+  "address": "757 Hodge Ports Apt. 433, Owensberg, HI 93177",
+  "description": "Official draw recently pass idea.",
+  "id": "48445d71-ca63-40cb-b49c-d22cf3b781da"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

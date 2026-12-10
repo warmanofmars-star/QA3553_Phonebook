@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "12345",
+  "lastName": "Knapp",
+  "phone": "0510990306",
+  "email": "user_53c85b3735@example.com",
+  "address": "641 Maynard Stream, Johnsonhaven, NJ 47601",
+  "description": "Dark best pattern until assume activity kitchen.",
+  "id": "6f1e28db-23d9-40a2-a867-dbe31684cb64"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

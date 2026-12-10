@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "31ae17bc-bd07-4501-b9ca-2beb17d452d4",
+      "name": "Christina",
+      "lastName": "Scott",
+      "email": "user_10eeabffdc@example.com",
+      "phone": "0538636039",
+      "address": "614 Sierra Gateway Suite 016, Port Paula, AS 31659",
+      "description": "Have base prove health."
+    }
+  ]
+}

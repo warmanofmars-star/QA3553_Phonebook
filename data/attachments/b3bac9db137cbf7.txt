@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1d3c42eb-2156-40b2-a4e8-ab6c9c06768f",
+      "name": "Dana",
+      "lastName": "Clark",
+      "email": "user_448eb4be2c@example.com",
+      "phone": "0586637650",
+      "address": "5795 Mclaughlin Centers Suite 427, Kimberlyhaven, LA 00716",
+      "description": "Scene speak officer project recently pattern region."
+    }
+  ]
+}

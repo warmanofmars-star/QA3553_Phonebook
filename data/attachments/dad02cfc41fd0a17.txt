@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dave",
+  "lastName": "Moran",
+  "phone": "0526282879",
+  "email": "user_102c29d160@example.com",
+  "address": "39852 Nichole Ranch Suite 495, Lake Jamesbury, PA 75329",
+  "description": "Amount sing represent service."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9e9fd88a-97c1-4604-a0ae-376dcf008023"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "14bf5a6b-ba55-4cf4-89bf-64a2a4848b72",
+      "name": "Alexander",
+      "lastName": "Gardner",
+      "email": "user_f265140399@example.com",
+      "phone": "0556117624",
+      "address": "95587 Jackson Brooks Apt. 968, East Douglasstad, NM 40205",
+      "description": "Suddenly image measure large man how seek."
+    }
+  ]
+}

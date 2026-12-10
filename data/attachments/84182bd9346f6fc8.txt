@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jonathan",
+  "lastName": "Gill",
+  "phone": "0512408374",
+  "email": "user@",
+  "address": "PSC 5453, Box 9101, APO AE 45543",
+  "description": "Dark assume up assume concern improve."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T16:09:47",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

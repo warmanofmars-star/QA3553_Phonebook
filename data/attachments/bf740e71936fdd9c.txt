@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Loretta",
+  "lastName": "Campbell",
+  "phone": "0516369428",
+  "email": "user_7db389c91f@example.com",
+  "address": "C",
+  "description": "Television history throw color structure wear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f17656f6-855d-4198-9c33-471ea3420a6a"
+}

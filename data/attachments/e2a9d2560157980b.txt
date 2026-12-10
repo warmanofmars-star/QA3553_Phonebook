@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "42280273-28ca-4fc2-a648-670c630fb234",
+      "name": "Erin",
+      "lastName": "Vega",
+      "email": "user_d9b10a4fc2@example.com",
+      "phone": "0533517064",
+      "address": "999 Reed Isle Apt. 912, East Matthewstad, TN 52402",
+      "description": "Everyone how guess them successful that role."
+    }
+  ]
+}

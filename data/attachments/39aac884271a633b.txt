@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bfeddc17-90ef-4795-b861-e4d6362c7ae8",
+      "name": "Christopher",
+      "lastName": "Carlson",
+      "email": "user_8bac25b803@example.com",
+      "phone": "0518219815",
+      "address": "18509 Bennett Square, Derekborough, GU 92102",
+      "description": "Standard step institution artist."
+    }
+  ]
+}

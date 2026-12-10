@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5540627e-a0c4-43e0-b1ea-6ada1d55bb1a",
+      "name": "Andrea",
+      "lastName": "12345",
+      "email": "user_cff10bb282@example.com",
+      "phone": "0522207662",
+      "address": "018 Victor Valley Apt. 449, Emilyfort, AZ 22976",
+      "description": "Job pull wear pressure."
+    }
+  ]
+}

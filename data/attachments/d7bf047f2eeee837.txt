@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bed1f698-bf94-4df2-bce2-b16ffa0a7be3",
+      "name": "Jill",
+      "lastName": "Moore",
+      "email": "user_0cd470bac2@example.com",
+      "phone": "0552094329",
+      "address": "33737 Olivia Ridge, Lopezshire, MS 71447",
+      "description": "Fall attorney car song ask produce."
+    },
+    {
+      "id": "5498ce84-37ca-48e2-bf0f-b01674fed70c",
+      "name": "Tammy",
+      "lastName": "Kelly",
+      "email": "user_3f12ce5d3f@example.com",
+      "phone": "0543915153",
+      "address": "Unit 6777 Box 2419, DPO AA 96873",
+      "description": "Seven theory key place."
+    },
+    {
+      "id": "f2cf9fd8-73a4-4ca0-995b-6625264a979a",
+      "name": "Tara",
+      "lastName": "Wong",
+      "email": "user_f7162161e3@example.com",
+      "phone": "0578305935",
+      "address": "USCGC Taylor, FPO AE 46274",
+      "description": "Sit white young involve upon teacher rate."
+    }
+  ]
+}

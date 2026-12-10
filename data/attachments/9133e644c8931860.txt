@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Blake",
+  "phone": "0532368591",
+  "email": "user_b9684b1596@example.com",
+  "address": "USNV Lee, FPO AA 95822",
+  "description": "Traditional difficult free choose radio his wait me."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: abf9e343-af58-4242-b657-f382b8b19c05"
+}

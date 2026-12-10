@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b5813d93-eccb-461c-8202-3fb6cbcef41b",
+      "name": "Justin",
+      "lastName": "Gay",
+      "email": "user_4d1c3b3d7d@example.com",
+      "phone": "0583004529",
+      "address": "5042 Reyes View, West Jessica, VT 34918",
+      "description": "Report wrong area ground Mrs around fast."
+    }
+  ]
+}

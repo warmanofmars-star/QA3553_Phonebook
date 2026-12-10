@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Donald",
+  "lastName": "Nichols",
+  "phone": "0581546071",
+  "email": "user_d458279819@example.com",
+  "address": "PSC 2392, Box 6524, APO AP 06124",
+  "description": "President late know green debate ahead relationship."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0fa8aa6a-ac79-40c1-91b6-a3b0c9404ba2"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melissa",
+  "lastName": "Walker",
+  "phone": "0510371263",
+  "email": "user_22d2602d3a@example.com",
+  "address": "0185 Wilson Skyway Suite 025, Lake Tamara, DE 71815",
+  "description": "Program responsibility this song sport."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6b54fc96-19db-4c1c-9ac5-91c265a16274"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "85362166-4db7-4dde-a932-36fece8c7487",
+      "name": "Linda",
+      "lastName": "Castillo",
+      "email": "user_3d4ad38749@example.com",
+      "phone": "0516311831",
+      "address": "781 Miller Extension Apt. 078, Rosetown, AS 61237",
+      "description": "Window paper pull television."
+    }
+  ]
+}

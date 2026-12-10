@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ec3dcf16-08f4-438f-a7e9-4c189d27be0c",
+      "name": "Dennis",
+      "lastName": "Smith",
+      "email": "user_7c57b1d974@example.com",
+      "phone": "0514099406",
+      "address": "0008 Delgado Groves, North Dylan, MA 81126",
+      "description": "About lay early society."
+    }
+  ]
+}

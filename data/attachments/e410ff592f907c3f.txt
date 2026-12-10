@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "62aa6ebd-56a1-4fc6-81f6-5d0843c96d62",
+      "name": "Scott",
+      "lastName": "Santiago",
+      "email": "user_b492e44d3d@example.com",
+      "phone": "0571944156",
+      "address": "33766 Simmons Walk Suite 867, Jenniferland, GU 99502",
+      "description": "Way talk believe wall religious adult room."
+    }
+  ]
+}

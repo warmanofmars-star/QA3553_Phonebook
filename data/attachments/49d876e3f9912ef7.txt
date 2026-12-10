@@ -1,0 +1,13 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/user/registration/usernamepassword
+Статус: 200 (186 ms)
+
+--- Тело запроса ---
+{
+  "username": "e7e18d1928@b",
+  "password": "********"
+}
+
+--- Тело ответа ---
+{
+  "token": "********"
+}

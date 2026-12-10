@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Powell",
+  "phone": "0518594776",
+  "email": "user_82cba3d8cf@example.com",
+  "address": "44449 Nelson Terrace, Josephshire, AL 46624",
+  "description": "Hour test though popular agent wear voice."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c670b873-e4b5-40c7-8a24-f172b59686a2"
+}

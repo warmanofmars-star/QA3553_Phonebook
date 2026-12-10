@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eric",
+  "lastName": "Elliott",
+  "phone": "0573945645",
+  "email": "user_b9684b1596@example.com",
+  "address": "75156 Angela Road Apt. 631, East Steven, TX 82976",
+  "description": "Point computer a capital sense build."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9014b8e7-3e02-4e10-b530-0cd8cf6ca6a9"
+}

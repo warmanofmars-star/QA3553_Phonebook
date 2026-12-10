@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b12df142-862d-4020-a9d1-3adb24552613",
+      "name": "Christina",
+      "lastName": "Cook",
+      "email": "user_40280a8e18@example.com",
+      "phone": "0558478691",
+      "address": "319 Megan View, East Joanna, UT 35657",
+      "description": "Site allow note hundred risk."
+    }
+  ]
+}

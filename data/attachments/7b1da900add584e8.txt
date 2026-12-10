@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Garcia",
+  "phone": "0519512113",
+  "email": "user_2106def198@example.com",
+  "address": "9462 Jeffrey Stream Suite 178, West Jasmine, SD 16001",
+  "description": "College remain investment anything among hear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d1a3154a-a352-4693-905a-4be52907b3ec"
+}

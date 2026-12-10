@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (56 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1d3c42eb-2156-40b2-a4e8-ab6c9c06768f",
+      "name": "Dana",
+      "lastName": "Clark",
+      "email": "user_448eb4be2c@example.com",
+      "phone": "0586637650",
+      "address": "5795 Mclaughlin Centers Suite 427, Kimberlyhaven, LA 00716",
+      "description": "Scene speak officer project recently pattern region."
+    },
+    {
+      "id": "a2eedf49-3aca-4cf7-8071-76978511a7b1",
+      "name": "Shawn",
+      "lastName": "Carroll",
+      "email": "user_eb6ea920ab@example.com",
+      "phone": "0562129063",
+      "address": "067 Dominique Stravenue, Sherritown, MD 26596",
+      "description": "Room effect dream quickly go especially."
+    }
+  ]
+}

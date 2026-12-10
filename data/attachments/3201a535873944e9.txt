@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9335b16c-41ae-4cc6-8081-63a4752c168b",
+      "name": "David",
+      "lastName": "Hayes",
+      "email": "user_68d7bc5d04@example.com",
+      "phone": "0520024547",
+      "address": "170 Clifford Inlet, Stokeschester, IL 01602",
+      "description": ""
+    }
+  ]
+}

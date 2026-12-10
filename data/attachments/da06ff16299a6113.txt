@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f847e7b7-1dac-4165-82eb-ccae0300c1fd",
+      "name": "A",
+      "lastName": "White",
+      "email": "user_42da3af786@example.com",
+      "phone": "0510990720",
+      "address": "89544 Robert Forks, Anitashire, IN 07112",
+      "description": "Name set dream."
+    }
+  ]
+}

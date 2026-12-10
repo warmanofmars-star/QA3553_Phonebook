@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5dc8cac0-24d5-416e-8dff-b2f2576337c5",
+      "name": "William",
+      "lastName": "Morris",
+      "email": "user_d85ca156d6@example.com",
+      "phone": "0526838343",
+      "address": "29617 Jason Coves Suite 911, Bellton, IA 87899",
+      "description": "Network late kid art."
+    }
+  ]
+}

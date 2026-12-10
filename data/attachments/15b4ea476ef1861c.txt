@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (9 ms)
+
+--- Тело запроса ---
+{
+  "name": "Diane",
+  "lastName": "Mcfarland",
+  "phone": "0518968168",
+  "email": "@example.com",
+  "address": "6169 Justin Ports Apt. 761, Clarkview, NJ 93538",
+  "description": "Describe team join whose."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T16:09:46",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

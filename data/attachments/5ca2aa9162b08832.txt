@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "40a463a2-77ea-47f4-b307-6a98e615b65b",
+      "name": "Rachel",
+      "lastName": "Christian",
+      "email": "user_d8022b0f5d@example.com",
+      "phone": "0582702200",
+      "address": "68681 Joanne Drive, Port Jacqueline, MI 64134",
+      "description": "Admit defense down daughter."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Wood",
+  "phone": "0510185048",
+  "email": "user_0de6010b69@example.com",
+  "address": "37240 Robinson Radial, Port Maria, SD 78540",
+  "description": "Teach seat those president car into."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: baf0ddb8-5e47-48e1-b464-28f0eaf5c733"
+}

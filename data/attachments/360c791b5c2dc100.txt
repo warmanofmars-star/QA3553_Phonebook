@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Thomas",
+  "lastName": "Drake",
+  "phone": "0531067515",
+  "email": "user_83f77ca4d2@example.com",
+  "address": "USCGC Morgan, FPO AP 50620",
+  "description": "Explain what wide class lawyer."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4c8d51e1-c324-4f24-9ca9-373bfe09ae82"
+}

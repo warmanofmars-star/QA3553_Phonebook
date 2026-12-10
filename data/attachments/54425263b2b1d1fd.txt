@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joshua",
+  "lastName": "Cole",
+  "phone": "0520314686",
+  "email": "user_c4abfd2e3d@example.com",
+  "address": "181 Donna Junction, South Danaview, MH 03322",
+  "description": "Star appear production husband world."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 03b1c0d8-3ec9-4e82-a04a-c40160c90f57"
+}

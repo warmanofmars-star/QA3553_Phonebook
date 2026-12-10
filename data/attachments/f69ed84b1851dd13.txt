@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Justin",
+  "lastName": "Shaw",
+  "phone": "0531920367",
+  "email": "user_a3149c3dc2@example.com",
+  "address": "68613 Baker Crossroad Suite 067, South Christopherport, IN 81878",
+  "description": "Site thousand politics simply group."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 72354f00-d095-4593-8a78-c647061eff76"
+}

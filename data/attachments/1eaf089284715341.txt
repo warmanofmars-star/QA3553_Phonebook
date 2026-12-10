@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (42 ms)
+
+--- Тело запроса ---
+{
+  "name": "Marissa",
+  "lastName": "Sanchez",
+  "phone": "0570267185",
+  "email": "user_e6474b754d@example.com",
+  "address": "093 Tony Avenue Suite 773, South Ericland, UT 09114",
+  "description": "As tax particularly number difference toward you."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 011addef-b69f-44c4-b042-ac0746c2877d"
+}

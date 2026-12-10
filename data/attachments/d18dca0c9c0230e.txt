@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (66 ms)
+
+--- Тело запроса ---
+{
+  "name": "Justin",
+  "lastName": "Lester",
+  "phone": "0524424863",
+  "email": "",
+  "address": "PSC 2854, Box 3402, APO AP 17196",
+  "description": "Nothing peace green meet know coach bill.",
+  "id": "d24e2677-0abd-4c10-b6cf-15b66b047b72"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

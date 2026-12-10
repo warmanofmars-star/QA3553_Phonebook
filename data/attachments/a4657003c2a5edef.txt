@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Monica",
+  "lastName": "Wilcox",
+  "phone": "0528137542",
+  "email": "user_57f95f93bc@example.com",
+  "address": "03216 William Fort Apt. 392, Ashleeview, ID 09201",
+  "description": "Bed type environmental real executive quite."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 83c32892-a8e4-4d84-baf5-68da4f663b91"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Erin",
+  "lastName": "Vega",
+  "phone": "0533517064",
+  "email": "user_d9b10a4fc2@example.com",
+  "address": "999 Reed Isle Apt. 912, East Matthewstad, TN 52402",
+  "description": "Everyone how guess them successful that role."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 42280273-28ca-4fc2-a648-670c630fb234"
+}

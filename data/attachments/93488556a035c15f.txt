@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Megan",
+  "lastName": "Tran",
+  "phone": "0532770884",
+  "email": "user_991c2b5a56@example.com",
+  "address": "85955 Kevin Curve Apt. 177, Thomasshire, MT 83175",
+  "description": "Little management most measure professional performance."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 087d058a-2e54-4a8f-a847-317d6ed812f7"
+}

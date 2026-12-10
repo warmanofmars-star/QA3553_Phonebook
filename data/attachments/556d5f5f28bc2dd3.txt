@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebekah",
+  "lastName": "Myers",
+  "phone": "0522050062",
+  "email": "user_cf6025690a@example.com",
+  "address": "135 Brian Brooks, North Daniel, SD 78224",
+  "description": "Money reason loss war popular second big."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 59e4559a-408e-4b5e-b3bc-f78349e15499"
+}

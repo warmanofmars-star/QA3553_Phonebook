@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (10 ms)
+
+--- Тело запроса ---
+{
+  "name": "Melvin",
+  "lastName": "Bowman",
+  "phone": "0528623095",
+  "email": "user@mail@example.com",
+  "address": "0476 Cummings Orchard Suite 995, Kevinton, VI 13816",
+  "description": "Mean can window."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T16:09:46",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

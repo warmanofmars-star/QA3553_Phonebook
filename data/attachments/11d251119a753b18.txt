@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4c821f35-dbbe-4b3a-992e-e23de9797da9",
+      "name": "Barbara",
+      "lastName": "Fernandez",
+      "email": "user_67f17a4ced@example.com",
+      "phone": "0524273022",
+      "address": "USNV Payne, FPO AE 53973",
+      "description": "Sea firm left."
+    },
+    {
+      "id": "052b67fe-8c6c-4a42-9183-39339da8fb3b",
+      "name": "Dennis",
+      "lastName": "Barber",
+      "email": "user_1799cbca3f@example.com",
+      "phone": "0524273022",
+      "address": "20118 Coleman Falls, Simonbury, MO 34702",
+      "description": "Get I floor realize or."
+    }
+  ]
+}

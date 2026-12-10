@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Ponce",
+  "phone": "0514018057",
+  "email": "user_ca1857024b@example.com",
+  "address": "35531 Rivera Key, East April, CO 20839",
+  "description": "Fall test argue pretty side now."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f2df5931-4634-4e52-97da-df7c5effcddb"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (90 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Soto",
+  "phone": "0512362868",
+  "email": "user_0997560925@example.com",
+  "address": "USS Nguyen, FPO AA 73859",
+  "description": "Hold work though serve level single sit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 48f59f65-d20c-41e6-9e65-cc3085f464e9"
+}

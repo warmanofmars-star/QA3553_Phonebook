@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Armstrong",
+  "phone": "0515688480",
+  "email": "user_ddac4b93d8@example.com",
+  "address": "53475 Sean Lane, North Gregoryton, KY 72890",
+  "description": "Give suffer couple thank environmental what local."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4a52b322-2d97-4375-8a4c-c366b4a71c65"
+}

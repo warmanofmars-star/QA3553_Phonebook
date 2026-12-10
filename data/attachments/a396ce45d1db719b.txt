@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Donna",
+  "lastName": "Wagner",
+  "phone": "056764303364211",
+  "email": "user_bdc74c64d8@example.com",
+  "address": "2476 Fox Flats Apt. 660, South Kimberly, WY 80187",
+  "description": "Conference police film arrive blue various very series."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0262381b-4948-4ae5-98ae-33341718da70"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ruth",
+  "lastName": "Lee",
+  "phone": "0523877307",
+  "email": "user_4c7655c6aa@example.com",
+  "address": "467 Hernandez Heights Apt. 330, Margaretland, MO 70706",
+  "description": "Class box any opportunity role easy ability."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d00774d2-6e87-4af6-93d9-ef08cbedbc05"
+}

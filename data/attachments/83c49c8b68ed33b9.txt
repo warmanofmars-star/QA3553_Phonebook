@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f2df5931-4634-4e52-97da-df7c5effcddb",
+      "name": "David",
+      "lastName": "Ponce",
+      "email": "user_ca1857024b@example.com",
+      "phone": "0514018057",
+      "address": "35531 Rivera Key, East April, CO 20839",
+      "description": "Fall test argue pretty side now."
+    }
+  ]
+}

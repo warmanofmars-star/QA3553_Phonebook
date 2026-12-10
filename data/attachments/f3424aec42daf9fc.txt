@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Rivera",
+  "phone": "0545825400",
+  "email": "user_99a8692e28@example.com",
+  "address": "USNV Adams, FPO AP 13867",
+  "description": "Recently Congress measure book impact affect.",
+  "id": "6e3683cd-7e99-4a2c-bc6a-333afc3d745c"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

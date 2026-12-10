@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (66 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Sanchez",
+  "phone": "0591513201",
+  "email": "user_221bbf253f@example.com",
+  "address": "61042 Jermaine Pass Suite 185, Orrtown, OR 09164",
+  "description": "!@#$%^&*()_+-=12345",
+  "id": "fb3bbf4d-31bb-40e5-bde7-e7cdd980e997"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6864cc6f-81b7-4494-a5e0-2c59d4c9825d",
+      "name": "Molly",
+      "lastName": "Scott",
+      "email": "user_91443a199b@example.com",
+      "phone": "0518255697",
+      "address": "472 Collins Spur, Brandonfort, AS 70018",
+      "description": "Suggest material will leave off green southern opportunity."
+    },
+    {
+      "id": "83c32892-a8e4-4d84-baf5-68da4f663b91",
+      "name": "Monica",
+      "lastName": "Wilcox",
+      "email": "user_57f95f93bc@example.com",
+      "phone": "0528137542",
+      "address": "03216 William Fort Apt. 392, Ashleeview, ID 09201",
+      "description": "Bed type environmental real executive quite."
+    }
+  ]
+}

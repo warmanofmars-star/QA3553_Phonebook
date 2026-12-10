@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (92 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "61b225c7-65af-4087-a582-cba6e9ba4105",
+      "name": "Mark",
+      "lastName": "Lee",
+      "email": "user_5e7eabcf08@example.com",
+      "phone": "0527117586",
+      "address": "5182 Crane Locks, Hudsonshire, DE 95636",
+      "description": "Clear threat worker wish card red ability serve."
+    }
+  ]
+}

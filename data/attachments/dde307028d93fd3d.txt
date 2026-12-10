@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "fca035b9-cb29-46ed-989f-29dc2545c0b6",
+      "name": "Briana",
+      "lastName": "Johnson",
+      "email": "user_ea99e93b4f@example.com",
+      "phone": "0529684603",
+      "address": "430 Burke Mills, New Michellemouth, DE 37743",
+      "description": "Safe total song various doctor pattern around."
+    }
+  ]
+}

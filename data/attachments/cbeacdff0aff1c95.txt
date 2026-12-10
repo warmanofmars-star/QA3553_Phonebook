@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shannon",
+  "lastName": "Stewart",
+  "phone": "0531125719",
+  "email": "пользователь@example.com",
+  "address": "6337 Emily Streets Apt. 698, Jonesville, SD 34198",
+  "description": "Thousand discussion claim stand treatment decide prepare listen.",
+  "id": "40117f46-cf68-4ffb-832a-2d8d8f1266b4"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

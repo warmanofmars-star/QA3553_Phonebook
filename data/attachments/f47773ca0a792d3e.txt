@@ -1,0 +1,8 @@
+16:09:53 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (187 ms)
+16:09:53 [INFO   ] API: Токен добавлен в заголовки сессии
+16:09:53 [INFO   ] API: POST /v1/contacts -> 200 (39 ms)
+16:09:53 [INFO   ] API: GET /v1/contacts -> 200 (39 ms)
+16:09:53 [INFO   ] API: PUT /v1/contacts -> 200 (64 ms)
+16:09:53 [INFO   ] API: GET /v1/contacts -> 200 (36 ms)
+16:09:53 [INFO   ] API: GET /v1/contacts -> 200 (40 ms)
+16:09:54 [INFO   ] API: DELETE /v1/contacts/46864996-acd5-4deb-bddf-7ee156165602 -> 200 (41 ms)

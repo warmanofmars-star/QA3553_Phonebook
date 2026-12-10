@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joanne",
+  "lastName": "Delacruz",
+  "phone": "0515108159",
+  "email": "user_3de866175a@example.com",
+  "address": "77539 Angela Walks Apt. 159, Wardtown, NE 21804",
+  "description": "Still its public white."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2c1fe02c-600c-4e0f-9567-1049009f9921"
+}

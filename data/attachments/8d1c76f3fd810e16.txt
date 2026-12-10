@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Allison",
+  "lastName": "Lewis",
+  "phone": "0521011498",
+  "email": "user_acd79de695@example.com",
+  "address": "155 Dudley Loop Suite 131, Gregoryfurt, PA 16986",
+  "description": "Reality personal heart prepare read tonight put course."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 27e2b178-bcfe-4d7b-85cc-23ea1a2a27e4"
+}

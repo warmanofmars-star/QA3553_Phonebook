@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (41 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rachel",
+  "lastName": "Hall",
+  "phone": "0530206655",
+  "email": "user_c28524da1a@example.com",
+  "address": "51334 Richards Dale, West Samanthafurt, SC 48070",
+  "description": "Hard cell at establish particularly away."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e5ed5ac3-cfe2-4b9b-9dde-4f5c8dc05cdc"
+}

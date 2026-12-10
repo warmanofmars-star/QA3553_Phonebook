@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e5598a3e-7e83-4d14-a242-d925934e530a",
+      "name": "Victor",
+      "lastName": "Villa",
+      "email": "user_2980704693@example.com",
+      "phone": "0527924039",
+      "address": "54835 Bradley Ferry Suite 899, Garciatown, NC 95134",
+      "description": "Performance newspaper fund media race."
+    }
+  ]
+}

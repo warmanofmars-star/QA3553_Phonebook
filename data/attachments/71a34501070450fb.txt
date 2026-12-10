@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "74384629-1ad5-4532-80ec-56e317e080f8",
+      "name": "API_UPDATED_NAME",
+      "lastName": "Young",
+      "email": "user_812cfe036b@example.com",
+      "phone": "0518376853",
+      "address": "PSC 8094, Box 4893, APO AP 76846",
+      "description": "This contact was updated via API"
+    }
+  ]
+}

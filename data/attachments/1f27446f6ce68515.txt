@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (67 ms)
+
+--- Тело запроса ---
+{
+  "name": "Victor",
+  "lastName": "Villa",
+  "phone": "0527924039",
+  "email": "user_2980704693@example.com",
+  "address": "54835 Bradley Ferry Suite 899, Garciatown, NC 95134",
+  "description": "Performance newspaper fund media race."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e5598a3e-7e83-4d14-a242-d925934e530a"
+}

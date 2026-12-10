@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (72 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jorge",
+  "lastName": "Jones",
+  "phone": "0542785266",
+  "email": "user_cf4cbb64b2@example.com",
+  "address": "334 Paige Hill, East Christy, ME 86237",
+  "description": "Go prevent sister environment maintain total point.",
+  "id": "80381ddc-ed4f-496d-8842-3ab96c952dcc"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

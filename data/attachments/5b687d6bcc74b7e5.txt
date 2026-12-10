@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "28ad1d3e-86b8-4aad-aa89-3e875b766ded",
+      "name": "Susan",
+      "lastName": "Smith",
+      "email": "user_a671d23af4@example.com",
+      "phone": "0510574587",
+      "address": "41256 Sarah Islands, Jenniferfort, AL 33821",
+      "description": "Grow do able our country remain young."
+    },
+    {
+      "id": "63ac7afa-7a7d-4dfb-9cb2-d9ee403c6c9b",
+      "name": "Alyssa",
+      "lastName": "Whitaker",
+      "email": "user_7b6e0e74dd@example.com",
+      "phone": "0514011694",
+      "address": "PSC 5892, Box 8470, APO AP 43835",
+      "description": "Language agency able audience pass."
+    },
+    {
+      "id": "98273d5a-08b1-4473-a8ab-7f910fcd7737",
+      "name": "Eileen",
+      "lastName": "Robinson",
+      "email": "user_cdda620c75@example.com",
+      "phone": "0531759766",
+      "address": "986 Smith Falls Apt. 785, New Marcusmouth, GU 70530",
+      "description": "Ok a father rate structure husband opportunity."
+    }
+  ]
+}

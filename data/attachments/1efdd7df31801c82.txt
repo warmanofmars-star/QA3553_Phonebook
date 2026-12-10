@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "40117f46-cf68-4ffb-832a-2d8d8f1266b4",
+      "name": "Shannon",
+      "lastName": "Stewart",
+      "email": "пользователь@example.com",
+      "phone": "0531125719",
+      "address": "6337 Emily Streets Apt. 698, Jonesville, SD 34198",
+      "description": "Thousand discussion claim stand treatment decide prepare listen."
+    }
+  ]
+}

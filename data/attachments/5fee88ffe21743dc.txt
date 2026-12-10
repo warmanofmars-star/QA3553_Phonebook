@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1dafc581-e4e2-4918-a6e8-9a9e6b4bf823",
+      "name": "Sara",
+      "lastName": "Martin",
+      "email": "user_9af4d82a37@example.com",
+      "phone": "0591817916",
+      "address": "5301 Joshua Estates Apt. 601, New Thomasberg, IA 43392",
+      "description": "Specific girl sound lawyer."
+    }
+  ]
+}

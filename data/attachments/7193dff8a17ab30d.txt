@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "585749e9-65e6-4582-8688-c3f8f63bba91",
+      "name": "Jason",
+      "lastName": "Ramirez",
+      "email": "user_f7c52a1e1c@example.com",
+      "phone": "0528591671",
+      "address": "39890 Williams Crossing Suite 895, Austinfurt, KS 12700",
+      "description": "Star husband yourself form soldier crime."
+    },
+    {
+      "id": "4192eb30-898b-4216-af1b-d524e964ad6d",
+      "name": "Brandi",
+      "lastName": "Buckley",
+      "email": "user_5a0cfc717e@example.com",
+      "phone": "0511599192",
+      "address": "02950 Kenneth Village, Portershire, NH 32194",
+      "description": "Bad produce ahead themselves quickly."
+    }
+  ]
+}
