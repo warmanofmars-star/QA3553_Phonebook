@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (122 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7ed856f2-ab55-444f-944a-ecb2b71c2e0d",
+      "name": "Michael",
+      "lastName": "Brown",
+      "email": "user_a63895abd7@example.com",
+      "phone": "0531471881",
+      "address": "61812 Christina Point, East Jenniferton, FL 63962",
+      "description": "Detail entire toward town very whether necessary."
+    }
+  ]
+}

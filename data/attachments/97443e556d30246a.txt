@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebecca",
+  "lastName": "Pacheco",
+  "phone": "0527122430",
+  "email": "user_8ae1232738@example.com",
+  "address": "3901 Brian Village, South Natalie, VA 65843",
+  "description": "Billion imagine open station charge education day."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 10a20665-7244-4394-8f9f-3581d57b90c8"
+}

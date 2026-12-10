@@ -1,0 +1,22 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sharon",
+  "lastName": "Mcgee",
+  "phone": "0546979295",
+  "email": "user_809fb43db9@example.com",
+  "address": "86789 Jonathan Mountains, Port Jaredhaven, WV 41357",
+  "description": "Worker officer no.",
+  "id": "d2085362-5146-4750-b753-eefc4b490f21"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T11:04:16",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: d2085362-5146-4750-b753-eefc4b490f21 not found in your contacts!",
+  "path": "/v1/contacts"
+}

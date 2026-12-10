@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "91729630-a002-45bb-adb3-e4dee156c3e7",
+      "name": "Matthew",
+      "lastName": "Smith",
+      "email": "user_5ef124569d@example.com",
+      "phone": "053297935586485",
+      "address": "239 White Turnpike Suite 571, Anthonyland, HI 44218",
+      "description": "Order rise data consider official spend."
+    }
+  ]
+}

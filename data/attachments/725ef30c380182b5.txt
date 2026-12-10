@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Simmons",
+  "phone": "0512687938",
+  "email": "user_3e16f2310c@example.com",
+  "address": "55542 Martinez Forges, East Lindseyhaven, WI 24065",
+  "description": "Bill discover popular left concern."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d2b3e453-8fa8-4c83-b248-aab34d44b853"
+}

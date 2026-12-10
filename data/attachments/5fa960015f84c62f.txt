@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Levi",
+  "lastName": "Schmidt",
+  "phone": "0572285926",
+  "email": "user_4dd3d6536e@example.com",
+  "address": "72614 Johnson Green Suite 471, South Tylerhaven, MD 68725",
+  "description": "Build fall realize hold list outside policy."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 83584f74-a0b9-4415-b5c1-3fadf2d42c75"
+}

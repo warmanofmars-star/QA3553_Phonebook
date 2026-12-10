@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Robert",
+  "lastName": "Turner",
+  "phone": "0523357915",
+  "email": "user_5a1d68fa30@example.com",
+  "address": "4895 May Creek, Davidport, CT 81648",
+  "description": "Involve nation wrong over its student PM."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1e2bf743-351b-4747-a564-aadc38e7520a"
+}

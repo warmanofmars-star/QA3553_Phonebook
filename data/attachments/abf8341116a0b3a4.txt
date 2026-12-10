@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shannon",
+  "lastName": "Ryan",
+  "phone": "0514957264",
+  "email": "user_7bf3bfc2e2@example.com",
+  "address": "658 Jane Manors Suite 739, West Sarahborough, WA 07523",
+  "description": "Friend apply game take quickly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7c245793-07d1-4f07-af04-a429480f7b7b"
+}

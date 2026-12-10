@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4029d2c4-842e-4a1a-8ffc-449e5a0dd18d",
+      "name": "Tiffany",
+      "lastName": "Stevenson",
+      "email": "user_9fbda29aab@example.com",
+      "phone": "0593951416",
+      "address": "USNV Murphy, FPO AE 12584",
+      "description": "Close item former certain recognize interest employee."
+    }
+  ]
+}

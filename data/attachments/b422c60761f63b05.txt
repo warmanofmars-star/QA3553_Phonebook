@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (30 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "89b83174-e591-4642-ade1-2be36e91b932",
+      "name": "Alexander",
+      "lastName": "Carroll",
+      "email": "a@b",
+      "phone": "0511338578",
+      "address": "Unit 3912 Box 6878, DPO AP 97397",
+      "description": "Election age idea difference western many order."
+    }
+  ]
+}

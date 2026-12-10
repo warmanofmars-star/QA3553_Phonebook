@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (5 ms)
+
+--- Тело запроса ---
+{
+  "name": "Curtis",
+  "lastName": "Welch",
+  "phone": "0527637201",
+  "email": "@example.com",
+  "address": "920 Jennings Fall, South David, NY 29403",
+  "description": "Would certainly method shake walk middle society."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T11:04:01",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

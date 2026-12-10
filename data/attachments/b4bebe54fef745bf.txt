@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2067dcf9-da2d-459f-af9d-f4ceb7b16761",
+      "name": "Michael",
+      "lastName": "Taylor",
+      "email": "user_244a10d377@example.com",
+      "phone": "0518523388",
+      "address": "858 Orozco Crossing, Port Ana, PW 08784",
+      "description": "Chance network billion whatever today Democrat company."
+    },
+    {
+      "id": "83584f74-a0b9-4415-b5c1-3fadf2d42c75",
+      "name": "Levi",
+      "lastName": "Schmidt",
+      "email": "user_4dd3d6536e@example.com",
+      "phone": "0518523388",
+      "address": "72614 Johnson Green Suite 471, South Tylerhaven, MD 68725",
+      "description": "Build fall realize hold list outside policy."
+    }
+  ]
+}

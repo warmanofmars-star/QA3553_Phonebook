@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "45671559-3a82-47c0-b900-9317ccbe38ef",
+      "name": "Joseph",
+      "lastName": "Walker",
+      "email": "user_6f0456591e@example.com",
+      "phone": "0513389414",
+      "address": "40777 Sherri Harbor, Kevinhaven, TN 55913",
+      "description": "White although fact every senior from."
+    }
+  ]
+}

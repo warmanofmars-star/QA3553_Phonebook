@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (119 ms)
+
+--- Тело запроса ---
+{
+  "name": "Daniel",
+  "lastName": "Johnson",
+  "phone": "0533265823",
+  "email": "user_638efcbe7f@example.com",
+  "address": "896 Nunez Squares, West Roberto, ND 37712",
+  "description": "Within stay able father go window."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 453c38d2-eec5-4215-8e17-e757cc44f1b5"
+}

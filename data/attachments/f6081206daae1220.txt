@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "12345",
+  "lastName": "Elliott",
+  "phone": "0515379232",
+  "email": "user_63a25ad810@example.com",
+  "address": "1175 Park Mountains Suite 525, Sullivanmouth, TX 69204",
+  "description": "Then second talk."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 2828669c-e433-480c-a0ee-a9ba7f726760"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michelle",
+  "lastName": "Johnson",
+  "phone": "0529439275",
+  "email": "user_420e2bdfc9@example.com",
+  "address": "4258 Hudson Isle, Port Craig, MH 91682",
+  "description": "Trouble life participant two cost continue serve."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a89ba28f-f0da-4838-9a78-0cc9833f723a"
+}

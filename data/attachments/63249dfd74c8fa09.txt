@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Boyd",
+  "phone": "0518749337",
+  "email": "user_17f8d322f7@example.com",
+  "address": "914 Robinson Forge, Carterport, MD 93226",
+  "description": "Factor system edge ready."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 79555473-fac0-4dac-890a-8d07d9cba7d4"
+}

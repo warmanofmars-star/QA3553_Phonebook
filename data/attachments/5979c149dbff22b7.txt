@@ -1,0 +1,15 @@
+11:06:58 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+11:06:58 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+11:06:59 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (204 ms)
+11:06:59 [INFO   ] API: Токен добавлен в заголовки сессии
+11:06:59 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+11:06:59 [INFO   ] STEP: Зарегистрироваться как user_b596afd03f@example.com
+11:07:00 [INFO   ] UI: Текст Alert: 'Wrong email or password format
+            Email must contains one @ and minimum 2 symbols after last dot
+            Password must contain at least one uppercase letter!
+            Password must contain at least one lowercase letter!
+            Password must contain at least one digit!
+            Password must contain at least one special symbol from [‘$’,’~’,’-‘,’_’]!'
+11:07:00 [INFO   ] STEP: Закрыть Alert (OK)
+11:07:00 [INFO   ] API: GET /v1/contacts -> 200 (36 ms)
+11:07:03 [INFO   ] DRIVER: Видео 6a39fc3c4998ee24e0e04390bbb4fb86.mp4 прикреплено к отчёту

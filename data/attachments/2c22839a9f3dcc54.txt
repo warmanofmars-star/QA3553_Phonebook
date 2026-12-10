@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brent",
+  "lastName": "Allen",
+  "phone": "0527066544",
+  "email": "user_16dfce626b@example.com",
+  "address": "4603 Perez Locks Suite 219, North Victoriaburgh, KS 20570",
+  "description": "Adult rather charge."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ee4e38e9-4f91-41ee-91c6-71c7554267c6"
+}

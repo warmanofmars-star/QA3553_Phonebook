@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "11503e17-a769-43e5-862e-0365c01791f1",
+      "name": "Monica",
+      "lastName": "Miller",
+      "email": "user_b20435f035@example.com",
+      "phone": "0533492023",
+      "address": "25113 Hess Fords Apt. 634, East Brandon, UT 52459",
+      "description": "How wind probably."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amy",
+  "lastName": "!@#$%^&*()_+-=",
+  "phone": "0523968409",
+  "email": "user_70176f52b1@example.com",
+  "address": "15848 Anthony Row Suite 118, Michaeltown, WA 14500",
+  "description": "Face late drug doctor his ahead maintain we."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 87d9db4a-366b-4d17-af57-3860b95e0c71"
+}

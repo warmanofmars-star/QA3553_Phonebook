@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cody",
+  "lastName": "Lindsey",
+  "phone": "0527232081",
+  "email": "user_2d89426dee@example.com",
+  "address": "913 Harris Lights, West Johnbury, CT 92718",
+  "description": "Once another sit member resource ball level."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 860a17b8-a9ce-4f9a-a3a0-1fe804cce315"
+}

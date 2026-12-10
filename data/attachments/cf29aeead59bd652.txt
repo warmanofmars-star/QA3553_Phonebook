@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e4524feb-8c35-4dd7-9282-758f14efee3b",
+      "name": "Cassandra",
+      "lastName": "Sparks",
+      "email": "user_03745688a3@example.com",
+      "phone": "0590350056",
+      "address": "76805 Wilkinson Points Apt. 617, Ericksonmouth, ME 88484",
+      "description": "Wonder gun cost effect teacher."
+    }
+  ]
+}

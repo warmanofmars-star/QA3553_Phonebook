@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brittany",
+  "lastName": "Ross",
+  "phone": "0555723033",
+  "email": "user_1daae59d8c@example.com",
+  "address": "1556 Cameron Manors, Martinchester, AS 06969",
+  "description": "Have man majority meeting agency child find home."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4e55a3e4-a407-408a-a82f-6669b6212771"
+}

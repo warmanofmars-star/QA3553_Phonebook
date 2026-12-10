@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jason",
+  "lastName": "Munoz",
+  "phone": "0571599114",
+  "email": "user_5aff30ce10@example.com",
+  "address": "07727 Erika Fords Apt. 490, Port Laura, IN 11367",
+  "description": "Who lawyer find consider establish run."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 314da2c3-9515-4853-9fee-092a2d863019"
+}

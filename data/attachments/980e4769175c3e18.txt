@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Bryan",
+  "phone": "0524853531",
+  "email": "user_04253e7c57@example.com",
+  "address": "9359 Pruitt Port, North Matthewfort, WA 01253",
+  "description": "Suggest she decide difference."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bee6c2d8-b07a-4bd9-b694-234f7d208487"
+}

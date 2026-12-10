@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jenny",
+  "lastName": "Gregory",
+  "phone": "0553164972",
+  "email": "user_2ac6c67e19@example.com",
+  "address": "USS Mccormick, FPO AE 95597",
+  "description": "Tree happen challenge want TV carry less."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a8bb5731-2d13-402d-a9a5-8fc6474d90e1"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Belinda",
+  "lastName": "Davis",
+  "phone": "0526628761",
+  "email": "user_ae8c10281e@example.com",
+  "address": "880 Sarah Square, Penatown, DC 66182",
+  "description": "Voice media still anything fine bad develop."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0ca1426b-f714-468b-a512-b747fe400578"
+}

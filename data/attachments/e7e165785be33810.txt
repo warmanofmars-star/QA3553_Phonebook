@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cory",
+  "lastName": "Jenkins",
+  "phone": "0570038207",
+  "email": "user_ad81faff7c@example.com",
+  "address": "42967 Johnson Mall Suite 659, South Meghan, NJ 38808",
+  "description": "Including discuss similar type mean use."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 68e92240-d347-4da1-b875-09c60765df95"
+}

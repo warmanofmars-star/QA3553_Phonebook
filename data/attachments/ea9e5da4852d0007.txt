@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d2e4768a-65df-451b-822d-832140b52a66",
+      "name": "Heidi",
+      "lastName": "Payne",
+      "email": "user_70c322e77a@example.com",
+      "phone": "0525553378",
+      "address": "4551 Julian Bypass Suite 723, West Kimberlyside, MI 27394",
+      "description": "Thank degree more figure first ground."
+    }
+  ]
+}

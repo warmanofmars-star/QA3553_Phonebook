@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "63cc2f72-aaaf-4a25-a28d-f5953fc67654",
+      "name": "Katherine",
+      "lastName": "Rivera",
+      "email": "user_cf757b3cdf@example.com",
+      "phone": "0523524214",
+      "address": "USS Walker, FPO AP 10836",
+      "description": "Research nature sometimes myself prevent."
+    }
+  ]
+}

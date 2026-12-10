@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "760776d8-7bae-48af-875b-63d68b425fa3",
+      "name": "Ivan",
+      "lastName": "Ivanov",
+      "email": "",
+      "phone": "0501234567",
+      "address": "Tel Aviv",
+      "description": "desc"
+    }
+  ]
+}

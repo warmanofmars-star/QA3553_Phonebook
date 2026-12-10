@@ -1,0 +1,17 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Adams",
+  "phone": "0523826210",
+  "address": "81295 Matthew Fort, Lake Haleyport, PW 55677",
+  "description": "Car grow together turn soldier protect.",
+  "id": "bd857ed2-8901-44cf-9d74-cd4dbfe362e8"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

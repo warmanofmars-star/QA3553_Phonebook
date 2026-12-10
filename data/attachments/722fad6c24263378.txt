@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e31b3e1f-8b9b-400c-bd1c-af0b12814305",
+      "name": "Samantha",
+      "lastName": "Martin",
+      "email": "user_785ab8e2bb@example.com",
+      "phone": "0550922460",
+      "address": "14305 Cain Crossroad, Thomasberg, IN 07192",
+      "description": "Budget red free until."
+    }
+  ]
+}

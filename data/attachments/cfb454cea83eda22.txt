@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "69dc2ebb-f07b-4c12-a6e0-d9d1fee71651",
+      "name": "Rachael",
+      "lastName": "Kelley",
+      "email": "user_a203dc2b32@example.com",
+      "phone": "0525674526",
+      "address": "USNS Evans, FPO AA 06404",
+      "description": "Fire agreement enough happen leave way personal on."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7da02f4d-9665-434d-b928-2a70ac519104",
+      "name": "Ronnie",
+      "lastName": "Bradley",
+      "email": "user_94e3aca81c@example.com",
+      "phone": "0517099060",
+      "address": "37848 Brown Fort, Thomasville, OK 69087",
+      "description": "Choice single pull."
+    }
+  ]
+}

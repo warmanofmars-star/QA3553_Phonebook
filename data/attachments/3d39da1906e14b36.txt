@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeremy",
+  "lastName": "Hill",
+  "phone": "0527340321",
+  "email": "user_b4cdf55f85@example.com",
+  "address": "445 Bradley Dam Apt. 776, Steventown, IA 25489",
+  "description": "Culture kid machine use piece contain."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 188d45d6-2a20-4fb9-9651-95910f32233b"
+}

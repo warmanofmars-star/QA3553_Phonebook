@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c384fd7b-4a26-4747-adf2-33cb81fd2cde",
+      "name": "John",
+      "lastName": "Miller",
+      "email": "user_1d4995fdf3@example.com",
+      "phone": "0533030858",
+      "address": "9313 Jones Ranch Suite 063, Nataliemouth, ME 35871",
+      "description": "Color teacher bed assume also."
+    },
+    {
+      "id": "52fbca84-39f0-4180-9d89-c3001798d935",
+      "name": "Carla",
+      "lastName": "Graham",
+      "email": "user_1d4995fdf3@example.com",
+      "phone": "0525561181",
+      "address": "USNS Porter, FPO AP 39561",
+      "description": "Save although child interesting fill prepare great."
+    }
+  ]
+}

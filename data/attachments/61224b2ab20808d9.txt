@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "457e5d8c-9ef4-42ba-9ce1-49237e764bc8",
+      "name": "Dawn",
+      "lastName": "Green",
+      "email": "user_bc328ab3a9@example.com",
+      "phone": "0517255040",
+      "address": "9404 Jenkins Heights Suite 157, South Bryanhaven, OK 57462",
+      "description": "Five none consider notice cover."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c0eda611-a081-4f45-a489-796d006a09bd",
+      "name": "Amanda",
+      "lastName": "Moreno",
+      "email": "user_ca9b224860@example.com",
+      "phone": "0533589126",
+      "address": "4259 Martinez Burgs Suite 787, West Samanthachester, FL 78250",
+      "description": ""
+    }
+  ]
+}

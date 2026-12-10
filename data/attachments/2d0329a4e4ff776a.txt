@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kimberly",
+  "lastName": "Phillips",
+  "phone": "0598058138",
+  "email": "user_67bf969ac6@example.com",
+  "address": "9569 Alexander Circle Apt. 515, Campbellmouth, UT 73166",
+  "description": "Rate partner else see chance people it why."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e3e11a02-1754-4e9f-b80c-36e67f9acd3d"
+}

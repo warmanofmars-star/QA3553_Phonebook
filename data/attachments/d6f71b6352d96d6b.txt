@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (68 ms)
+
+--- Тело запроса ---
+{
+  "name": "Travis",
+  "lastName": "Miller",
+  "phone": "0510883430",
+  "email": "",
+  "address": "86442 Michael Turnpike, Jeffreyfort, GU 20141",
+  "description": "Up probably along plan bed effort.",
+  "id": "70d50611-e073-4c1e-9339-9cd3a514ccae"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

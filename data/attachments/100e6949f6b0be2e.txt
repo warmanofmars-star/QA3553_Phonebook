@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (120 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "46a5db45-2de6-42ee-b5bf-b2d7012a023c",
+      "name": "Jaime",
+      "lastName": "Clarke",
+      "email": "user_aa59428dad@example.com",
+      "phone": "0533283364",
+      "address": "57199 Daniel Way Suite 257, North Melissachester, ID 75786",
+      "description": "Southern scene from war side."
+    }
+  ]
+}

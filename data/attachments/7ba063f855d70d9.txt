@@ -1,0 +1,17 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Norma",
+  "lastName": "Molina",
+  "phone": "0529412211",
+  "email": "user_f54220dc2b@example.com",
+  "address": "PSC 1888, Box 4000, APO AP 46276",
+  "id": "dfa59f66-47bf-460f-b879-98697407af48"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

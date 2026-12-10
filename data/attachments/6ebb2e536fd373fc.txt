@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f90c14a6-34d9-4b0c-9a48-4f87a2b67b42",
+      "name": "Glenn",
+      "lastName": "Montgomery",
+      "email": "user_002c73400d@example.com",
+      "phone": "0588095670",
+      "address": "6485 Justin Mission, New Michelleborough, AR 53194",
+      "description": "Address house number five."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sarah",
+  "lastName": "Lopez",
+  "phone": "0589270321",
+  "email": "user_340f79a8d1@example.com",
+  "address": "7174 Tate Courts Apt. 868, New Edwin, AK 93281",
+  "description": "Especially quite figure nothing series majority."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8affb8d7-501b-4531-8b0c-a5be418d9ebb"
+}

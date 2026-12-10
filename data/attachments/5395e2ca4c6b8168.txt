@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "2ee58c39-ac54-4efe-bfa3-9b1248c6d2b3",
+      "name": "Cheryl",
+      "lastName": "Norman",
+      "email": "user_491729da3f@example.com",
+      "phone": "0513265468",
+      "address": "12345",
+      "description": "Deep computer over score between thus research organization."
+    }
+  ]
+}

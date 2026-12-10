@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (5 ms)
+
+--- Тело запроса ---
+{
+  "name": "Juan",
+  "lastName": "Solomon",
+  "phone": "0569256508",
+  "email": "user_8b2c884508@example.com",
+  "address": null,
+  "description": "Eat season ability marriage already."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T11:04:01",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "address": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

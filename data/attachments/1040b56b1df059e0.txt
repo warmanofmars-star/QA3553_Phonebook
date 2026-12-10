@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cheryl",
+  "lastName": "Rojas",
+  "phone": "0512931704",
+  "email": "user_fab1734590@example.com",
+  "address": "5645 Joshua Burgs Apt. 838, Herreratown, CT 67553",
+  "description": "Factor major much government side hard house hospital."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6f76e9b1-cdfb-4ada-adf8-a6918d7b59d7"
+}

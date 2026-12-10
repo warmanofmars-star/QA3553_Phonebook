@@ -1,9 +1,0 @@
-22:01:36 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
-22:01:36 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
-22:01:37 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (442 ms)
-22:01:37 [INFO   ] API: Токен добавлен в заголовки сессии
-22:01:37 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
-22:01:38 [INFO   ] STEP: Зарегистрироваться как user_16bf3fc0dc@example.com
-22:01:39 [INFO   ] UI: Текст Alert: 'User already exist'
-22:01:39 [INFO   ] API: GET /v1/contacts -> 200 (110 ms)
-22:01:42 [INFO   ] DRIVER: Видео f0adf1db78feb5140ba38915012b7d7c.mp4 прикреплено к отчёту

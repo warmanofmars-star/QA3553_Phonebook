@@ -1,0 +1,10 @@
+11:07:52 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+11:07:52 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+11:07:55 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (450 ms)
+11:07:55 [INFO   ] API: Токен добавлен в заголовки сессии
+11:07:55 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+11:07:56 [INFO   ] STEP: Войти как user_b588891eb2@example.com
+11:07:58 [INFO   ] UI: Текст Alert: 'Wrong email or password'
+11:07:58 [INFO   ] STEP: Закрыть Alert (OK)
+11:07:59 [INFO   ] API: GET /v1/contacts -> 200 (120 ms)
+11:08:02 [INFO   ] DRIVER: Видео 6d70cee0-571e-4b8b-aff8-c058677b9739.mp4 прикреплено к отчёту

@@ -1,0 +1,22 @@
+11:06:33 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+11:06:33 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+11:06:37 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (493 ms)
+11:06:37 [INFO   ] API: Токен добавлен в заголовки сессии
+11:06:37 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+11:06:37 [INFO   ] STEP: Войти как user_9eb643cccb@example.com
+11:06:39 [INFO   ] API: POST /v1/contacts -> 200 (123 ms)
+11:06:39 [INFO   ] API: GET /v1/contacts -> 200 (117 ms)
+11:06:39 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+11:06:39 [INFO   ] STEP: Открыть карточку контакта 0526214240
+11:06:40 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+11:06:40 [INFO   ] STEP: Изменить поля формы редактирования
+11:06:40 [INFO   ] STEP: Изменить поле name на 'Nicole'
+11:06:40 [INFO   ] STEP: Изменить поле last_name на 'White'
+11:06:40 [INFO   ] STEP: Изменить поле phone на '0520013126'
+11:06:40 [INFO   ] STEP: Изменить поле email на 'user_63ec959031@example.com'
+11:06:41 [INFO   ] STEP: Изменить поле address на '05007 Archer Viaduct, Vaughnburgh, LA 75379'
+11:06:41 [INFO   ] STEP: Изменить поле description на 'Government drug better throw travel.'
+11:06:46 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Government drug better throw travel.', фактически '[object Undefined]'
+11:06:46 [INFO   ] API: GET /v1/contacts -> 200 (121 ms)
+11:06:47 [INFO   ] API: DELETE /v1/contacts/b6526c43-ca07-4fa8-aa5b-7672bab39fdd -> 200 (122 ms)
+11:06:50 [INFO   ] DRIVER: Видео 9778f284-14c6-4b6b-bcd7-f881320d997c.mp4 прикреплено к отчёту

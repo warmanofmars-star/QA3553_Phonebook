@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (126 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ronnie",
+  "lastName": "Maldonado",
+  "phone": "0517099060",
+  "email": "user_94e3aca81c@example.com",
+  "address": "37848 Brown Fort, Thomasville, OK 69087",
+  "description": "Choice single pull."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7da02f4d-9665-434d-b928-2a70ac519104"
+}

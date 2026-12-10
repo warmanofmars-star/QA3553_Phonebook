@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6ce09337-d04e-4c4d-b8f7-90b33d8c4dad",
+      "name": "Sarah",
+      "lastName": "Martin",
+      "email": "user_2e29e040d1@example.com",
+      "phone": "0519422189",
+      "address": "9292 Sparks Turnpike, Lake Wendy, SD 80185",
+      "description": "General author determine event."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b1be9b43-c7ae-47a0-b1cf-3b870990e134",
+      "name": "Jasmine",
+      "lastName": "Griffin",
+      "email": "user_b4294d7caa@example.com",
+      "phone": "0526235298",
+      "address": "Unit 7423 Box 2739, DPO AP 47070",
+      "description": "Quality all require similar economy radio drive take."
+    }
+  ]
+}

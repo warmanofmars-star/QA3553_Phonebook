@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7c15fd70-bd0a-4ba4-9275-bfeb9a2f91fc",
+      "name": "Toni",
+      "lastName": "Cross",
+      "email": "user_82c90e2335@example.com",
+      "phone": "0518951978",
+      "address": "758 Hartman Summit Apt. 976, Jeremymouth, PR 44687",
+      "description": "Property save around artist."
+    }
+  ]
+}

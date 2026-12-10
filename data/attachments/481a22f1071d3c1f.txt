@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (123 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joshua",
+  "lastName": "Ortiz",
+  "phone": "0528282504",
+  "email": "user_52b13ada3b@example.com",
+  "address": "092 Roberson Hills, Cardenasmouth, NJ 29591",
+  "description": "Difference imagine certain grow hand general accept."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5517823d-c233-419f-87d7-a566e70dc976"
+}

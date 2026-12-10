@@ -1,0 +1,13 @@
+11:05:53 [INFO   ] DRIVER: Ожидание узла firefox в Selenium Grid: http://selenium-hub:4444/status
+11:05:53 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: firefox
+11:05:56 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (494 ms)
+11:05:56 [INFO   ] API: Токен добавлен в заголовки сессии
+11:05:56 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+11:05:57 [INFO   ] STEP: Войти как user_c8a666be68@example.com
+11:05:58 [INFO   ] API: POST /v1/contacts -> 200 (121 ms)
+11:05:59 [INFO   ] API: GET /v1/contacts -> 200 (121 ms)
+11:05:59 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+11:05:59 [INFO   ] STEP: Открыть карточку контакта 0515323124
+11:06:00 [INFO   ] API: GET /v1/contacts -> 200 (120 ms)
+11:06:00 [INFO   ] API: DELETE /v1/contacts/014871f7-2937-4c2c-a67a-e60c8788390d -> 200 (123 ms)
+11:06:03 [INFO   ] DRIVER: Видео 3349f37b-2907-4d40-80fb-b8963785b77c.mp4 прикреплено к отчёту

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "451fd1d4-d26a-467a-9e40-811e12fbe483",
+      "name": "Patricia",
+      "lastName": "Cooper",
+      "email": "user_aa6ea3a57e@example.com",
+      "phone": "0516153480",
+      "address": "595 Larson Isle Suite 168, South Christopher, HI 89444",
+      "description": "Group huge inside four adult throw officer."
+    }
+  ]
+}

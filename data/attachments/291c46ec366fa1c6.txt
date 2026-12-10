@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (123 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jaime",
+  "lastName": "Clarke",
+  "phone": "0533283364",
+  "email": "user_aa59428dad@example.com",
+  "address": "57199 Daniel Way Suite 257, North Melissachester, ID 75786",
+  "description": "Southern scene from war side."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 46a5db45-2de6-42ee-b5bf-b2d7012a023c"
+}

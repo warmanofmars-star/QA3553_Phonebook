@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7c245793-07d1-4f07-af04-a429480f7b7b",
+      "name": "Shannon",
+      "lastName": "Ryan",
+      "email": "user_7bf3bfc2e2@example.com",
+      "phone": "0514957264",
+      "address": "658 Jane Manors Suite 739, West Sarahborough, WA 07523",
+      "description": "Friend apply game take quickly."
+    }
+  ]
+}

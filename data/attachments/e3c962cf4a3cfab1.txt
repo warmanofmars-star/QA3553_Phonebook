@@ -1,0 +1,23 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (6 ms)
+
+--- Тело запроса ---
+{
+  "lastName": "Grant",
+  "phone": "0514158164",
+  "email": "user_720e417170@example.com",
+  "address": "769 Small Ferry Apt. 655, West Robert, WI 05006",
+  "description": "Process community understand about.",
+  "id": "725afdfe-8ba6-4671-9e29-8d6f95ff08ba"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-10T11:04:11",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

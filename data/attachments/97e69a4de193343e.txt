@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "1a0f37a8-b9c0-4658-a4ac-0c704db2e4dd",
+      "name": "Joseph",
+      "lastName": "Mendez",
+      "email": "user_462561ba2a@example.com",
+      "phone": "0561752462",
+      "address": "76390 Trujillo Plaza Apt. 223, Huntmouth, OK 77012",
+      "description": "Thought several after series."
+    }
+  ]
+}

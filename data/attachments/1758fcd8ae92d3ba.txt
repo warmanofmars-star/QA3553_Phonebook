@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (118 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eric",
+  "lastName": "Lowery",
+  "phone": "0524036812",
+  "email": "user_b9a3fcb16a@example.com",
+  "address": "87031 Kathleen Fall, Port Roberthaven, NM 96287",
+  "description": "Best reveal commercial read development central."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 03ce5147-ef85-44f8-ac94-c5e3f732e08e"
+}

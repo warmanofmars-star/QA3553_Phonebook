@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Arthur",
+  "lastName": "Gonzalez",
+  "phone": "0526470461",
+  "email": "user_62d04c32a0@example.com",
+  "address": "2844 Joseph Meadow, East Lisa, IA 87674",
+  "description": "Week travel else as human health."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1fbfa872-ac23-426e-801e-a58197005ab5"
+}

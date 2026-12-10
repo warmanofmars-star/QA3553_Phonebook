@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jasmine",
+  "lastName": "Griffin",
+  "phone": "0526235298",
+  "email": "user_b4294d7caa@example.com",
+  "address": "Unit 7423 Box 2739, DPO AP 47070",
+  "description": "Quality all require similar economy radio drive take."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b1be9b43-c7ae-47a0-b1cf-3b870990e134"
+}

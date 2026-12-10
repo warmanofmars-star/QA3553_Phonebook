@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Erica",
+  "lastName": "Soto",
+  "phone": "0528576366",
+  "email": "user_59cb1fd1ff@example.com",
+  "address": "1771 Dale Meadows, New Katelynshire, CA 33094",
+  "description": "Outside into live serve blue player admit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3c632ccc-aa11-4a5d-884e-589f0c6e6a03"
+}

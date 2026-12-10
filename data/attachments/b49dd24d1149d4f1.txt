@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicole",
+  "lastName": "Thompson",
+  "phone": "0546659881",
+  "email": "user_be3826cd74@example.com",
+  "address": "9462 Leonard Gardens Apt. 363, East Melanie, SC 61082",
+  "description": "Fact president game."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 31408dcb-7d7b-43de-9380-bd4c6fb1d2f3"
+}

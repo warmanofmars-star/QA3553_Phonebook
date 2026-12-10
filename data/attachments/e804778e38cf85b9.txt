@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Maureen",
+  "lastName": "Arnold",
+  "phone": null,
+  "email": "user_a013bb9819@example.com",
+  "address": "824 Sean Prairie, Lake Stephenland, PW 64281",
+  "description": "Him investment authority trip relate once."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 42c55944-d33b-4677-ae7d-495fb46b38c9"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0bf51c0c-cf0c-4239-b2e4-1f85d01b9f40",
+      "name": "Meghan",
+      "lastName": "Carter",
+      "email": "user_f56c4b2f07@example.com",
+      "phone": "0543633845",
+      "address": "4657 Helen Lodge Apt. 111, Benjaminhaven, AK 39770",
+      "description": "Particular level visit song."
+    }
+  ]
+}

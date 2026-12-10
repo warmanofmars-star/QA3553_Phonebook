@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+{
+  "name": "Megan",
+  "lastName": "Ingram",
+  "phone": "0515323124",
+  "email": "user_0dfa4a1679@example.com",
+  "address": "7661 Patrick Field Apt. 158, West Thomas, WV 65317",
+  "description": "Prevent test coach between hundred throw popular activity."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 014871f7-2937-4c2c-a67a-e60c8788390d"
+}

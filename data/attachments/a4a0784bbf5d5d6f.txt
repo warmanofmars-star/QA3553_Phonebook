@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandy",
+  "lastName": "Shaw",
+  "phone": "0527942025",
+  "email": "user_2ec3e02038@example.com",
+  "address": "1926 Shaw Junction, North Richard, OK 83337",
+  "description": "Sort yourself far and win feel candidate."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e412145f-517b-4451-b3a9-4cf77c0dea18"
+}

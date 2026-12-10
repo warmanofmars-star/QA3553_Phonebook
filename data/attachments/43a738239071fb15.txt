@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9f3cb823-7fb6-4251-8c9a-5a7b3049a8b4",
+      "name": "Johnny",
+      "lastName": "Lane",
+      "email": "user_ab16e4c3ef@example.com",
+      "phone": "0553663479",
+      "address": "7713 Brown Lane Suite 099, Lake Seth, MH 19629",
+      "description": "Begin near throughout present big clear food investment."
+    }
+  ]
+}

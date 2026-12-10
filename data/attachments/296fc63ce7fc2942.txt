@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Katelyn",
+  "lastName": "Wolfe",
+  "phone": "0522163790",
+  "email": "user_bfe948d9d7@example.com",
+  "address": "584 John Tunnel, Wrightstad, NH 05476",
+  "description": "Such yes tend everybody model against table."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 86118c6d-2382-42ac-beb1-6871e8bee258"
+}

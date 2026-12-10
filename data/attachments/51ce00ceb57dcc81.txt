@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lori",
+  "lastName": "Bauer",
+  "phone": "0577946510",
+  "email": "user_4d45ad1807@example.com",
+  "address": "260 Lewis Pine, Ginaview, MS 75594",
+  "description": "These finish create wrong interview."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9892ce4e-8be8-4110-b120-77c5e6cf38d2"
+}

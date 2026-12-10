@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6b980f98-f51e-4aaa-a5fb-859bd429405b",
+      "name": "Ashley",
+      "lastName": "Davis",
+      "email": "user_92a356f82a@example.com",
+      "phone": "0523909763",
+      "address": "64656 Edwin Pike Suite 805, Bergertown, MN 35534",
+      "description": "Choose source small key."
+    }
+  ]
+}

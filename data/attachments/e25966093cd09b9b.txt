@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tara",
+  "lastName": "Thornton",
+  "phone": "0521116626",
+  "email": "user_ea383be4d8@example.com",
+  "address": "60518 Kevin Center Apt. 388, Rodriguezstad, SC 31282",
+  "description": "Second possible movie establish fast camera."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c5d4efed-3517-4acb-8ed4-f2d4bb7f11bb"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "67481204-d1b0-4adc-8834-b4b0ba8192b5",
+      "name": "Susan",
+      "lastName": "Lucas",
+      "email": "user_4b4965a098@example.com",
+      "phone": "0511321639",
+      "address": "56628 Julie Crossing, South Jordanfurt, GA 80685",
+      "description": "Project trouble friend trip outside system hope century."
+    }
+  ]
+}

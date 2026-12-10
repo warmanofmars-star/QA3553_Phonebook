@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (43 ms)
+
+--- Тело запроса ---
+{
+  "name": "Patricia",
+  "lastName": "Cooper",
+  "phone": "0516153480",
+  "email": "user_aa6ea3a57e@example.com",
+  "address": "595 Larson Isle Suite 168, South Christopher, HI 89444",
+  "description": "Group huge inside four adult throw officer."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 451fd1d4-d26a-467a-9e40-811e12fbe483"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joshua",
+  "lastName": "Monroe",
+  "phone": "0521210420",
+  "email": "user_1090307e90@example.com",
+  "address": "Unit 4930 Box 1270, DPO AP 07940",
+  "description": "Really Mr majority worry hit meeting second scientist."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f13b84cb-0e21-4227-b5d5-332a77dd3543"
+}

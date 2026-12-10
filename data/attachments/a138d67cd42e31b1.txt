@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Olivia",
+  "lastName": "Hall",
+  "phone": "0528350598",
+  "email": "user_c795d12591@example.com",
+  "address": "49915 Williams Keys Suite 736, Fowlerfurt, MA 87323",
+  "description": "Level professor also source."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f1a6665e-874f-4d67-85e7-92536c0b81dc"
+}

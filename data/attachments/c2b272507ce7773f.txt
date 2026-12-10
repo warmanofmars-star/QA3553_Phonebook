@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Susan",
+  "lastName": "12345",
+  "phone": "0520027614",
+  "email": "user_be523b1082@example.com",
+  "address": "94234 Jacob Crossroad Suite 311, Diazbury, SD 01454",
+  "description": "Knowledge skill board garden reflect why."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f472ae63-5175-4142-a98d-bfbafc070997"
+}

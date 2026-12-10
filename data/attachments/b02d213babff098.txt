@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (118 ms)
+
+--- Тело запроса ---
+{
+  "name": "Carl",
+  "lastName": "Williams",
+  "phone": "0530117296",
+  "email": "user_8a1c7abd99@example.com",
+  "address": "5608 Hughes Forks Apt. 961, East Lanceland, OH 15619",
+  "description": "Society challenge visit worry TV home."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ae992c5d-6ce9-4618-a527-3614520de54e"
+}

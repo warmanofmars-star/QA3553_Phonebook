@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "11c00349-637a-4caa-b4ac-eca5923556db",
+      "name": "Joseph",
+      "lastName": "Gillespie",
+      "email": "user_1358c63b86@example.com",
+      "phone": "0527777399",
+      "address": "4587 Kevin Trail, New Christopherbury, NC 09552",
+      "description": "Just task usually stay language series."
+    }
+  ]
+}

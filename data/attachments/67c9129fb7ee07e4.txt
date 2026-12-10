@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tara",
+  "lastName": "Brown",
+  "phone": "0510261573",
+  "email": "user_d5fbb37c9f@example.com",
+  "address": "28789 Sydney Ports Apt. 122, Lake Danielle, HI 90979",
+  "description": "Play employee take become food."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c205e24d-c63f-4ad3-a9d6-257c24cce201"
+}

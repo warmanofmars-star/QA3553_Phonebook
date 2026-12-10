@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Simpson",
+  "phone": "0529472443",
+  "email": "user_aecd84db11@example.com",
+  "address": "USCGC Mathis, FPO AA 12269",
+  "description": "Brother door nor all theory officer stay."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bd0a9b48-a605-41b3-8e67-5569bed42ab3"
+}
