@@ -1,8 +1,8 @@
 """
-Матрица покрытия требований из тегов автотестов — на двух языках — и цифры в README.md.
+Матрица покрытия требований из тегов автотестов — на двух языках — и цифры в README.md и README.ru.md.
 
-    python ci/coverage_matrix.py           # пересобрать обе матрицы и блоки README.md
-    python ci/coverage_matrix.py --check   # только проверить, что все три файла актуальны (для CI)
+    python ci/coverage_matrix.py           # пересобрать обе матрицы и блоки обоих README
+    python ci/coverage_matrix.py --check   # только проверить, что все четыре файла актуальны (для CI)
 
 Матрица: docs/coverage.md — английская (на неё ссылается README), docs/coverage.ru.md — русская.
 Обе строятся из одних данных одним проходом, отличаются только текстами: подписи генератора —
@@ -31,19 +31,24 @@
 русский оригинал и *_en; поле без пары или пара без поля — ошибка (как в реестрах, без
 значений по умолчанию: иначе английская матрица молча показала бы русский текст или пустоту).
 
-README.md пишется руками, но цифры и таблицы реестров в нём генерируются — иначе расходятся
-с набором и реестрами:
+README двуязычный: README.md — основной, английский (его открывает GitHub), README.ru.md —
+русский перевод. Оба пишутся руками, но цифры и таблицы реестров в них генерируются — иначе
+расходятся с набором и реестрами:
   * <!-- generated:NAME --> ... <!-- /generated:NAME --> — текст между маркерами
     переписывает генератор (руками не править): counts — число тестов по папкам,
     coverage — сводная таблица покрытия, pipeline — сколько прогонов даёт разбиение CI,
-    known_bugs и observations — таблицы реестров из полей *_en data/known_bugs.py и
-    data/observations.py (в порядке реестра; README на английском, русский оригинал — в реестре).
+    known_bugs и observations — таблицы реестров data/known_bugs.py и data/observations.py
+    в порядке реестра: в README.md — поля *_en, в README.ru.md — русские оригиналы. Подписи
+    блоков — словарь LABELS, у каждого README — свой язык.
     Выражения -m и браузеры для pipeline читаются из .github/workflows/tests.yml,
     число тестов по выражению — сбором pytest с этим -m из корня, как в CI. Заодно
     проверяется, что разбиение запускает каждый тест матрицы ровно один раз (check_split).
 Нет маркера, маркер повторён, не закрыт или неизвестен — ошибка: иначе блок молча перестал бы
 обновляться. Прежние маркеры registry: (таблицы реестров писались руками) тоже неизвестны —
 забытый такой блок не останется молча ручным.
+Структура обоих README одна: одинаковая последовательность заголовков (#, ##, ###) и тех же
+generated-маркеров в том же порядке — иначе перевод молча отстал бы от оригинала (раздел
+добавили в одном README и забыли в другом). Расхождение — ошибка с номером заголовка или маркером.
 Маркер внутри абзаца не ставится в начало строки: строка, начинающаяся с <!--, для Markdown —
 HTML-блок, и разметка в ней (**жирный**) не отрисуется.
 """
@@ -65,7 +70,8 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX_PATH = ROOT / "docs" / "requirements_index.yml"
 # Английская — под прежним именем: на docs/coverage.md ссылаются README и внешние ссылки
 OUTPUT_PATHS = {"en": ROOT / "docs" / "coverage.md", "ru": ROOT / "docs" / "coverage.ru.md"}
-README_PATH = ROOT / "README.md"
+# README.md — основной (английский, его открывает GitHub), README.ru.md — перевод
+README_PATHS = {"en": ROOT / "README.md", "ru": ROOT / "README.ru.md"}
 WORKFLOW_PATH = ROOT / ".github" / "workflows" / "tests.yml"
 TEST_DIRS = ("api_tests", "tests")
 
@@ -517,6 +523,27 @@ LABELS: dict[str, dict[str, str]] = {
         "obs_none": "нет тестов",
         "obs_observed": "наблюдается — {description}",
         "obs_fixed": "поведение соответствует ожиданию",
+        # Блоки README.ru.md. Числа стоят после двоеточия или тире ("тестов: 189"), а не перед
+        # существительным: иначе понадобились бы формы "тест / теста / тестов" под каждое число
+        "readme_counts": "**{total}** (API — {api}, UI — {ui})",
+        "readme_coverage_head": "| Источник | Проверяемых | Покрыто | из них упираются в известный баг | Не покрыто |",
+        "readme_row_srs": "SRS ({ids})",
+        "readme_row_std": "Тест-кейсы STD",
+        "readme_row_api": "Проверки API (статья «20 проверок»)",
+        "readme_testable": "{testable} из {total}",
+        "readme_partial_one": ", проверка {ids} — частично",
+        "readme_partial_many": ", проверки {ids} — частично",
+        "readme_untestable": "непроверяемо",
+        "readme_not_applicable": "неприменимо",
+        "readme_partially": "частично",
+        "readme_api_one": "проверка API ",
+        "readme_api_many": "проверки API ",
+        "readme_reasons": ". Причины и условия пересмотра — в [docs/coverage.ru.md](docs/coverage.ru.md).",
+        "readme_pipeline": "тестов один раз — {once}, UI-тестов в каждом из {browsers} браузеров — {per_browser}; "
+        "всего прогонов тестов за конвейер: {once} + {per_browser} × {browsers} = {runs} "
+        "(без разбиения: {total} × {browsers} = {all})",
+        "readme_bugs_head": "| Ключ | Требование | Фактическое поведение |",
+        "readme_obs_head": "| № | Ключ | Что происходит | Источник ожидания |",
     },
     "en": {
         "title": "Requirements coverage matrix",
@@ -572,6 +599,25 @@ LABELS: dict[str, dict[str, str]] = {
         "obs_none": "no tests",
         "obs_observed": "observed — {description}",
         "obs_fixed": "behaviour matches the expectation",
+        # Блоки README.md
+        "readme_counts": "**{total} tests** ({api} API, {ui} UI)",
+        "readme_coverage_head": "| Source | Testable | Covered | of them hit a known bug | Not covered |",
+        "readme_row_srs": "SRS ({ids})",
+        "readme_row_std": "STD test cases",
+        "readme_row_api": 'API checks ("20 checks" article)',
+        "readme_testable": "{testable} of {total}",
+        "readme_partial_one": ", check {ids} partially",
+        "readme_partial_many": ", checks {ids} partially",
+        "readme_untestable": "not testable",
+        "readme_not_applicable": "not applicable",
+        "readme_partially": "partially",
+        "readme_api_one": "API check ",
+        "readme_api_many": "API checks ",
+        "readme_reasons": " — reasons and revisit conditions in [docs/coverage.md](docs/coverage.md).",
+        "readme_pipeline": "{once} tests once plus {per_browser} UI tests × {browsers} browsers "
+        "= {runs} test runs per pipeline (without the split: {total} × {browsers} = {all})",
+        "readme_bugs_head": "| Key | Requirement | Actual behaviour |",
+        "readme_obs_head": "| # | Key | What happens | Source of the expectation |",
     },
 }
 assert LABELS["ru"].keys() == LABELS["en"].keys(), "у языков LABELS разные ключи"
@@ -764,76 +810,82 @@ class Renderer:
             lines.append(f"| `{key}` | {_cell(source)} | {self.tests_list(tests)} | {status} | {_cell(fixed_when)} |")
         return lines
 
-    # ---------- блоки README (английский: README на английском) ----------
+    # ---------- блоки README (язык — рендерера: README.md — en, README.ru.md — ru) ----------
     def readme_counts(self) -> str:
         by_dir = {d: sum(1 for t in self.tests if t.path.startswith(f"{d}/")) for d in TEST_DIRS}
         # Подписи — по папкам: api_tests/ — API, tests/ — UI (Selenium и Playwright)
-        return f"**{len(self.tests)} tests** ({by_dir['api_tests']} API, {by_dir['tests']} UI)"
+        return self.labels["readme_counts"].format(total=len(self.tests), api=by_dir["api_tests"], ui=by_dir["tests"])
 
     def readme_coverage(self) -> str:
+        label = self.labels
+        srs_ids = _compress_ids([i.label for i in self.items["srs"]])
         rows = [
-            (f"SRS ({_compress_ids([i.label for i in self.items['srs']])})", self.items["srs"]),
-            ("STD test cases", self.items["std"]),
-            ('API checks ("20 checks" article)', self.items["api"]),
+            (label["readme_row_srs"].format(ids=srs_ids), self.items["srs"]),
+            (label["readme_row_std"], self.items["std"]),
+            (label["readme_row_api"], self.items["api"]),
         ]
-        lines = [
-            "| Source | Testable | Covered | of them hit a known bug | Not covered |",
-            "|---|---:|---:|---:|---:|",
-        ]
+        lines = [label["readme_coverage_head"], "|---|---:|---:|---:|---:|"]
         for title, items in rows:
             c = self.counts(items)
             covered = f"{c['with_tests']} ({self.percent(c)}%)"
             partial = [i.label for i in items if i.partial and i.tests]
             if partial:
-                covered += f", {'checks' if len(partial) > 1 else 'check'} {', '.join(partial)} partially"
-            lines.append(f"| {title} | {c['testable']} of {c['total']} | {covered} | {c['bug']} | {c['missing']} |")
+                covered += label["readme_partial_many" if len(partial) > 1 else "readme_partial_one"].format(
+                    ids=", ".join(partial)
+                )
+            testable = label["readme_testable"].format(testable=c["testable"], total=c["total"])
+            lines.append(f"| {title} | {testable} | {covered} | {c['bug']} | {c['missing']} |")
 
         def api_prefix(items: list[Item]) -> str:
-            return "API checks " if len(items) > 1 else "API check "
+            return label["readme_api_many" if len(items) > 1 else "readme_api_one"]
 
         untestable = [i for group in ("srs", "std") for i in self.items[group] if i.status == "untestable"]
         not_applicable = [i for i in self.items["api"] if i.status == "untestable"]
         partially = [i for i in self.items["api"] if i.partial and i.tests]
         clauses = [
-            f"{word}: {prefix}{_compress_ids([i.label for i in items])}"
+            f"{label[word]}: {prefix}{_compress_ids([i.label for i in items])}"
             for word, items, prefix in (
-                ("Not testable", untestable, ""),
-                ("not applicable", not_applicable, api_prefix(not_applicable)),
-                ("partially", partially, api_prefix(partially)),
+                ("readme_untestable", untestable, ""),
+                ("readme_not_applicable", not_applicable, api_prefix(not_applicable)),
+                ("readme_partially", partially, api_prefix(partially)),
             )
             if items
         ]
         if clauses:
             clauses[0] = clauses[0][0].upper() + clauses[0][1:]
-            lines += [
-                "",
-                "; ".join(clauses) + " — reasons and revisit conditions in [docs/coverage.md](docs/coverage.md).",
-            ]
+            lines += ["", "; ".join(clauses) + label["readme_reasons"]]
         return "\n".join(lines)
 
     def readme_pipeline(self, pipeline: "Pipeline") -> str:
         browsers = len(pipeline.browsers)
-        runs = pipeline.once + pipeline.per_browser * browsers
         total = len(self.tests)
-        return (
-            f"{pipeline.once} tests once plus {pipeline.per_browser} UI tests × {browsers} browsers "
-            f"= {runs} test runs per pipeline (without the split: {total} × {browsers} = {total * browsers})"
+        return self.labels["readme_pipeline"].format(
+            once=pipeline.once,
+            per_browser=pipeline.per_browser,
+            browsers=browsers,
+            runs=pipeline.once + pipeline.per_browser * browsers,
+            total=total,
+            all=total * browsers,
         )
 
-    @staticmethod
-    def readme_known_bugs() -> str:
-        lines = ["| Key | Requirement | Actual behaviour |", "|---|---|---|"]
+    def _registry_field(self, entry: object, name: str) -> str:
+        # Русский текст реестра — оригинал (поле без суффикса), английский — пара *_en
+        return getattr(entry, name if self.lang == "ru" else f"{name}_en")
+
+    def readme_known_bugs(self) -> str:
+        lines = [self.labels["readme_bugs_head"], "|---|---|---|"]
         lines += [
-            f"| `{key}` | {_cell(bug.requirement_en)} | {_cell(bug.description_en)} |"
+            f"| `{key}` | {_cell(self._registry_field(bug, 'requirement'))} "
+            f"| {_cell(self._registry_field(bug, 'description'))} |"
             for key, bug in KNOWN_BUGS.items()
         ]
         return "\n".join(lines)
 
-    @staticmethod
-    def readme_observations() -> str:
-        lines = ["| # | Key | What happens | Source of the expectation |", "|---:|---|---|---|"]
+    def readme_observations(self) -> str:
+        lines = [self.labels["readme_obs_head"], "|---:|---|---|---|"]
         lines += [
-            f"| {number} | `{key}` | {_cell(item.description_en)} | {_cell(item.source_en)} |"
+            f"| {number} | `{key}` | {_cell(self._registry_field(item, 'description'))} "
+            f"| {_cell(self._registry_field(item, 'source'))} |"
             for number, (key, item) in enumerate(OBSERVATIONS.items(), start=1)
         ]
         return "\n".join(lines)
@@ -946,13 +998,13 @@ def read_pipeline() -> Pipeline:
 
 
 # ==========================================
-# README.md
+# README.md и README.ru.md
 # ==========================================
 README_MARKER = re.compile(r"<!-- (/?)(generated|registry):([a-z_]+) -->")
 GENERATED_BLOCKS = ("counts", "coverage", "pipeline", "known_bugs", "observations")
 
 
-def _readme_blocks(text: str) -> dict[tuple[str, str], tuple[int, int]]:
+def _readme_blocks(text: str, name: str) -> dict[tuple[str, str], tuple[int, int]]:
     """(вид, имя) -> границы текста между открывающим и закрывающим маркером.
 
     Маркеры не вкладываются: за открывающим сразу идёт свой закрывающий. Отсутствующий,
@@ -982,12 +1034,109 @@ def _readme_blocks(text: str) -> dict[tuple[str, str], tuple[int, int]]:
         problems.append(f"блок {opened[0]}:{opened[1]} не закрыт")
     problems += [f"нет блока <!-- {k}:{n} --> ... <!-- /{k}:{n} -->" for k, n in sorted(expected - set(blocks))]
     if problems:
-        raise CoverageError(f"Маркеры в {README_PATH.name} некорректны:\n  " + "\n  ".join(problems))
+        raise CoverageError(f"Маркеры в {name} некорректны:\n  " + "\n  ".join(problems))
     return blocks
 
 
-def render_readme(current: str, renderer: Renderer, pipeline: Pipeline) -> str:
-    blocks = _readme_blocks(current)
+HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*$")
+FENCE = re.compile(r"^\s*(```|~~~)")
+
+
+def _readme_structure(text: str) -> list[tuple[str, str]]:
+    """Заголовки и открывающие generated-маркеры по порядку: ("#"/"##"/..., текст) или ("marker", имя).
+
+    Маркеры в той же последовательности, что и заголовки, служат опорами: удалённый ## среди
+    соседних ## без них нельзя было бы указать точно — уровни вокруг одинаковые.
+    Строки внутри блоков кода (```) не заголовки: там "#" — комментарий shell.
+    """
+    structure = []
+    in_code = False
+    for line in text.splitlines():
+        if FENCE.match(line):
+            in_code = not in_code
+            continue
+        if in_code:
+            continue
+        heading = HEADING.match(line)
+        if heading:
+            structure.append((heading.group(1), heading.group(2)))
+        structure += [("marker", m.group(3)) for m in README_MARKER.finditer(line) if m.group(1) != "/"]
+    return structure
+
+
+def _describe_token(token: tuple[str, str], number: int | None) -> str:
+    kind, value = token
+    if kind == "marker":
+        return f"маркер <!-- generated:{value} -->"
+    return f"заголовок №{number} {kind} {value!r}"
+
+
+def check_readme_structure(texts: dict[str, str]) -> None:
+    """Оба README устроены одинаково: те же уровни заголовков и generated-маркеры в том же порядке.
+
+    Текст заголовков не сравнивается (он переведён) — только уровни. Расхождение — ошибка с
+    номером заголовка (считая с 1, по порядку в файле) или именем маркера.
+    """
+    (main_name, main_text), (other_name, other_text) = texts.items()
+    main, other = _readme_structure(main_text), _readme_structure(other_text)
+
+    main_markers = [v for k, v in main if k == "marker"]
+    other_markers = [v for k, v in other if k == "marker"]
+    if main_markers != other_markers:
+        raise CoverageError(
+            f"generated-маркеры в {other_name} стоят не так, как в {main_name}:\n"
+            f"  {main_name}: {', '.join(main_markers)}\n  {other_name}: {', '.join(other_markers)}"
+        )
+
+    def numbered(structure: list[tuple[str, str]]) -> list[int | None]:
+        # Номер заголовка по порядку в файле; у маркеров номера нет
+        numbers, count = [], 0
+        for kind, _ in structure:
+            count += kind != "marker"
+            numbers.append(count if kind != "marker" else None)
+        return numbers
+
+    main_numbers, other_numbers = numbered(main), numbered(other)
+    # Сравниваются уровни и маркеры, а не тексты заголовков
+    main_shape = [k if k != "marker" else f"marker:{v}" for k, v in main]
+    other_shape = [k if k != "marker" else f"marker:{v}" for k, v in other]
+
+    def describe(
+        tokens: list[tuple[str, str]], shape: list[str], numbers: list[int | None], start: int, end: int
+    ) -> str:
+        """Токены [start, end); если рядом стоят такие же (тот же уровень), точное место не определить —
+        называется весь ряд одинаковых соседей, а не случайный из них."""
+        lo, hi = start, end
+        if len(set(shape[start:end])) == 1:
+            while lo > 0 and shape[lo - 1] == shape[start]:
+                lo -= 1
+            while hi < len(shape) and shape[hi] == shape[start]:
+                hi += 1
+        named = "; ".join(_describe_token(tokens[i], numbers[i]) for i in range(lo, hi))
+        if (lo, hi) == (start, end):
+            return named
+        return f"{end - start} из ряда одинаковых по уровню ({named}) — какой именно, по уровням не определить"
+
+    problems = []
+    matcher = difflib.SequenceMatcher(a=main_shape, b=other_shape, autojunk=False)
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "equal":
+            continue
+        if i2 > i1:
+            missing = describe(main, main_shape, main_numbers, i1, i2)
+            problems.append(f"в {other_name} нет соответствия для: {missing} (номера по {main_name})")
+        if j2 > j1:
+            extra = describe(other, other_shape, other_numbers, j1, j2)
+            problems.append(f"в {other_name} лишнее: {extra}")
+    if problems:
+        raise CoverageError(
+            f"Структура {other_name} не совпадает с {main_name} (уровни заголовков и маркеры по порядку):\n  "
+            + "\n  ".join(problems)
+        )
+
+
+def render_readme(current: str, name: str, renderer: Renderer, pipeline: Pipeline) -> str:
+    blocks = _readme_blocks(current, name)
     # Маркеры вокруг таблицы стоят на своих строках; пустые строки отделяют их от таблицы
     generated = {
         "counts": renderer.readme_counts(),
@@ -1074,10 +1223,16 @@ def build() -> dict[Path, str]:
     check_split(pipeline, tests, once, per_browser)
     pipeline.once = len(once)
     pipeline.per_browser = len(per_browser)
+    # Структура — до рендера: блоки встают по маркерам, и перевод без раздела иначе прошёл бы молча
+    readmes = {lang: _read(path) for lang, path in README_PATHS.items()}
+    check_readme_structure({README_PATHS[lang].name: readmes[lang] for lang in ("en", "ru")})
     return {
         **{OUTPUT_PATHS[lang]: renderer.render() for lang, renderer in renderers.items()},
-        # README на английском: его блоки строит английский рендерер
-        README_PATH: render_readme(_read(README_PATH), renderers["en"], pipeline),
+        # Блоки каждого README строит рендерер его языка
+        **{
+            path: render_readme(readmes[lang], path.name, renderers[lang], pipeline)
+            for lang, path in README_PATHS.items()
+        },
     }
 
 

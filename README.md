@@ -1,5 +1,7 @@
 # Phonebook — Test Automation Framework
 
+[Русская версия](README.ru.md)
+
 [![Tests](https://github.com/warmanofmars-star/QA3553_Phonebook/actions/workflows/tests.yml/badge.svg)](https://github.com/warmanofmars-star/QA3553_Phonebook/actions/workflows/tests.yml)
 **Live Allure report:** [warmanofmars-star.github.io/QA3553_Phonebook](https://warmanofmars-star.github.io/QA3553_Phonebook/)
 
@@ -36,7 +38,7 @@ STD cases (`TC-0012`) and API checks (`API-CHECK-15`) they verify.
 The requirements coverage matrix — **[docs/coverage.md](docs/coverage.md)** (Russian version:
 [docs/coverage.ru.md](docs/coverage.ru.md)) — is generated from the test tags
 by [`ci/coverage_matrix.py`](ci/coverage_matrix.py) (tests are collected, not run); requirement summaries live in
-[`docs/requirements_index.yml`](docs/requirements_index.yml). CI fails if the matrix or the numbers in this README are out of date.
+[`docs/requirements_index.yml`](docs/requirements_index.yml). CI fails if either matrix or the generated numbers in either README are out of date.
 
 <!-- generated:coverage -->
 
@@ -224,8 +226,9 @@ More commands: [`commands.md`](commands.md).
 **GitHub Actions** ([`.github/workflows/tests.yml`](.github/workflows/tests.yml)) runs on every push to `main`
 and on every pull request:
 
-- a lint job: `ruff check` and `ruff format --check`; the traceability matrix
-  [`docs/coverage.md`](docs/coverage.md) and the generated numbers in this README are up to date
+- a lint job: `ruff check` and `ruff format --check`; the traceability matrix in both languages
+  ([`docs/coverage.md`](docs/coverage.md), Russian: [`docs/coverage.ru.md`](docs/coverage.ru.md)) and the generated
+  numbers in both READMEs (`README.md` and `README.ru.md`) are up to date
   (`ci/coverage_matrix.py --check`, which also checks the bug and observation table keys against the registries); all `selenium/*` images
   in `docker-compose*.yml` share one Selenium Grid 4 tag (`ci/check_selenium_images.py`); the lock files match
   `requirements*.in` (`ci/lock_requirements.sh --check`, compares pinned versions); `.github/dependabot.yml`
