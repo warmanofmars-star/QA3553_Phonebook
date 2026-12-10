@@ -38,7 +38,7 @@ Python + pytest; запуск локально, в Docker с Selenium Grid 4 (Ch
 Матрица покрытия требований — **[docs/coverage.ru.md](docs/coverage.ru.md)** (английская версия:
 [docs/coverage.md](docs/coverage.md)) — генерируется из тегов тестов
 скриптом [`ci/coverage_matrix.py`](ci/coverage_matrix.py) (тесты собираются, но не запускаются); пересказы требований —
-в [`docs/requirements_index.yml`](docs/requirements_index.yml). CI падает, если матрица или цифры в этом README устарели.
+в [`docs/requirements_index.yml`](docs/requirements_index.yml). CI падает, если устарела любая из двух матриц или сгенерированные цифры в любом из двух README.
 
 <!-- generated:coverage -->
 
@@ -228,7 +228,7 @@ compose как `selenium-hub:4444`, поэтому порт на хосте на
 
 - job линтера: `ruff check` и `ruff format --check`; актуальность матрицы трассировки на обоих языках
   ([`docs/coverage.ru.md`](docs/coverage.ru.md), английская — [`docs/coverage.md`](docs/coverage.md)) и сгенерированных
-  цифр в обоих README (README.md и README.ru.md)
+  цифр в обоих README (`README.md` и `README.ru.md`)
   (`ci/coverage_matrix.py --check`, который заодно сверяет ключи таблиц багов и наблюдений с реестрами); все образы
   `selenium/*` в `docker-compose*.yml` на одном теге Selenium Grid 4 (`ci/check_selenium_images.py`); lock-файлы
   соответствуют `requirements*.in` (`ci/lock_requirements.sh --check`, сравнивает закреплённые версии);
