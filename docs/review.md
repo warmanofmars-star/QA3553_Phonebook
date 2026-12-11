@@ -46,7 +46,9 @@ The principles below are what the project relies on; each has a concrete example
   ([`ci/scan_report_secrets.py`](../ci/scan_report_secrets.py), docstring).
 - **Expectations come from requirements, not from current behaviour.** Every entry in
   [`data/known_bugs.py`](../data/known_bugs.py) names the SRS item or Swagger section it violates; without
-  that reference it is not a bug and may not be marked xfail.
+  that reference an entry does not go into the bug registry. Bad behaviour that no requirement covers is
+  registered only as an observation ([`data/observations.py`](../data/observations.py)), with the source
+  of the expectation.
 - **Closed by default, fails loudly.** When a guard cannot decide, it fails. Examples: an empty test
   selection fails the CI job (except a manual run with a marker); xfail exists only through a registry and
   is always `strict=True`; the secret scanner exits with code 2 on empty input instead of reporting "clean";
@@ -61,8 +63,11 @@ The principles below are what the project relies on; each has a concrete example
   not assumed: `curl` without a status check treats HTTP 401 as success; Docker Compose without buildx sets
   no project label on images (see the defects below).
 - **A rerun is a measurement, not a fix.** The suite has no automatic reruns. A test that failed once is
-  investigated: for the flaky Firefox edit test (PR #12) the fix added synchronization points by UI state
-  "without retries", and the commit records the repeated runs before and after (10/10 in Firefox via Grid).
+  investigated even when reruns stay green. The Firefox edit test (PR #12) failed once in CI; reruns did not
+  reproduce it (before the fix, 10/10 green in Firefox via Grid), so those green runs proved nothing by
+  themselves. The fix came from analysis: the test logged nothing that would tell the two possible causes
+  apart, so it gained synchronization points by UI state, without retries, and failure messages that report
+  the actual state. The commit records 10/10 green before and 10/10 after.
 - **A rule lives as long as its basis.** Rules record their reason and the condition to revisit them.
   Examples: the scanner's Bearer rule was removed because the backend issues only JWTs, with "bring it back
   if a non-JWT token appears"; every observation has a `fixed_when` condition; untestable or partial
@@ -81,7 +86,7 @@ The principles below are what the project relies on; each has a concrete example
 | CI split: API and Playwright once, UI in three browsers | Full suite in every browser | API and Playwright tests do not use the matrix browser; running them three times adds runtime and load on the shared backend without new information | The split has to be checked: [`ci/coverage_matrix.py`](../ci/coverage_matrix.py) verifies that every test runs in exactly one job |
 | Lock files and one version source per tool | Direct pins only; versions repeated in several configs | The same dependency tree everywhere; the Lint job compares pins; an exact Python image tag, because the floating tag changed the image without a repository change | Lock files are regenerated in a container (`ci/lock_requirements.sh`) |
 | README numbers and the matrix are generated | Written by hand | Hand-written numbers and tables drift; generated blocks are checked with `--check` in pre-commit and CI | Edits go through the generator and its `LABELS` dictionary |
-| Allure results scanned for secrets before publishing | Rely on masking in code; gitleaks | Published reports had contained passwords and JWTs when masking broke; gitleaks does not see a password inside a JSON field of a report | One more CI step; new sensitive fields must be masked in code, not allow-listed |
+| Allure results scanned for secrets before publishing | Rely on masking in code; gitleaks | Published reports had contained passwords and JWTs when masking broke. No reused credential is exposed by them: the permanent account was retired (PR #37) and its password is used nowhere else, and each temporary user gets a new random password, so a leaked one opens only that throwaway user. gitleaks does not see a password inside a JSON field of a report | One more CI step; new sensitive fields must be masked in code, not allow-listed |
 | Jenkins in a local container, webhook through ngrok | Hosted CI only; ephemeral agents | A training setup to practise a second CI system | Root access to the host Docker socket, builds on the controller, publicly exposed (see README "Known limitations") |
 
 ## Defects found in the framework itself
@@ -151,7 +156,7 @@ Symptom: findings that were not secrets. Cause: two shapes of value looked like 
 Python callable stored by Allure as a parameter value (the `make_password` factory), and deliberately
 fake `Bearer` values in the parameters of the invalid-token tests. Fix: an exception by the form of the
 value (`CALLABLE_REPR`: the whole value is a callable's repr), not by key name; the Bearer rule (R4) was
-removed, the JWT rule (R3) stays. Proof: per the scanner's docstring, on the 9m measurement (the leaking
+removed, the JWT rule (R3) stays. Proof: per the scanner's docstring, on the measurement made when the scanner was introduced (the leaking
 gh-pages reports and a run with masking switched off) R3 caught every real token, and R4 fired only on the
 fake values. The PR is a single commit, so the intermediate version is not in the history; the reasoning
 is recorded in the code.
@@ -176,7 +181,7 @@ and reports with evidence; the human checks the report and CI, then merges the p
 
 The constraints are visible in the repository:
 
-- [`CLAUDE.md`](../CLAUDE.md): "Do not `git push`, do not create PRs and do not merge branches — the user
+- [`CLAUDE.md`](../CLAUDE.md) (written in Russian; the quotes are translated): "Do not `git push`, do not create PRs and do not merge branches — the user
   does it manually"; "Never read or print `.env`"; "Search by content — `git grep` only", because the
   `Read` deny rule does not apply to Bash commands; "Do not 'fix' failing tests and XPASS by adding xfail
   and do not weaken checks. Collect the data … and report — the user decides"; "Pull requests from
