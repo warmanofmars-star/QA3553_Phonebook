@@ -149,6 +149,8 @@ The coverage matrix lists observations in a separate section; they do not count 
 - **One place for configuration.** Environment variables are read only in [`config.py`](config.py);
   everything else imports `settings`.
 
+Why these decisions were made, what they cost and which framework defects they fixed: [docs/review.md](docs/review.md) (Russian version: [docs/review.ru.md](docs/review.ru.md)).
+
 ## Project structure
 
 ```text
