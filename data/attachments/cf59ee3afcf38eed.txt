@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "d8c331ae-7962-467c-8b3d-02dd08788b7a",
+      "name": "Kaylee",
+      "lastName": "Fry",
+      "email": "user_36b33ba65d@example.com",
+      "phone": "0514848125",
+      "address": "3249 Chavez Lodge Suite 352, Smithburgh, FM 61063",
+      "description": "Painting last wait drop."
+    },
+    {
+      "id": "4b8577ba-b022-4c28-a47b-04399118ec70",
+      "name": "Laurie",
+      "lastName": "Marsh",
+      "email": "user_0ab03af82d@example.com",
+      "phone": "0533004763",
+      "address": "8618 Christopher Club Apt. 980, North Christine, AL 66750",
+      "description": "Your hear reach."
+    }
+  ]
+}

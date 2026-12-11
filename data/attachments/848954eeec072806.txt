@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+{
+  "name": "Monica",
+  "lastName": "Rivera",
+  "phone": "0529608647",
+  "email": "user_c061141140@example.com",
+  "address": "USCGC Phillips, FPO AP 73945",
+  "description": "Law threat that cell senior company."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3c970496-b3f4-4267-91b5-26e8f003b6f8"
+}

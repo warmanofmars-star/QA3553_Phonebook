@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (74 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "51734934-8df1-4e46-abc2-a1d54f26c17e",
+      "name": "Sydney",
+      "lastName": "Smith",
+      "email": "user_c2119ce87b@example.com",
+      "phone": "0515049849",
+      "address": "8963 Kristen Tunnel, Annaland, SC 57384",
+      "description": "Indicate community position never."
+    }
+  ]
+}

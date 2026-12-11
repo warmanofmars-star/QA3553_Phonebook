@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+{
+  "name": "Dillon",
+  "lastName": "Jefferson",
+  "phone": "0531182663",
+  "email": "user_a27b92b2dc@example.com",
+  "address": "PSC 9764, Box 2871, APO AE 40526",
+  "description": "Important senior get tend."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 79f8087f-f7e5-48bc-a9ba-0314493b3e2a"
+}

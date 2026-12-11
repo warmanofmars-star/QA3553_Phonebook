@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (31 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "76845c08-47d1-4a5f-b660-205ff79b7edd",
+      "name": "Rodney",
+      "lastName": "Gilbert",
+      "email": "user_8155473c30@example.com",
+      "phone": "0513728010",
+      "address": "28585 Hobbs Isle Apt. 366, Lake Carrie, WV 66082",
+      "description": "Word field if senior sometimes."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebecca",
+  "lastName": null,
+  "phone": "0527512111",
+  "email": "user_b31c66b0ef@example.com",
+  "address": "754 Obrien Path, New Trevorport, NM 60369",
+  "description": "Six bed foot."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:12",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "lastName": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

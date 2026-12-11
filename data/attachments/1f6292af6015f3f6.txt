@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Kim",
+  "phone": "0527874990",
+  "email": "user_63088fe141@example.com",
+  "address": "271 Smith Courts Suite 510, Port Curtisfort, FL 11093",
+  "description": "Laugh billion democratic interest adult in."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ff6a32b6-6f24-43bb-9b3a-5405c9f27f2f"
+}

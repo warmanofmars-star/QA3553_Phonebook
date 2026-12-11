@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f62e0023-fe7c-485a-9401-1189e2dde5c3",
+      "name": "Morgan",
+      "lastName": "Bradford",
+      "email": "user_b6a186e9f7@example.com",
+      "phone": "0576116263",
+      "address": "4801 Charles Courts, South Justinshire, NM 37787",
+      "description": "Build rest imagine easy."
+    },
+    {
+      "id": "734a5131-ee3a-475e-99e3-0740b7830720",
+      "name": "Steven",
+      "lastName": "Lopez",
+      "email": "user_642f10bad3@example.com",
+      "phone": "0576116263",
+      "address": "626 Calhoun Inlet, North Vickiemouth, PA 45483",
+      "description": "Miss spring less eight on."
+    }
+  ]
+}

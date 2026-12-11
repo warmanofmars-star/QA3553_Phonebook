@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (74 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephanie",
+  "lastName": "Kane",
+  "phone": "0518094926",
+  "email": "user_c10d65ea4f@example.com",
+  "address": "90048 Stevens Mountains, Mccallbury, KY 86556",
+  "description": "Claim customer part friend up phone."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 826dde45-16ba-4a42-9606-c72bce85e210"
+}

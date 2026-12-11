@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gerald",
+  "lastName": "Stewart",
+  "phone": "0520015491",
+  "email": "user_b4f1e390ff@example.com",
+  "address": "137 Davis Ports Apt. 583, Port Cynthia, MA 86817",
+  "description": "Common least four product because take."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 23815d1c-b0f5-4b7c-9674-d0ba94ecf48f"
+}

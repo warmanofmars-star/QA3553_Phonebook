@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Troy",
+  "lastName": "Padilla",
+  "phone": "0527278598",
+  "email": "user_f1e8a67387@example.com",
+  "address": "2251 Brown Terrace, South Dustin, GU 46780",
+  "description": "Painting dog real brother article leg end."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 50471f08-09aa-4d89-92a5-b4ae0f23e2df"
+}

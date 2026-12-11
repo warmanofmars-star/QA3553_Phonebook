@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (79 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amy",
+  "lastName": "Jones",
+  "phone": "0517844326",
+  "email": "user_c04d37856c@example.com",
+  "address": "0790 Joshua Causeway Apt. 217, Richardfurt, MS 10825",
+  "description": "Past year late energy live nor avoid size."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1897449d-18fb-4469-93f7-22bbd774592a"
+}

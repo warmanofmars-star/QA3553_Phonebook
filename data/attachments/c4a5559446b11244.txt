@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (56 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a6da00f8-3c60-47fc-9e7c-fa91d9fa3d77",
+      "name": "Ryan",
+      "lastName": "West",
+      "email": "user_6a2dae9ee1@example.com",
+      "phone": "0524244446",
+      "address": "6919 Werner Ridges, Hayeshaven, FL 99725",
+      "description": "12345"
+    }
+  ]
+}

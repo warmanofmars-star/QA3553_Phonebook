@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9ffe2eca-6338-4eab-9736-21d8d49e844c",
+      "name": "Ashley",
+      "lastName": "Brown",
+      "email": "user_ea13103dca@example.com",
+      "phone": "0598617627",
+      "address": "04122 Theodore Hill, Christopherland, FM 56135",
+      "description": "Hold Republican else new."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (101 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6af64f79-ee7a-41dd-b3e0-60dd16ca7686",
+      "name": "James",
+      "lastName": "Hernandez",
+      "email": "user_fbc5307a4a@example.com",
+      "phone": "0522222621",
+      "address": "58295 Kimberly Ports, Glassberg, AZ 29275",
+      "description": "Cut partner off particularly."
+    }
+  ]
+}

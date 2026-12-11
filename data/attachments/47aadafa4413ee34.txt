@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ec225904-860d-450d-9229-65f29bf99e8e",
+      "name": "Stephanie",
+      "lastName": "Moore",
+      "email": null,
+      "phone": "0523812213",
+      "address": "61202 Nancy Highway, Coryview, DC 74537",
+      "description": "From fine between rather attack significant."
+    }
+  ]
+}

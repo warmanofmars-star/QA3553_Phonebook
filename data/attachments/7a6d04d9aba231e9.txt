@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "12345",
+  "lastName": "Lee",
+  "phone": "0520831585",
+  "email": "user_739862fc6a@example.com",
+  "address": "7535 William Points, Joelville, ID 48512",
+  "description": "Voice plan morning."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 8dc65d58-01b7-4e67-ae44-9243f572fbd3"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0eabc00f-7163-4892-ac0d-5e14daa6bcbd",
+      "name": "Frank",
+      "lastName": "Good",
+      "email": "user_33eb06ad10@example.com",
+      "phone": "0510705892",
+      "address": "PSC 2125, Box 6851, APO AP 02962",
+      "description": "Garden suddenly return response."
+    }
+  ]
+}

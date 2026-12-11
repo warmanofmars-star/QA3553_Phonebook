@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joseph",
+  "lastName": "Guzman",
+  "phone": "0533821671",
+  "email": "user_8d251b5a2e@example.com",
+  "address": "82802 Jackson Ridge, West Dannybury, PR 56688",
+  "description": "No concern moment despite."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a1a7aef7-2aed-4f4b-8a91-9f8eeced7606"
+}

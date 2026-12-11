@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Black",
+  "phone": "0533078417",
+  "email": "user_cb9098b301@example.com",
+  "address": "330 Lauren Lights, North Megan, CT 87981",
+  "description": "Improve trip girl why answer shake worry form."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ea510f6b-1ab1-45b7-b728-fef1ba3f2081"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "dd3d0142-a392-48a5-8389-8c8dcfa4f652",
+      "name": "Matthew",
+      "lastName": "Nguyen",
+      "email": "user_e8fea42d76@example.com",
+      "phone": "0521033749",
+      "address": "08586 Destiny Passage Suite 767, South Josephhaven, NE 53839",
+      "description": "Parent beautiful which himself."
+    },
+    {
+      "id": "1c1206fd-e100-4ddc-a668-3a9525ae767e",
+      "name": "Cynthia",
+      "lastName": "Russell",
+      "email": "user_4453ac8689@example.com",
+      "phone": "0525648287",
+      "address": "02911 Judith Spring Suite 957, Aliciaview, OR 94137",
+      "description": "Reflect college including no understand heavy decision."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a1714814-fc12-4dc8-a81b-8eee0b5c346a",
+      "name": "Mark",
+      "lastName": "Ali",
+      "email": "user_ec94262796@example.com",
+      "phone": "0524217274",
+      "address": "72836 Parsons Pine Apt. 966, Ericland, MO 66071",
+      "description": "Brother wind without note officer spring."
+    },
+    {
+      "id": "dcebe27e-6654-459a-ac28-53b83350ec96",
+      "name": "Chelsea",
+      "lastName": "Dennis",
+      "email": "user_f93302cc75@example.com",
+      "phone": "0530195076",
+      "address": "267 Gamble Village Apt. 426, Port Amyside, GA 42170",
+      "description": "Continue tax box raise happy reflect."
+    }
+  ]
+}

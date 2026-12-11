@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (78 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shawna",
+  "lastName": "Anderson",
+  "phone": "0532434130",
+  "email": "user_6bc928087f@example.com",
+  "address": "4075 Peter Shores, Derrickbury, GU 91014",
+  "description": "Arm TV imagine act risk western wind."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 718c7b32-03c8-4316-980b-2a1b27a0e879"
+}

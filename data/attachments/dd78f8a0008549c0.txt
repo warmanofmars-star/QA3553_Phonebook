@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ed6522b0-804a-4f00-a8e2-8be0f4963e5e",
+      "name": "Erica",
+      "lastName": "Walters",
+      "email": "user_e4870b600e@example.com",
+      "phone": "0527287237",
+      "address": "89354 Troy Forest Apt. 203, Wolffurt, UT 61461",
+      "description": "Later of speak east recognize."
+    },
+    {
+      "id": "6f7fdaeb-765d-4db0-a847-3d1759fddc17",
+      "name": "Holly",
+      "lastName": "Clark",
+      "email": "user_ff59f7f6f5@example.com",
+      "phone": "0533279174",
+      "address": "56293 Kenneth Stream Apt. 903, North Kimberly, AL 83849",
+      "description": "Sometimes sign third class fear rich six method."
+    }
+  ]
+}

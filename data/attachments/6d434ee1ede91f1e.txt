@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (105 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "04478526-b8a5-4efa-ae5a-072ef32a6553",
+      "name": "Timothy",
+      "lastName": "Norton",
+      "email": "user_097f544009@example.com",
+      "phone": "0575754367",
+      "address": "369 Maria Oval Suite 801, Martinbury, WA 24148",
+      "description": "Compare away alone difference truth gun small."
+    }
+  ]
+}

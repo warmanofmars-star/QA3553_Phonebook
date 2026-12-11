@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Megan",
+  "lastName": "Harding",
+  "phone": "0526270661",
+  "email": "user_ea810a1d55@example.com",
+  "address": "6828 Jennifer Well, Lake Ashley, MS 65418",
+  "description": "Owner something improve wonder stock it case."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4b8bf235-dcc1-4f25-9d94-5fab0a928487"
+}

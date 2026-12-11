@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Daniel",
+  "lastName": "Choi",
+  "phone": "0568169298",
+  "email": "user_33bcd41fa9@example.com",
+  "address": "15585 Reyes Wall, Margaretside, OR 15154",
+  "description": "Material close recent part order all rule."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7b19daf9-cbf5-4294-9ddc-86a0d2356429"
+}

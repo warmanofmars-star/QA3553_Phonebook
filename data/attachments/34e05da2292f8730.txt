@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (73 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "80f76eb3-2b3a-4ace-9ccb-04b2dba3baeb",
+      "name": "Joseph",
+      "lastName": "Clark",
+      "email": "user_f24c7cd2ac@example.com",
+      "phone": null,
+      "address": "PSC 3818, Box 5245, APO AP 05773",
+      "description": "Free skill position charge throw type."
+    }
+  ]
+}

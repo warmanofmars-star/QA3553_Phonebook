@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+{
+  "name": "Nicholas",
+  "lastName": "Murray",
+  "phone": "0520706472",
+  "email": "user_ac593b03bc@example.com",
+  "address": "551 Garcia Fork Suite 427, Walshville, WI 88137",
+  "description": "Record early member institution feeling sign system."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 747da126-0fd4-48a4-84d2-69f3374c0534"
+}

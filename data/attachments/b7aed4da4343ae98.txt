@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e4c9515c-3867-4260-a7ca-3b308935c99a",
+      "name": "Margaret",
+      "lastName": "Wilson",
+      "email": "user_4964f87223@example.com",
+      "phone": "0512412685",
+      "address": "527 Joseph Ferry Apt. 702, Clarkeburgh, OR 77938",
+      "description": "Just window better deep."
+    }
+  ]
+}

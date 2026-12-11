@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Corey",
+  "lastName": "Willis",
+  "phone": "0525721145",
+  "email": "user_4c58442ed7@example.com",
+  "address": "24653 Ronald Brooks Suite 824, Sonyatown, MD 30042",
+  "description": "Pass for total himself appear standard available agent."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 455c908b-95d9-447b-8855-bb314d8dc8c6"
+}

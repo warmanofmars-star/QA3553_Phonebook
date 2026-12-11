@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrew",
+  "lastName": "Morgan",
+  "phone": "0516230739",
+  "email": "user_21f75d2ed5@example.com",
+  "address": "846 Jason Walk Apt. 398, East Lauren, ID 17106",
+  "description": "Go sure toward instead."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 29ac2efa-f556-42a6-beae-d20e19321578"
+}

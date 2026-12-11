@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (96 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9d41c840-02ad-470b-bf38-de2a0ff13e5e",
+      "name": "David",
+      "lastName": "Parrish",
+      "email": "user_d3b1ae0c2f@example.com",
+      "phone": "0531709836",
+      "address": "082 Greer Ports, North Keith, LA 87850",
+      "description": ""
+    }
+  ]
+}

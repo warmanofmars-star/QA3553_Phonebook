@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Donna",
+  "lastName": "Ingram",
+  "phone": "0529527467",
+  "email": "a@b",
+  "address": "9602 Andrea Ways Apt. 212, Kimberlymouth, DC 45270",
+  "description": "Three example happen investment."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bb5a61be-5b6f-4f13-8d90-6285d82cc69f"
+}

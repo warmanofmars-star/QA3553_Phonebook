@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (93 ms)
+
+--- Тело запроса ---
+{
+  "name": "Briana",
+  "lastName": "Young",
+  "phone": "0516256313",
+  "email": "user_508aa3ad24@example.com",
+  "address": "674 Gray Haven Suite 879, Cookmouth, UT 38350",
+  "description": "Enjoy term fine generation war true."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7d901bb0-e757-44b6-87d2-1e51760ce9b8"
+}

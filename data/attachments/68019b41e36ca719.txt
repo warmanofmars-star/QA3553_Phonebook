@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sheila",
+  "lastName": "Anderson",
+  "phone": "0528411777",
+  "email": "user_5f6af93b11@example.com",
+  "address": "838 Mark Estates, Jeffreychester, IL 88017",
+  "description": "Natural just carry cup worry."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 99361f41-e449-416f-b6fe-3a186a241d3a"
+}

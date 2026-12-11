@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+{
+  "name": "Erica",
+  "lastName": "Nelson",
+  "phone": "0516116883",
+  "email": "user_2916d525a4@example.com",
+  "address": "47201 Miller Inlet Apt. 704, Lake Travisberg, AR 57493",
+  "description": "According campaign model son."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5f4bfecb-651b-4f21-a797-48907b9a5ec2"
+}

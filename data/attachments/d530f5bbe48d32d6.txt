@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (32 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e61d8dce-cb3c-48f8-831d-09015bc9d79b",
+      "name": "Lynn",
+      "lastName": "Russell",
+      "email": "user_ba238c4f85@example.com",
+      "phone": "0522901169",
+      "address": "165 Rhonda Vista, North Josephfurt, PA 25604",
+      "description": "Increase model whether most which arm without."
+    }
+  ]
+}

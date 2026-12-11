@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (70 ms)
+
+--- Тело запроса ---
+{
+  "name": "Richard",
+  "lastName": "Wiley",
+  "phone": "051369170",
+  "email": "user_c8be26b95f@example.com",
+  "address": "98415 Larson Prairie, Jordanmouth, FL 04859",
+  "description": "Yet interest herself continue hospital matter."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:04",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amanda",
+  "lastName": "Riley",
+  "phone": "0519720009",
+  "email": "user_1fce259a42@example.com",
+  "address": "5862 Justin Knolls Apt. 352, New Joshua, MP 26231",
+  "description": "Wind service design small discover."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 0c9902e3-51f6-46cc-8a12-0ae02a509cbb"
+}

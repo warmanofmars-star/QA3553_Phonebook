@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4b8bf235-dcc1-4f25-9d94-5fab0a928487",
+      "name": "Megan",
+      "lastName": "Harding",
+      "email": "user_ea810a1d55@example.com",
+      "phone": "0526270661",
+      "address": "6828 Jennifer Well, Lake Ashley, MS 65418",
+      "description": "Owner something improve wonder stock it case."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e0d287f4-a4f4-429b-93aa-9e4ed05f3573",
+      "name": "Jeremy",
+      "lastName": "Brown",
+      "email": "user_7f31d4b0f0@example.com",
+      "phone": "0592003725",
+      "address": "9809 John Brooks, Connermouth, MO 53989",
+      "description": "Produce environment alone no return item."
+    }
+  ]
+}

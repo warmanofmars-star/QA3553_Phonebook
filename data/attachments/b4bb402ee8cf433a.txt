@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "f953e0c0-f082-4a37-b563-9565cabbb9ac",
+      "name": "Andrew",
+      "lastName": "12345",
+      "email": "user_cdc8ded0fb@example.com",
+      "phone": "0531177215",
+      "address": "56106 Charles Stravenue, East Jeffrey, OH 87374",
+      "description": "Some already sit."
+    }
+  ]
+}

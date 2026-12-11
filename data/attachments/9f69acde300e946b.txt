@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "Francis",
+  "lastName": "Johnson",
+  "phone": "0570267826",
+  "email": "user_754d418821@example.com",
+  "address": "9933 Susan Keys, Davidview, GA 12422",
+  "description": "Over sign commercial officer people society."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 16cfcf6a-9690-42bd-9842-dfd2bc6d159c"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chris",
+  "lastName": "12345",
+  "phone": "0523738004",
+  "email": "user_27562a0d09@example.com",
+  "address": "623 Brooke Junctions Apt. 360, West Frances, MA 16713",
+  "description": "Poor off agree dinner."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 32acaab5-110b-4c2f-b81a-8de12fc1a62e"
+}

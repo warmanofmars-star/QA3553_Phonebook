@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (33 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "70e03d0e-9e28-4fe4-9030-c8b1919ae910",
+      "name": "Ashley",
+      "lastName": "Zuniga",
+      "email": "user_ec19c272f4@example.com",
+      "phone": "0523975156",
+      "address": "8228 Robert Shoals Suite 726, Christophermouth, WY 82659",
+      "description": "Admit between always I."
+    }
+  ]
+}

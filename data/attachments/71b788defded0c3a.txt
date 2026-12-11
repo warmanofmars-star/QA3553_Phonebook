@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e4b02c67-cbdc-44a5-88ec-d6c47e50a893",
+      "name": "Jeffrey",
+      "lastName": "Carter",
+      "email": "пользователь@example.com",
+      "phone": "0510975549",
+      "address": "56941 Roberta Fork Apt. 889, North Derrick, FM 86625",
+      "description": "Economy ask charge resource fall citizen eye."
+    }
+  ]
+}

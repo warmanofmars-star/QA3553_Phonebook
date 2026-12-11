@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "53764d94-6365-4510-8afa-63ad86b94b15",
+      "name": "Janice",
+      "lastName": "Velez",
+      "email": "user_b15edac9a9@example.com",
+      "phone": "0529755778",
+      "address": "0149 James Avenue Apt. 316, Johnmouth, GA 34793",
+      "description": "Defense specific door TV leave cup."
+    }
+  ]
+}

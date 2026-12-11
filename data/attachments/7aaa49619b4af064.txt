@@ -1,0 +1,22 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (77 ms)
+
+--- Тело запроса ---
+{
+  "name": "Holly",
+  "lastName": "Whitaker",
+  "phone": "0523834798",
+  "email": "user_17117d51e6@example.com",
+  "address": "45179 Stanton Wells, New Nicholas, TN 06605",
+  "description": "Other enough operation.",
+  "id": "e6d7b407-89a7-42da-b800-622da0c28946"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:36",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: e6d7b407-89a7-42da-b800-622da0c28946 not found in your contacts!",
+  "path": "/v1/contacts"
+}

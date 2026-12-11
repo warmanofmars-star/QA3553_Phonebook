@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (74 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amy",
+  "lastName": "Maldonado",
+  "phone": "0533120536",
+  "email": "user_2f12939fe7@example.com",
+  "address": "08681 Jennifer Extensions, West Nancy, MA 64841",
+  "description": "Moment seven resource Mrs win citizen."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c218fee6-aa71-4fcc-85f8-8a1876aac889"
+}

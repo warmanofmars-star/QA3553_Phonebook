@@ -1,0 +1,22 @@
+08:20:08 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+08:20:08 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+08:20:09 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (451 ms)
+08:20:09 [INFO   ] API: Токен добавлен в заголовки сессии
+08:20:09 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+08:20:09 [INFO   ] STEP: Войти как user_5ac0e01909@example.com
+08:20:10 [INFO   ] API: POST /v1/contacts -> 200 (117 ms)
+08:20:10 [INFO   ] API: GET /v1/contacts -> 200 (115 ms)
+08:20:10 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+08:20:11 [INFO   ] STEP: Открыть карточку контакта 0512091729
+08:20:11 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+08:20:11 [INFO   ] STEP: Изменить поля формы редактирования
+08:20:11 [INFO   ] STEP: Изменить поле name на 'John'
+08:20:12 [INFO   ] STEP: Изменить поле last_name на 'Black'
+08:20:12 [INFO   ] STEP: Изменить поле phone на '0525505764'
+08:20:12 [INFO   ] STEP: Изменить поле email на 'user_903cd5f6e6@example.com'
+08:20:12 [INFO   ] STEP: Изменить поле address на '4928 Jones Spurs Suite 678, Kellimouth, CT 91348'
+08:20:12 [INFO   ] STEP: Изменить поле description на 'Building set night artist happen speak lay.'
+08:20:18 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Building set night artist happen speak lay.', фактически '[object Undefined]'
+08:20:18 [INFO   ] API: GET /v1/contacts -> 200 (114 ms)
+08:20:18 [INFO   ] API: DELETE /v1/contacts/56340ad3-37de-43c8-82ad-bb21e72f6bca -> 200 (113 ms)
+08:20:21 [INFO   ] DRIVER: Видео 5ef6aea06207b6642d9dacbbd9ace66b.mp4 прикреплено к отчёту

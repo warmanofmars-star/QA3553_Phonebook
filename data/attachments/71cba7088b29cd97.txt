@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (28 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Mcdaniel",
+  "phone": "0514600199",
+  "email": "not_an_email",
+  "address": "74603 Turner Avenue, East Amanda, MS 14321",
+  "description": "Pretty movie down behavior.",
+  "id": "337987a1-4cd8-46fd-8ba2-8d65df441a1c"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:22",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,22 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (45 ms)
+
+--- Тело запроса ---
+{
+  "lastName": "Wilson",
+  "phone": "0520547530",
+  "email": "user_9594140e0b@example.com",
+  "address": "83046 Parks Station, West Erinbury, NV 18141",
+  "description": "Car eat yet election draw."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:30",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (76 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "74ba7bda-b0ef-4e8c-a070-92b326799e7b",
+      "name": "Kimberly",
+      "lastName": "Alvarado",
+      "email": "user_d035e934c9@example.com",
+      "phone": "059179305523356",
+      "address": "880 Anthony Villages Apt. 015, Lake Edwardland, WA 83983",
+      "description": "Step stay blood bag back series seek ready."
+    }
+  ]
+}

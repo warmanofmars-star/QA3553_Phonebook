@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (101 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "88a73181-c655-44f1-9d4d-d38e5dd2dead",
+      "name": "Ronald",
+      "lastName": "Bryant",
+      "email": "user_84fe67026a@example.com",
+      "phone": "0526251838",
+      "address": "99549 Michelle Lock Suite 458, Timothyburgh, HI 04625",
+      "description": "Common over trip value."
+    },
+    {
+      "id": "99361f41-e449-416f-b6fe-3a186a241d3a",
+      "name": "Sheila",
+      "lastName": "Anderson",
+      "email": "user_5f6af93b11@example.com",
+      "phone": "0528411777",
+      "address": "838 Mark Estates, Jeffreychester, IL 88017",
+      "description": "Natural just carry cup worry."
+    }
+  ]
+}

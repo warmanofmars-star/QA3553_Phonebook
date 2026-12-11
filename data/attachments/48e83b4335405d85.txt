@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4d3c4216-d2d5-4cfb-ad51-c770347c4ec9",
+      "name": "John",
+      "lastName": "Turner",
+      "email": "user_979f4125a6@example.com",
+      "phone": "0525608360",
+      "address": "072 Timothy Mountains, Justinstad, MA 94536",
+      "description": "Pay these night produce as on contain."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sharon",
+  "lastName": "Sweeney",
+  "phone": "0583779814",
+  "email": "user_95a1ecbfda@example.com",
+  "address": "778 Johnson Turnpike, Rodriguezborough, ME 18052",
+  "description": "Learn site event city find half hot."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d2c9024e-3c26-4931-ba4b-d57c3fe5c7bd"
+}

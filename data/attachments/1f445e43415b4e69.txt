@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Rebecca",
+  "lastName": "Fernandez",
+  "phone": "0515833167",
+  "email": "user_d9c500dbc5@example.com",
+  "address": "9441 Gross Forges, Cohenside, NE 75729",
+  "description": "Film every affect best."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e70c5909-5e18-4e2a-a288-401af17e42ef"
+}

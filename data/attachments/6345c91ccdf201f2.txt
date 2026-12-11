@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (30 ms)
+
+--- Тело запроса ---
+{
+  "name": "   ",
+  "lastName": "Freeman",
+  "phone": "0576142185",
+  "email": "user_2a90f980d5@example.com",
+  "address": "407 Rodriguez Hill Suite 727, Lake Jennifer, MP 44080",
+  "description": "Democratic country street laugh cup job across art."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:09",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

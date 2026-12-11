@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5e4281ac-807e-4153-bdd2-3fc91e745d54",
+      "name": "Catherine",
+      "lastName": "Callahan",
+      "email": "user_c2056d85cf@example.com",
+      "phone": "0522293501",
+      "address": "0472 Matthew Grove, Michaelland, MD 78910",
+      "description": "Ever team result put."
+    }
+  ]
+}

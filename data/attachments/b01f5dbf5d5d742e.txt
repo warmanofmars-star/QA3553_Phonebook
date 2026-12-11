@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Andrew",
+  "lastName": "Mann",
+  "phone": "0531177215",
+  "email": "user_cdc8ded0fb@example.com",
+  "address": "56106 Charles Stravenue, East Jeffrey, OH 87374",
+  "description": "Some already sit."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f953e0c0-f082-4a37-b563-9565cabbb9ac"
+}

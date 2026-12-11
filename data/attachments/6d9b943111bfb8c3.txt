@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "500aa079-15a7-40f8-8a57-7435e5f52604",
+      "name": "Amanda",
+      "lastName": "Torres",
+      "email": "user_d98166c332@example.com",
+      "phone": "0520764763",
+      "address": "98429 Stacy Circles Suite 698, Brianhaven, DC 46005",
+      "description": "Concern note small themselves."
+    }
+  ]
+}

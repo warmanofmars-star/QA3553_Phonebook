@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "c06587ac-2674-4c0b-b967-eee055abbcd8",
+      "name": "Alexander",
+      "lastName": "Blair",
+      "email": "user_06ae93f5e6@example.com",
+      "phone": "0514700248",
+      "address": "46342 Philip Station, South Angela, ID 60611",
+      "description": "Among put that wish heart."
+    },
+    {
+      "id": "a1a7aef7-2aed-4f4b-8a91-9f8eeced7606",
+      "name": "Joseph",
+      "lastName": "Guzman",
+      "email": "user_8d251b5a2e@example.com",
+      "phone": "0533821671",
+      "address": "82802 Jackson Ridge, West Dannybury, PR 56688",
+      "description": "No concern moment despite."
+    },
+    {
+      "id": "747da126-0fd4-48a4-84d2-69f3374c0534",
+      "name": "Nicholas",
+      "lastName": "Murray",
+      "email": "user_ac593b03bc@example.com",
+      "phone": "0520706472",
+      "address": "551 Garcia Fork Suite 427, Walshville, WI 88137",
+      "description": "Record early member institution feeling sign system."
+    }
+  ]
+}

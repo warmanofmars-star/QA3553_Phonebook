@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Ashley",
+  "phone": "0529314218",
+  "email": "user_e805a12f21@example.com",
+  "address": "763 Casey Garden, Johnsontown, PW 51524",
+  "description": "Just month event care group might also."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b22d9488-3bbc-475b-9658-e0ca93603a1e"
+}

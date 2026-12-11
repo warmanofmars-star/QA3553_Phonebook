@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (85 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mallory",
+  "lastName": "Howard",
+  "phone": null,
+  "email": "user_b28eeb5088@example.com",
+  "address": "698 Cook Greens, South Jonathanton, CT 29727",
+  "description": "Evening staff first rather.",
+  "id": "32bc2006-8a74-4143-9440-4ef27f3e4966"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

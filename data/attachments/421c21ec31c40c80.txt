@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b1fd9457-ff9e-440a-8cec-30c6dfa545cb",
+      "name": "Steven",
+      "lastName": "Reed",
+      "email": "user_b797827515@example.com",
+      "phone": "0510378591",
+      "address": "8143 Stacy Mall, North Lynnfurt, WA 70064",
+      "description": "Recently around to TV."
+    }
+  ]
+}

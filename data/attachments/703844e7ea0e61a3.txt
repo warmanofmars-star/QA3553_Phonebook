@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a88925ee-9cd5-4aaf-8dfb-6b3ff549754d",
+      "name": "Krystal",
+      "lastName": "Stevenson",
+      "email": "user_2c280a9cf2@example.com",
+      "phone": "0528220243",
+      "address": "476 Francisco Trail, East Keithburgh, PR 69503",
+      "description": "Mission hold PM office president marriage."
+    }
+  ]
+}

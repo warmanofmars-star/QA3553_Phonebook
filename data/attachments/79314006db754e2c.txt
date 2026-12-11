@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "20341c5c-a000-4589-8d11-d45b291e1b8c",
+      "name": "true",
+      "lastName": "Morales",
+      "email": "user_01ec8ee670@example.com",
+      "phone": "0531370264",
+      "address": "846 Flores Courts Apt. 064, Lake Bryan, VA 60351",
+      "description": "Child whatever know property according."
+    }
+  ]
+}

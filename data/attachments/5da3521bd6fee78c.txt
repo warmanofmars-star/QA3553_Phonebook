@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (101 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "93ea20b4-0ef4-49dc-af9c-29175b2e4fea",
+      "name": "Michael",
+      "lastName": "Tucker",
+      "email": "user_735a48a5b1@example.com",
+      "phone": "0530592499",
+      "address": "971 Glenn Centers, Lake Judy, LA 38750",
+      "description": "Bad building team director environment."
+    }
+  ]
+}

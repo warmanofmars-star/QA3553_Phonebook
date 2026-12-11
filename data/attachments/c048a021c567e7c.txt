@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a0c6f856-279f-4bbb-9f06-602247a51324",
+      "name": "Michael",
+      "lastName": "Hanson",
+      "email": "user_bc52c7ae7e@example.com",
+      "phone": "0524160265",
+      "address": "54416 Lauren Prairie, East Jamiefort, ND 55944",
+      "description": "Pull present of indicate feel me."
+    }
+  ]
+}

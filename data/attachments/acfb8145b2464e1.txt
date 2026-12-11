@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kaylee",
+  "lastName": "Fry",
+  "phone": "0514848125",
+  "email": "user_36b33ba65d@example.com",
+  "address": "3249 Chavez Lodge Suite 352, Smithburgh, FM 61063",
+  "description": "Painting last wait drop."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d8c331ae-7962-467c-8b3d-02dd08788b7a"
+}

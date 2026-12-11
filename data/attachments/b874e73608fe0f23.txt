@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Oscar",
+  "lastName": "Bennett",
+  "phone": "0563194804",
+  "email": "user_c034ec1c0e@example.com",
+  "address": "9371 Randall Mount Suite 840, Morganport, PW 89252",
+  "description": "Key turn three soldier wear."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e7a3ac90-5067-49ab-92e6-decb1d855dcc"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jay",
+  "lastName": "Simpson",
+  "phone": "0558756346",
+  "email": "user_950968ac56@example.com",
+  "address": "990 Tyler Mountain, Lake Ryan, VI 17241",
+  "description": "Economy six source test or church."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9e3b9e50-baa6-47c7-a754-14895f3ca9d0"
+}

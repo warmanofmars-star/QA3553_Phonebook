@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Sandra",
+  "lastName": "Norris",
+  "phone": "0530811869",
+  "email": "user_8f0d91744f@example.com",
+  "address": "216 Lindsey Valley Suite 749, Lake Julia, MA 44250",
+  "description": "Someone make money five me through catch."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 74028d64-c561-4c59-a021-90df3733ff7c"
+}

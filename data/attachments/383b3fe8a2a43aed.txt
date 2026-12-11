@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7dbf49a6-1e13-4d1e-9203-3f7a1b42ab3b",
+      "name": "Kathy",
+      "lastName": "Marshall",
+      "email": "user_4381c29b1e@example.com",
+      "phone": "0524965130",
+      "address": "06726 Hood Mountains, Currystad, WI 27606",
+      "description": "Prevent west election everybody protect."
+    }
+  ]
+}

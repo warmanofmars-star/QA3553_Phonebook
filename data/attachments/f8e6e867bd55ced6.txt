@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (110 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Cole",
+  "phone": "0520965623",
+  "email": "user_b05b1e6f83@example.com",
+  "address": "051 Bernard Mountains Apt. 071, Matthewfurt, NY 68719",
+  "description": "Interesting economy expert cause clear three."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 519cccac-821e-4618-8a31-d4cf8f2b148d"
+}

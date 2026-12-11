@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Donovan",
+  "phone": "0511014543",
+  "email": "user_b3215407ec@example.com",
+  "address": "3225 Cindy Ramp, South John, HI 37559",
+  "description": "Dream authority least there military set."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5b261dec-fe5b-463b-a5ed-3fdc512719f8"
+}

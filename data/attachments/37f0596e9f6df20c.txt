@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e5e43f18-cfe3-42d2-8b23-5aadb0e2fbd7",
+      "name": "Carmen",
+      "lastName": "Martinez",
+      "email": "user_ee3a66a1dc@example.com",
+      "phone": "0532210718",
+      "address": "6538 Adam Cliffs Suite 032, Port Gregorymouth, NY 49487",
+      "description": "Group worry several threat officer."
+    }
+  ]
+}

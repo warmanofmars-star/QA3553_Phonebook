@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "42504973-1ba8-4992-9c0a-fcfaa640877f",
+      "name": "Justin",
+      "lastName": "Payne",
+      "email": "user_6533c36531@example.com",
+      "phone": "0520679085",
+      "address": "9212 Kyle Motorway Apt. 140, Mercadoton, PA 62448",
+      "description": "Beautiful book her pay friend nor large explain."
+    }
+  ]
+}

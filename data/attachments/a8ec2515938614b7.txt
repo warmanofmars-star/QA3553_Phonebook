@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+{
+  "name": "Peter",
+  "lastName": "Barry",
+  "phone": "0522540651",
+  "email": "user_456f54ada7@example.com",
+  "address": "7848 Michael Tunnel, Robinsonland, NE 75476",
+  "description": "Rest impact member."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: aae924bc-2fe6-45dd-96c4-6f254074b5cd"
+}

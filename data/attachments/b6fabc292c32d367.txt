@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7715b43a-0d4a-40dc-af6e-6e9e1384d865",
+      "name": "12345",
+      "lastName": "Foley",
+      "email": "user_fd27320916@example.com",
+      "phone": "0523824766",
+      "address": "8545 Natalie Crest Suite 210, Lake Kendrabury, CT 42495",
+      "description": "Rate team school home with."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "John",
+  "lastName": "Ryan",
+  "phone": "0510384720",
+  "email": "user_4f06dd311a@example.com",
+  "address": "5441 Michael Port Apt. 350, Port Jessicaborough, OH 04705",
+  "description": "A soldier add attack create throw."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 52e364db-b7b7-4cf0-b9cd-f785ca0dfc52"
+}

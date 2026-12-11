@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cynthia",
+  "lastName": "Russell",
+  "phone": "0525648287",
+  "email": "user_4453ac8689@example.com",
+  "address": "02911 Judith Spring Suite 957, Aliciaview, OR 94137",
+  "description": "Reflect college including no understand heavy decision."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1c1206fd-e100-4ddc-a668-3a9525ae767e"
+}

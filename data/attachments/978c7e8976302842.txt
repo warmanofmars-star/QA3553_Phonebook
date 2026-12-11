@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bccd95c9-9e22-49ae-af92-7f1a2ee88190",
+      "name": "Jerry",
+      "lastName": "Williams",
+      "email": "user_04c336f102@example.com",
+      "phone": "0524589391",
+      "address": "219 Glover Estates, Scottfort, PA 14804",
+      "description": "Four floor morning property south."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "23815d1c-b0f5-4b7c-9674-d0ba94ecf48f",
+      "name": "Gerald",
+      "lastName": "Stewart",
+      "email": "user_b4f1e390ff@example.com",
+      "phone": "0520015491",
+      "address": "137 Davis Ports Apt. 583, Port Cynthia, MA 86817",
+      "description": "Common least four product because take."
+    }
+  ]
+}

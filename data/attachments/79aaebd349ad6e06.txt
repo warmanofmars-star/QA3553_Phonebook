@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeremy",
+  "lastName": "Brown",
+  "phone": "0592003725",
+  "email": "user_7f31d4b0f0@example.com",
+  "address": "9809 John Brooks, Connermouth, MO 53989",
+  "description": "Produce environment alone no return item."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e0d287f4-a4f4-429b-93aa-9e4ed05f3573"
+}

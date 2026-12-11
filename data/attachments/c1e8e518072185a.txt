@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (75 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "76f2ee99-2847-4018-9d69-a7ecd1bbc31d",
+      "name": "Sara",
+      "lastName": "Williams",
+      "email": "user_ba55a97ac8@example.com",
+      "phone": "0527253838",
+      "address": "02698 Hansen Corners, Williamport, MO 66272",
+      "description": "Rest experience bring hour care according."
+    }
+  ]
+}

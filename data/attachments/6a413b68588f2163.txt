@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Laurie",
+  "lastName": "Marsh",
+  "phone": "0533004763",
+  "email": "user_0ab03af82d@example.com",
+  "address": "8618 Christopher Club Apt. 980, North Christine, AL 66750",
+  "description": "Your hear reach."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 4b8577ba-b022-4c28-a47b-04399118ec70"
+}

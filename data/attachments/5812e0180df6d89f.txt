@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Hendricks",
+  "phone": "0528618196",
+  "email": "user_a14a4611e1@example.com",
+  "address": "6596 Frederick Springs Apt. 932, Deannaside, KS 46550",
+  "description": "Eight city how real point share without."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 02524a8d-5b7e-4742-b0af-60614f2c82f0"
+}

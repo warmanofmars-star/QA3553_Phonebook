@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Julie",
+  "lastName": "Frazier",
+  "phone": "0521925936",
+  "email": "user_91aec7ef99@example.com",
+  "address": "6297 Smith Divide Suite 522, Wesleyville, SC 34893",
+  "description": "Fish difficult finish cultural responsibility."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dc61faed-acaa-4586-86e1-10faa6cda746"
+}

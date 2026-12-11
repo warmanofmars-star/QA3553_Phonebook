@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Maria",
+  "lastName": "Castro",
+  "phone": "0586360926",
+  "email": "user_a5eb84ab1b@example.com",
+  "address": "PSC 2111, Box 7206, APO AP 84875",
+  "description": "Blood affect growth with whom make."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7220b895-3673-4d80-bb61-b91cd604169f"
+}

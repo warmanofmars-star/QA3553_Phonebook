@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "0c9902e3-51f6-46cc-8a12-0ae02a509cbb",
+      "name": "Amanda",
+      "lastName": "Riley",
+      "email": "user_1fce259a42@example.com",
+      "phone": "0519720009",
+      "address": "5862 Justin Knolls Apt. 352, New Joshua, MP 26231",
+      "description": "Wind service design small discover."
+    }
+  ]
+}

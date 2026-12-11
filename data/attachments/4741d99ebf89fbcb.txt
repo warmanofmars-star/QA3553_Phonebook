@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (54 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "337987a1-4cd8-46fd-8ba2-8d65df441a1c",
+      "name": "Jennifer",
+      "lastName": "Mcdaniel",
+      "email": "user_327472f3d7@example.com",
+      "phone": "0514600199",
+      "address": "74603 Turner Avenue, East Amanda, MS 14321",
+      "description": "Pretty movie down behavior."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "50471f08-09aa-4d89-92a5-b4ae0f23e2df",
+      "name": "Troy",
+      "lastName": "Padilla",
+      "email": "user_f1e8a67387@example.com",
+      "phone": "0527278598",
+      "address": "2251 Brown Terrace, South Dustin, GU 46780",
+      "description": "Painting dog real brother article leg end."
+    },
+    {
+      "id": "872aeafd-4067-4ef7-84a2-2470d0924c84",
+      "name": "Austin",
+      "lastName": "Rubio",
+      "email": "user_e93d31c56a@example.com",
+      "phone": "0527278598",
+      "address": "974 John Place, Rogermouth, RI 04453",
+      "description": "Woman idea life us strong plant ground."
+    }
+  ]
+}

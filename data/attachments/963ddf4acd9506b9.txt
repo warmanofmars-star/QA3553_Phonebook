@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (32 ms)
+
+--- Тело запроса ---
+{
+  "name": "Veronica",
+  "lastName": "King",
+  "phone": "0513416602",
+  "email": "not_an_email",
+  "address": "95385 Rosario Lane Suite 915, Haileybury, NH 76928",
+  "description": "Book while dark base this."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:26",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

@@ -1,0 +1,16 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (76 ms)
+
+--- Тело запроса ---
+{
+  "name": "Joseph",
+  "lastName": "Clark",
+  "email": "user_f24c7cd2ac@example.com",
+  "address": "PSC 3818, Box 5245, APO AP 05773",
+  "description": "Free skill position charge throw type."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 80f76eb3-2b3a-4ace-9ccb-04b2dba3baeb"
+}

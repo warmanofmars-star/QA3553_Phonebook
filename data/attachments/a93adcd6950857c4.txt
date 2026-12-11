@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (72 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tabitha",
+  "lastName": "Summers",
+  "phone": "0520622511",
+  "email": "user_15001a89cb@example.com",
+  "address": "1680 Alicia Extension Apt. 983, Stuartland, MT 20489",
+  "description": "Throughout control recent operation song."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e595a3e1-1ae4-45c9-bd1c-747fc96a139b"
+}

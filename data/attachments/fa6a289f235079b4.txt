@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "6f9c3921-1b9a-4608-9795-05a17ba0baa7",
+      "name": "Elizabeth",
+      "lastName": "Estrada",
+      "email": "user_a25d7967b4@example.com",
+      "phone": "0515106479",
+      "address": "7112 April Trail, Clayberg, IN 29699",
+      "description": "While sell put perhaps blood evidence material."
+    },
+    {
+      "id": "85e73b71-ebe8-4064-a5b4-2633ede42771",
+      "name": "Susan",
+      "lastName": "Rivera",
+      "email": "user_d7454f1c03@example.com",
+      "phone": "0515106479",
+      "address": "3778 Seth Centers, South Ronald, SC 47469",
+      "description": "Again few reality knowledge range discover kitchen."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Gina",
+  "lastName": "Oconnor",
+  "phone": "0529761505",
+  "email": "user_3eec6f17f4@example.com",
+  "address": "1088 Jimmy Wells Apt. 978, Martinezmouth, SD 04127",
+  "description": "Too certain specific country color major collection."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 92355b2a-eb7c-40c3-8e13-d38428bb19da"
+}

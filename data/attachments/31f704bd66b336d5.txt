@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Johnson",
+  "phone": "0511328480",
+  "email": "user_8cf97dfe9a@example.com",
+  "address": "467 Price Orchard Suite 255, Andrewton, MI 67942",
+  "description": "Since learn scene coach."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7cecda83-a905-4155-9eed-886fa0fe55ab"
+}

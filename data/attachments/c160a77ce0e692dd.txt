@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Gregory",
+  "phone": "0521131175",
+  "email": "user_b425d4e8f4@example.com",
+  "address": "39106 Dillon Ferry Apt. 247, Mosleyshire, ID 98431",
+  "description": "Store maintain mean financial good medical lose."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: afdb54c0-2d6a-40ad-b42f-ff21cdc94cd8"
+}

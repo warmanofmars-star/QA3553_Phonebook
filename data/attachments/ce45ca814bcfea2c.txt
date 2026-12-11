@@ -1,0 +1,38 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "a88925ee-9cd5-4aaf-8dfb-6b3ff549754d",
+      "name": "Krystal",
+      "lastName": "Stevenson",
+      "email": "user_2c280a9cf2@example.com",
+      "phone": "0528220243",
+      "address": "476 Francisco Trail, East Keithburgh, PR 69503",
+      "description": "Mission hold PM office president marriage."
+    },
+    {
+      "id": "ff6a32b6-6f24-43bb-9b3a-5405c9f27f2f",
+      "name": "Jennifer",
+      "lastName": "Kim",
+      "email": "user_63088fe141@example.com",
+      "phone": "0527874990",
+      "address": "271 Smith Courts Suite 510, Port Curtisfort, FL 11093",
+      "description": "Laugh billion democratic interest adult in."
+    },
+    {
+      "id": "6d402d09-219b-4c35-85d0-50ff7e585076",
+      "name": "Timothy",
+      "lastName": "Thornton",
+      "email": "user_ce6c440c87@example.com",
+      "phone": "0563771569",
+      "address": "433 Martinez Well, West Allison, AK 74717",
+      "description": "Job space three somebody race."
+    }
+  ]
+}

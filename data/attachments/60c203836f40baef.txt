@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (74 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ff36e83e-89d5-4e87-9147-10094e233229",
+      "name": "!@#$%^&*()_+-=",
+      "lastName": "Brown",
+      "email": "user_3383336c5d@example.com",
+      "phone": "0518052618",
+      "address": "49554 Poole Isle, West Rebecca, PA 40062",
+      "description": "Century idea financial other hair short."
+    }
+  ]
+}

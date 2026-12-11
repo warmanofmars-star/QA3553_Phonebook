@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Timothy",
+  "lastName": "Norton",
+  "phone": "0575754367",
+  "email": "user_097f544009@example.com",
+  "address": "369 Maria Oval Suite 801, Martinbury, WA 24148",
+  "description": "Compare away alone difference truth gun small."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 04478526-b8a5-4efa-ae5a-072ef32a6553"
+}

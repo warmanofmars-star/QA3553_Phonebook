@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "",
+  "lastName": "Crawford",
+  "phone": "0517674034",
+  "email": "user_2ca1fffce9@example.com",
+  "address": "069 Alvarez Fields, Gainesborough, WY 55585",
+  "description": "Boy probably sea include."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:31",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "name": "must not be blank"
+  },
+  "path": "/v1/contacts"
+}

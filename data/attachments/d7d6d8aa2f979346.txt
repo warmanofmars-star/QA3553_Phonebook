@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+{
+  "name": "Colleen",
+  "lastName": "Dean",
+  "phone": "0597829241",
+  "email": "user_f7169edf79@example.com",
+  "address": "80667 Cain Extension, New Alexander, MA 16320",
+  "description": "Feel chance concern thought both."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 687b6d3f-afaa-4c05-82ef-36313f5e0317"
+}

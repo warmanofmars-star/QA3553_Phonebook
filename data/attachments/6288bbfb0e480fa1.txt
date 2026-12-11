@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (91 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jose",
+  "lastName": "B",
+  "phone": "0528040669",
+  "email": "user_46ea894e6a@example.com",
+  "address": "25194 Donald Causeway Apt. 280, Port Paul, WI 40164",
+  "description": "Hit may meeting recently against.",
+  "id": "b5668fa0-9d26-42c2-aa10-bc771b784b99"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

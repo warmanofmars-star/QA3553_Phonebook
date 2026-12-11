@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+{
+  "name": "Alexander",
+  "lastName": "Blair",
+  "phone": "0514700248",
+  "email": "user_06ae93f5e6@example.com",
+  "address": "46342 Philip Station, South Angela, ID 60611",
+  "description": "Among put that wish heart."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c06587ac-2674-4c0b-b967-eee055abbcd8"
+}

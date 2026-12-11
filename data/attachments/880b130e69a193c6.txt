@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tammy",
+  "lastName": "Jarvis",
+  "phone": "0515428352",
+  "email": "user_51ed0235a1@example.com",
+  "address": "Unit 7987 Box 0692, DPO AE 01411",
+  "description": "Peace agency character girl energy window go."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 82b7acc8-87ef-464b-98ec-76d0d780f6f4"
+}

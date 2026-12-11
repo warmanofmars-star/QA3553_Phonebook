@@ -1,0 +1,23 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (31 ms)
+
+--- Тело запроса ---
+{
+  "name": "Holly",
+  "lastName": "Russell",
+  "phone": "123",
+  "email": "user_3093675b2d@example.com",
+  "address": "94713 Dixon Walks, New Joshua, NV 12341",
+  "description": "Message resource between stuff."
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:33",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

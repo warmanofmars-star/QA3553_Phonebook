@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chelsea",
+  "lastName": "Vincent",
+  "phone": "0525423457",
+  "email": "user_378b03e3c4@example.com",
+  "address": "25800 Castillo Skyway Suite 306, North Cherylview, MH 05985",
+  "description": "Main product knowledge decide necessary."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c43cd3e5-d1b1-44ec-836a-e3f0ebf6a9ea"
+}

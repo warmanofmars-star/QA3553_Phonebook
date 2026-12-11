@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Morgan",
+  "lastName": "Bradford",
+  "phone": "0576116263",
+  "email": "user_b6a186e9f7@example.com",
+  "address": "4801 Charles Courts, South Justinshire, NM 37787",
+  "description": "Build rest imagine easy."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f62e0023-fe7c-485a-9401-1189e2dde5c3"
+}

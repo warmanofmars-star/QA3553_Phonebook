@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "5b0b1dda-4dc0-44e0-b8fc-cb048d0878f5",
+      "name": "Michael",
+      "lastName": "Silva",
+      "email": "user_5007609f90@example.com",
+      "phone": "0530594971",
+      "address": "10846 Alan Hollow, Port Jacquelineville, NE 58214",
+      "description": "Traditional pass child performance."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (55 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "eb0c4960-71d8-418d-92dc-9f89c2222ed5",
+      "name": "Suzanne",
+      "lastName": "Jordan",
+      "email": "user_eb8aede487@example.com",
+      "phone": "0514420848",
+      "address": "7972 Ewing Stream Suite 452, South Brentfurt, NH 30752",
+      "description": "Color rest real reality do approach certain."
+    }
+  ]
+}

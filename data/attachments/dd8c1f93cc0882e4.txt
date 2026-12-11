@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jenna",
+  "lastName": "Ward",
+  "phone": "0510994747",
+  "email": "user_c7a1122174@example.com",
+  "address": "9360 Troy Court, New Cynthia, NC 33967",
+  "description": "Consider organization American enjoy become dream piece."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d49e1fb6-5fb9-422b-8da3-450b9543c1aa"
+}

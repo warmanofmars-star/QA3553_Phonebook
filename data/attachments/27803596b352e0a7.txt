@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Theresa",
+  "lastName": "Weiss",
+  "phone": "0524497590",
+  "email": "user_f98d57fc0e@example.com",
+  "address": "78667 Myers Drive Apt. 989, Kellyland, MI 81759",
+  "description": "Room third south prove air here."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7c0ffc5a-5f14-4015-89ee-42ce26dee634"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (39 ms)
+
+--- Тело запроса ---
+{
+  "name": "Timothy",
+  "lastName": "Thornton",
+  "phone": "0563771569",
+  "email": "user_ce6c440c87@example.com",
+  "address": "433 Martinez Well, West Allison, AK 74717",
+  "description": "Job space three somebody race."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6d402d09-219b-4c35-85d0-50ff7e585076"
+}

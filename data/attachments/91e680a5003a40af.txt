@@ -1,0 +1,22 @@
+08:20:21 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+08:20:21 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+08:20:23 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (411 ms)
+08:20:23 [INFO   ] API: Токен добавлен в заголовки сессии
+08:20:23 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+08:20:23 [INFO   ] STEP: Войти как user_c29e118bf4@example.com
+08:20:25 [INFO   ] API: POST /v1/contacts -> 200 (97 ms)
+08:20:25 [INFO   ] API: GET /v1/contacts -> 200 (98 ms)
+08:20:25 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+08:20:25 [INFO   ] STEP: Открыть карточку контакта 0522179070
+08:20:25 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+08:20:26 [INFO   ] STEP: Изменить поля формы редактирования
+08:20:26 [INFO   ] STEP: Изменить поле name на 'Lori'
+08:20:26 [INFO   ] STEP: Изменить поле last_name на 'Nash'
+08:20:26 [INFO   ] STEP: Изменить поле phone на '0520936374'
+08:20:26 [INFO   ] STEP: Изменить поле email на 'user_c88ded4ae4@example.com'
+08:20:27 [INFO   ] STEP: Изменить поле address на '6226 Abigail Throughway, Christopherbury, SD 69912'
+08:20:27 [INFO   ] STEP: Изменить поле description на 'Product ok tonight debate trade sense author.'
+08:20:32 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Product ok tonight debate trade sense author.', фактически '[object Undefined]'
+08:20:33 [INFO   ] API: GET /v1/contacts -> 200 (99 ms)
+08:20:33 [INFO   ] API: DELETE /v1/contacts/9798ae78-9d45-4f34-b6e4-e1e8b91ab282 -> 200 (100 ms)
+08:20:35 [INFO   ] DRIVER: Видео b8e6c3b5687d9376d49e5c240d395a89.mp4 прикреплено к отчёту

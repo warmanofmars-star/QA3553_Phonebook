@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Carter",
+  "phone": "0510975549",
+  "email": "user_68a29bd4a5@example.com",
+  "address": "56941 Roberta Fork Apt. 889, North Derrick, FM 86625",
+  "description": "Economy ask charge resource fall citizen eye."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e4b02c67-cbdc-44a5-88ec-d6c47e50a893"
+}

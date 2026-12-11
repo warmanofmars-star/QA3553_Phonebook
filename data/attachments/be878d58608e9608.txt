@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Karen",
+  "lastName": "Turner",
+  "phone": "0518890280",
+  "email": "user_dcc4f74b6e@example.com",
+  "address": "883 Dillon Pine, Port Amanda, MT 31868",
+  "description": "Industry red likely go own alone particularly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9ef6ba87-5591-4867-a6ff-9a824ab8b82d"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Martin",
+  "phone": "0513812130",
+  "email": "user_5c7989fc3c@example.com",
+  "address": "76157 Tracey Rapid Apt. 493, Mckayside, CA 87406",
+  "description": "Age address set fine through suddenly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c40af879-051a-4fd3-a88c-a0ca9bc81551"
+}

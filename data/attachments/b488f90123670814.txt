@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "Edward",
+  "lastName": "Martin",
+  "phone": "0533662482",
+  "email": "user_a84ff46d72@example.com",
+  "address": "511 Anthony Run, Williamstad, NC 37469",
+  "description": "Nature data set up she involve."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a9a2c056-d494-4b07-99e4-b55a3168dc0b"
+}

@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "81e92cf2-f2db-443b-8e2e-f1dbd387f28b",
+      "name": "Kathleen",
+      "lastName": "Nunez",
+      "email": "user_7d89df3d46@example.com",
+      "phone": "0586082266",
+      "address": "USNS Rios, FPO AP 22437",
+      "description": "Economic PM lay line table."
+    },
+    {
+      "id": "a75a28bd-9bc8-4cd9-929a-3c14a5606528",
+      "name": "Suzanne",
+      "lastName": "Walker",
+      "email": "user_7d89df3d46@example.com",
+      "phone": "0532866705",
+      "address": "Unit 8098 Box 3357, DPO AE 77921",
+      "description": "Seven voice TV act."
+    }
+  ]
+}

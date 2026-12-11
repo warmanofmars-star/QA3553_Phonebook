@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (62 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jeffrey",
+  "lastName": "Odonnell",
+  "phone": "0514037702",
+  "email": "user_f725f9e8d2@example.com",
+  "address": "66800 Jeremy Ramp Suite 117, Port Michelle, AK 88120",
+  "description": "Bed his game leg participant."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 1f7d178c-24b9-479c-85ff-84315a906307"
+}

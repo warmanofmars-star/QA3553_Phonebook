@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "George",
+  "lastName": "Little",
+  "phone": "0526447992",
+  "email": "user_5368553dcb@example.com",
+  "address": "2200 Patterson Greens, Leefort, MI 99473",
+  "description": "Still reflect forward maintain perform today."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 7447bf11-e741-4405-ac7c-9ca1c933c886"
+}

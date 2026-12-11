@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (113 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Ali",
+  "phone": "0524217274",
+  "email": "user_ec94262796@example.com",
+  "address": "72836 Parsons Pine Apt. 966, Ericland, MO 66071",
+  "description": "Brother wind without note officer spring."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a1714814-fc12-4dc8-a81b-8eee0b5c346a"
+}

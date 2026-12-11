@@ -1,0 +1,14 @@
+DELETE https://contactapp-telran-backend.herokuapp.com/v1/contacts/826dde45-16ba-4a42-9606-c72bce85e210
+Статус: 400 (73 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:37",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Contact with id: 826dde45-16ba-4a42-9606-c72bce85e210 not found in your contacts!",
+  "path": "/v1/contacts/826dde45-16ba-4a42-9606-c72bce85e210"
+}

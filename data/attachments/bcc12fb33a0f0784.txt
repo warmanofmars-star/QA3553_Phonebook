@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (108 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shaun",
+  "lastName": "Wise",
+  "phone": "0527007918",
+  "email": "user_f8d31c6fa4@example.com",
+  "address": "7042 Anderson Cliff Suite 571, New Meganview, AS 09117",
+  "description": "Help difference total front resource."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b6532018-dfa4-4e7d-9f11-cff361f3f3a4"
+}

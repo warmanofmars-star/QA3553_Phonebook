@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+{
+  "name": "Anthony",
+  "lastName": "Evans",
+  "phone": "0588518243",
+  "email": "user_13cd356448@example.com",
+  "address": "42865 Matthew Lodge Suite 562, Michaelchester, NJ 89790",
+  "description": "In east sing reach."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: d8a48fee-c97f-4ae8-8a79-9cdde164bbe1"
+}

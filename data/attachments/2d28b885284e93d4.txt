@@ -1,0 +1,19 @@
+08:19:48 [INFO   ] DRIVER: Ожидание узла chrome в Selenium Grid: http://selenium-hub:4444/status
+08:19:48 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: chrome
+08:19:49 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (425 ms)
+08:19:49 [INFO   ] API: Токен добавлен в заголовки сессии
+08:19:49 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+08:19:50 [INFO   ] STEP: Войти как user_b4465cbffe@example.com
+08:19:51 [INFO   ] API: POST /v1/contacts -> 200 (116 ms)
+08:19:51 [INFO   ] API: GET /v1/contacts -> 200 (111 ms)
+08:19:51 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+08:19:51 [INFO   ] STEP: Открыть карточку контакта 0524965130
+08:19:52 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+08:19:52 [INFO   ] STEP: Изменить поля формы редактирования
+08:19:52 [INFO   ] STEP: Изменить поле address на '06726 Hood Mountains, Currystad, WI 27606'
+08:19:52 [INFO   ] STEP: Нажать Save в форме редактирования
+08:19:53 [INFO   ] API: GET /v1/contacts -> 200 (110 ms)
+08:19:53 [INFO   ] API: GET /v1/contacts -> 200 (111 ms)
+08:19:53 [INFO   ] API: GET /v1/contacts -> 200 (114 ms)
+08:19:53 [INFO   ] API: DELETE /v1/contacts/7dbf49a6-1e13-4d1e-9203-3f7a1b42ab3b -> 200 (115 ms)
+08:19:56 [INFO   ] DRIVER: Видео bf7682c5e9bbb41556f06bff84a97fa0.mp4 прикреплено к отчёту

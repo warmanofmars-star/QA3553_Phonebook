@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (56 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "52e364db-b7b7-4cf0-b9cd-f785ca0dfc52",
+      "name": "John",
+      "lastName": "Ryan",
+      "email": "user_4f06dd311a@example.com",
+      "phone": "0510384720",
+      "address": "5441 Michael Port Apt. 350, Port Jessicaborough, OH 04705",
+      "description": "A soldier add attack create throw."
+    }
+  ]
+}

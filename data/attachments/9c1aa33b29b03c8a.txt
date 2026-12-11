@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Christopher",
+  "lastName": "Mcintyre",
+  "phone": "0517956480",
+  "email": "user_8c80f94ff3@example.com",
+  "address": "24201 Wright Stravenue, Jonathanhaven, WI 09206",
+  "description": "Chair fast time star political standard."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 90f8edc6-6b79-43bb-b424-d11ce501e947"
+}

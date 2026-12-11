@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Henry",
+  "lastName": "Bailey",
+  "phone": "0539047227",
+  "email": "user_1972925f30@example.com",
+  "address": "516 Washington Throughway, Port Casey, KY 04376",
+  "description": "Only state staff attention myself."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 99ddf9c7-6bb8-4c5d-840c-d972c782dcfa"
+}

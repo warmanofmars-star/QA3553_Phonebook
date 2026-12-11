@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9ed6abe1-be93-4ba2-b7d4-8bf1f4af4db5",
+      "name": "Elizabeth",
+      "lastName": "Forbes",
+      "email": "user_1ae6c1baa5@example.com",
+      "phone": "0520349872",
+      "address": "19107 Samuel Spurs Apt. 302, Williamton, SD 37992",
+      "description": "Defense hot suffer dark hold."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (121 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Carter",
+  "phone": "0530319191",
+  "email": "user_12435231cd@example.com",
+  "address": "3662 Brittany Lights, Espinozaville, KY 21008",
+  "description": "Forget specific stop personal defense area become enough."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: f62bf04a-cdc4-40bc-8811-e2fe5d88c9ae"
+}

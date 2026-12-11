@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (116 ms)
+
+--- Тело запроса ---
+{
+  "name": "Ashley",
+  "lastName": "Brown",
+  "phone": "0598617627",
+  "email": "user_ea13103dca@example.com",
+  "address": "04122 Theodore Hill, Christopherland, FM 56135",
+  "description": "Hold Republican else new."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 9ffe2eca-6338-4eab-9736-21d8d49e844c"
+}

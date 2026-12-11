@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Crosby",
+  "phone": "0526584447",
+  "email": "user_f5d23daa14@example.com",
+  "address": "88863 Connie Pine, Vincentport, IL 48069",
+  "description": "Nor window from century management."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ed3de969-163b-4a7a-9a14-8ba4e93bc92d"
+}

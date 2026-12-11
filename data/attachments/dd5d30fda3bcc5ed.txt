@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (115 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7b19daf9-cbf5-4294-9ddc-86a0d2356429",
+      "name": "Daniel",
+      "lastName": "Choi",
+      "email": "user_33bcd41fa9@example.com",
+      "phone": "0517503532",
+      "address": "15585 Reyes Wall, Margaretside, OR 15154",
+      "description": "Material close recent part order all rule."
+    }
+  ]
+}

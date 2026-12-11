@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (98 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "9798ae78-9d45-4f34-b6e4-e1e8b91ab282",
+      "name": "Ronnie",
+      "lastName": "Conner",
+      "email": "user_f9104f1518@example.com",
+      "phone": "0522179070",
+      "address": "516 Walters Station Suite 812, South Oscarberg, MN 48985",
+      "description": "Old you often compare few."
+    }
+  ]
+}

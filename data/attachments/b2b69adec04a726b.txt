@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (65 ms)
+
+--- Тело запроса ---
+{
+  "name": "Julie",
+  "lastName": "Williams",
+  "phone": "0534016014",
+  "email": "user_459d25cb81@example.com",
+  "address": "43655 Debra Junctions, East Patrickhaven, IN 33473",
+  "description": "Republican song think finally newspaper."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ed66f099-967e-4778-b650-e5691d1ad55a"
+}

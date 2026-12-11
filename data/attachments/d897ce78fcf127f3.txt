@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "b1c4e9cd-f0b2-4494-9a90-192bf7fdbea2",
+      "name": "Steven",
+      "lastName": "Robertson",
+      "email": "user_e4572ea3d6@example.com",
+      "phone": "0561009900",
+      "address": "439 Obrien Pines, Franciscoberg, IL 91337",
+      "description": "Picture house hospital us scientist build large."
+    },
+    {
+      "id": "9e3b9e50-baa6-47c7-a754-14895f3ca9d0",
+      "name": "Jay",
+      "lastName": "Simpson",
+      "email": "user_950968ac56@example.com",
+      "phone": "0558756346",
+      "address": "990 Tyler Mountain, Lake Ryan, VI 17241",
+      "description": "Economy six source test or church."
+    }
+  ]
+}

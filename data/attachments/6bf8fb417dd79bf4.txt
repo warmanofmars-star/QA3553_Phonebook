@@ -1,0 +1,17 @@
+08:20:08 [INFO   ] DRIVER: Ожидание узла edge в Selenium Grid: http://selenium-hub:4444/status
+08:20:08 [INFO   ] DRIVER: Создание сессии в Selenium Grid, браузер: edge
+08:20:10 [INFO   ] API: POST /v1/user/registration/usernamepassword -> 200 (380 ms)
+08:20:10 [INFO   ] API: Токен добавлен в заголовки сессии
+08:20:10 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/login
+08:20:10 [INFO   ] STEP: Войти как user_6b6f3f2dea@example.com
+08:20:11 [INFO   ] API: POST /v1/contacts -> 200 (107 ms)
+08:20:11 [INFO   ] API: GET /v1/contacts -> 200 (102 ms)
+08:20:11 [INFO   ] UI: Открываем страницу: https://telranedu.pages.dev/contacts
+08:20:11 [INFO   ] STEP: Открыть карточку контакта 0525535129
+08:20:12 [INFO   ] STEP: Нажать Edit и дождаться формы с данными контакта
+08:20:13 [INFO   ] STEP: Изменить поля формы редактирования
+08:20:13 [INFO   ] STEP: Изменить поле description на 'Company life small production sometimes adult.'
+08:20:18 [ERROR  ] UI: Приложение изменило введённое значение: поле description: ожидалось 'Company life small production sometimes adult.', фактически '[object Undefined]'
+08:20:19 [INFO   ] API: GET /v1/contacts -> 200 (101 ms)
+08:20:19 [INFO   ] API: DELETE /v1/contacts/cb1bfe87-4e2c-4efc-9913-257d72507f28 -> 200 (107 ms)
+08:20:21 [INFO   ] DRIVER: Видео 834bc04900f5ff2f347fbf1d7a4c6cf4.mp4 прикреплено к отчёту

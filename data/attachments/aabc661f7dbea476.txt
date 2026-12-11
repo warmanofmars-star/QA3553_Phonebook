@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "7447bf11-e741-4405-ac7c-9ca1c933c886",
+      "name": "API_UPDATED_NAME",
+      "lastName": "Little",
+      "email": "user_5368553dcb@example.com",
+      "phone": "0526447992",
+      "address": "2200 Patterson Greens, Leefort, MI 99473",
+      "description": "This contact was updated via API"
+    }
+  ]
+}

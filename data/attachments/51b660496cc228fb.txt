@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (95 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "4aa19dc5-59ce-440b-b3a5-acc12cffedbd",
+      "name": "Cassandra",
+      "lastName": "Moore",
+      "email": "user_1a7db22060@example.com",
+      "phone": "0522589940",
+      "address": "8767 Jennifer Ford, West Paulport, ID 66817",
+      "description": "Loss economic somebody interesting pass rise discussion."
+    },
+    {
+      "id": "3abc312f-94cc-42bf-90f8-0ab4f04334ca",
+      "name": "Ralph",
+      "lastName": "Gordon",
+      "email": "user_90685f1d53@example.com",
+      "phone": "0522589940",
+      "address": "53056 Amber Way Suite 023, Juanburgh, NY 71883",
+      "description": "Consider paper start benefit."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (78 ms)
+
+--- Тело запроса ---
+{
+  "name": "!@#$%^&*()_+-=",
+  "lastName": "Brown",
+  "phone": "0518052618",
+  "email": "user_3383336c5d@example.com",
+  "address": "49554 Poole Isle, West Rebecca, PA 40062",
+  "description": "Century idea financial other hair short."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ff36e83e-89d5-4e87-9147-10094e233229"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (100 ms)
+
+--- Тело запроса ---
+{
+  "name": "David",
+  "lastName": "Barnes",
+  "phone": "0522956362",
+  "email": "user_77f25f7e07@example.com",
+  "address": "385 Brian Gardens, Jensenstad, MA 68651",
+  "description": "Sense them forward their at staff."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 96386771-49b0-4b0e-adb1-eb71954ca2e5"
+}

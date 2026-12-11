@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (107 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Robertson",
+  "phone": "0561009900",
+  "email": "user_e4572ea3d6@example.com",
+  "address": "439 Obrien Pines, Franciscoberg, IL 91337",
+  "description": "Picture house hospital us scientist build large."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b1c4e9cd-f0b2-4494-9a90-192bf7fdbea2"
+}

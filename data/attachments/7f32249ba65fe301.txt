@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kayla",
+  "lastName": "Hickman",
+  "phone": "0516801581",
+  "email": "",
+  "address": "0798 House Flat, Jefferymouth, AK 16560",
+  "description": "Argue hotel red record material enough adult."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 05481c9e-2886-4b56-a76c-6b54b08c6317"
+}

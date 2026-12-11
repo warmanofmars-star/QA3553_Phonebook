@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "00517c53-8e7c-4e48-a546-a5d46519ecea",
+      "name": "Brenda",
+      "lastName": "Hopkins",
+      "email": "user_877c617dd8@example.com",
+      "phone": "0588072819",
+      "address": "092 Gregory Turnpike, Zimmermanmouth, IN 24332",
+      "description": "Leave man economy no crime whether."
+    }
+  ]
+}

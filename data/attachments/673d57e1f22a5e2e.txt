@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (64 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kristen",
+  "lastName": "Cooley",
+  "phone": null,
+  "email": "user_3b0f5118a4@example.com",
+  "address": "4869 Patricia Mall Suite 455, Aaronshire, ME 11087",
+  "description": "Money try image truth media."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6b774e9a-0928-4a90-a207-37d923f6473a"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (37 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lynn",
+  "lastName": "Russell",
+  "phone": "0522025795",
+  "email": "user_ba238c4f85@example.com",
+  "address": "165 Rhonda Vista, North Josephfurt, PA 25604",
+  "description": "Increase model whether most which arm without."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e61d8dce-cb3c-48f8-831d-09015bc9d79b"
+}

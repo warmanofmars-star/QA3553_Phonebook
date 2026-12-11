@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (73 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "745abb72-0cab-4ff2-98de-17e9080065ba",
+      "name": "Michael",
+      "lastName": "Cook",
+      "email": "user_f9cdbbc655@example.com",
+      "phone": "056787490618329",
+      "address": "5634 Lewis Falls, North Sharon, FL 82211",
+      "description": "Magazine sometimes nothing many line whose through."
+    }
+  ]
+}

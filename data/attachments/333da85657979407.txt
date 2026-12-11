@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "57765c56-33e0-4073-adfb-1334fe446208",
+      "name": "Eugene",
+      "lastName": "Nguyen",
+      "email": "user_a45a17f3d7@example.com",
+      "phone": "0531727656",
+      "address": "12345",
+      "description": "Morning produce yard power place management."
+    }
+  ]
+}

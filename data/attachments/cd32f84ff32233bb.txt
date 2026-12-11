@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (38 ms)
+
+--- Тело запроса ---
+{
+  "name": "Cynthia",
+  "lastName": "Savage",
+  "phone": "0516192703",
+  "email": "user_9a45b3f647@example.com",
+  "address": "24725 Alexander Overpass, Davisberg, ND 23767",
+  "description": "Number police a summer church modern."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: da2c05e8-22d6-45da-8500-d122d1fb5753"
+}

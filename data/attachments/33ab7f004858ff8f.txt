@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "James",
+  "lastName": "Hernandez",
+  "phone": "0522222621",
+  "email": "user_fbc5307a4a@example.com",
+  "address": "58295 Kimberly Ports, Glassberg, AZ 29275",
+  "description": "Cut partner off particularly."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 6af64f79-ee7a-41dd-b3e0-60dd16ca7686"
+}

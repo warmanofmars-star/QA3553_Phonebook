@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Tucker",
+  "phone": "0530592499",
+  "email": "user_735a48a5b1@example.com",
+  "address": "971 Glenn Centers, Lake Judy, LA 38750",
+  "description": "Bad building team director environment."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 93ea20b4-0ef4-49dc-af9c-29175b2e4fea"
+}

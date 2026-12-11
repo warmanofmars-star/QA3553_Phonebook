@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (112 ms)
+
+--- Тело запроса ---
+{
+  "name": "Steven",
+  "lastName": "Lopez",
+  "phone": "0532782875",
+  "email": "user_642f10bad3@example.com",
+  "address": "626 Calhoun Inlet, North Vickiemouth, PA 45483",
+  "description": "Miss spring less eight on."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 734a5131-ee3a-475e-99e3-0740b7830720"
+}

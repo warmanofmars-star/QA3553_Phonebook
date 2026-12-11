@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (36 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "90f8edc6-6b79-43bb-b424-d11ce501e947",
+      "name": "Christopher",
+      "lastName": "Mcintyre",
+      "email": "user_8c80f94ff3@example.com",
+      "phone": "0517956480",
+      "address": "24201 Wright Stravenue, Jonathanhaven, WI 09206",
+      "description": "Chair fast time star political standard."
+    }
+  ]
+}

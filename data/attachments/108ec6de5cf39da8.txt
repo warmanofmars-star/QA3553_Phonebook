@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brandon",
+  "lastName": "Allen",
+  "phone": "0530437019",
+  "email": "пользователь@example.com",
+  "address": "898 Palmer Manor, New Raymondfurt, PR 92067",
+  "description": "Enough leader indicate success into window scene."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 3db37ccb-4ce4-4811-81b0-d10796bca838"
+}

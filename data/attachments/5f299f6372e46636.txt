@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (57 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "bcecd8da-e11d-4bf9-9ea1-7108c61119e6",
+      "name": "Kimberly",
+      "lastName": "Welch",
+      "email": null,
+      "phone": "0527375866",
+      "address": "7067 Sims Station, North James, CT 20500",
+      "description": "Style team bar event concern probably kid reduce."
+    }
+  ]
+}

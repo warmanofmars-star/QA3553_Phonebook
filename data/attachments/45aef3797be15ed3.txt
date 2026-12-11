@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jamie",
+  "lastName": "Mcintyre",
+  "phone": "0592277164",
+  "email": "user_6f6b1d3856@example.com",
+  "address": "Unit 4368 Box 3724, DPO AE 35617",
+  "description": "Respond only alone than day."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 24419c45-b657-431b-8d84-0da528989a18"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jerry",
+  "lastName": "Williams",
+  "phone": "0524589391",
+  "email": "user_04c336f102@example.com",
+  "address": "219 Glover Estates, Scottfort, PA 14804",
+  "description": "Four floor morning property south."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bccd95c9-9e22-49ae-af92-7f1a2ee88190"
+}

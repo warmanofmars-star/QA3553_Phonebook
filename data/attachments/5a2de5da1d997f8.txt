@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (48 ms)
+
+--- Тело запроса ---
+{
+  "name": "Shawna",
+  "lastName": "Anderson",
+  "phone": "+972501234567",
+  "email": "user_6bc928087f@example.com",
+  "address": "4075 Peter Shores, Derrickbury, GU 91014",
+  "description": "Arm TV imagine act risk western wind.",
+  "id": "718c7b32-03c8-4316-980b-2a1b27a0e879"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:15",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "phone": "Phone number must contain only digits! And length min 10, max 15!"
+  },
+  "path": "/v1/contacts"
+}

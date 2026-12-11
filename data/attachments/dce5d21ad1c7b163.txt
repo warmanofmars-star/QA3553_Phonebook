@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "ffa37ef1-71be-42b9-9dca-ff6e223a8aae",
+      "name": "Jonathan",
+      "lastName": "Bird",
+      "email": "user_a01737a85f@example.com",
+      "phone": "0565431554",
+      "address": "38968 Meghan Turnpike, North Cynthia, FL 17319",
+      "description": "Tell second between capital security world go."
+    }
+  ]
+}

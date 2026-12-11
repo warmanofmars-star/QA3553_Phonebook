@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (63 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Mathis",
+  "phone": "0577361557",
+  "email": "user_2dc3c2fb29@example.com",
+  "address": "33284 Rose Pine Apt. 549, Lake Timothy, WA 91943",
+  "description": "Industry cost prevent option."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: e6d7b407-89a7-42da-b800-622da0c28946"
+}

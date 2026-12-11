@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (104 ms)
+
+--- Тело запроса ---
+{
+  "name": "Paul",
+  "lastName": "Gomez",
+  "phone": "0510747368",
+  "email": "user_176e398fb2@example.com",
+  "address": "833 Moss Crescent Suite 281, Port Preston, AS 30526",
+  "description": "Ask among drug soon blood with."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: eabf2a29-1ab5-457b-b192-ca1458509a65"
+}

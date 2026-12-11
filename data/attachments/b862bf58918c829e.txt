@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (106 ms)
+
+--- Тело запроса ---
+{
+  "name": "Michael",
+  "lastName": "Hanson",
+  "phone": "0524160265",
+  "email": "user_bc52c7ae7e@example.com",
+  "address": "54416 Lauren Prairie, East Jamiefort, ND 55944",
+  "description": "Pull present of indicate feel me."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: a0c6f856-279f-4bbb-9f06-602247a51324"
+}

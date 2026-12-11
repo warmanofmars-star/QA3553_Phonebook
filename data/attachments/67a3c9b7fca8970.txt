@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (111 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Logan",
+  "phone": "0516247351",
+  "email": "user_ba12952965@example.com",
+  "address": "4075 Justin Run Apt. 586, North Susanchester, RI 11231",
+  "description": "Throughout me relate nation true without."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 47bb9ef0-b35a-4197-b860-c7b6ad871ef6"
+}

@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (97 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "29ac2efa-f556-42a6-beae-d20e19321578",
+      "name": "Andrew",
+      "lastName": "Morgan",
+      "email": "user_21f75d2ed5@example.com",
+      "phone": "0516230739",
+      "address": "846 Jason Walk Apt. 398, East Lauren, ID 17106",
+      "description": "Go sure toward instead."
+    }
+  ]
+}

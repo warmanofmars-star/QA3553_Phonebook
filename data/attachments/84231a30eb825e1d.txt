@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (101 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "cb1bfe87-4e2c-4efc-9913-257d72507f28",
+      "name": "Anthony",
+      "lastName": "Browning",
+      "email": "user_975cc89c22@example.com",
+      "phone": "0525535129",
+      "address": "31229 Curtis Views Suite 454, New Ericside, GU 93123",
+      "description": "House list difficult operation wide truth second."
+    }
+  ]
+}

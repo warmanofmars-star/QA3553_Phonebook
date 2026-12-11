@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (76 ms)
+
+--- Тело запроса ---
+{
+  "name": "Lauren",
+  "lastName": "Matthews",
+  "phone": "0524405638",
+  "email": "user_78012c6944@example.com",
+  "address": "40976 Jesse Place Apt. 151, South Joshuachester, SD 51173",
+  "description": "Buy under wish degree believe."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: cf54bd4f-90d3-4a45-8e95-c30c7024e2f5"
+}

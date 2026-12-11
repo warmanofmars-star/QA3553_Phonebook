@@ -1,0 +1,29 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e6fa5ecb-7afc-4048-a15f-9ff8e9ea42c0",
+      "name": "Christopher",
+      "lastName": "Bates",
+      "email": "user_43a1772779@example.com",
+      "phone": "0531412237",
+      "address": "08853 Rhodes Park Apt. 351, Sarahburgh, OH 09894",
+      "description": "On range current should foot set next."
+    },
+    {
+      "id": "87b634d1-0a4c-4bb5-a2ee-d80c95543b77",
+      "name": "Anna",
+      "lastName": "Bonilla",
+      "email": "user_0b9eb249b2@example.com",
+      "phone": "0517162719",
+      "address": "554 Frances Plain, Yolandaview, AL 69876",
+      "description": "Hope wrong bed report recognize first."
+    }
+  ]
+}

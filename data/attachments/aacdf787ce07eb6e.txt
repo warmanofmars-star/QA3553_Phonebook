@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (76 ms)
+
+--- Тело запроса ---
+{
+  "name": "Billy",
+  "lastName": "Johnson",
+  "phone": "0529298517",
+  "email": "user_b24f904bf5@example.com",
+  "address": "USNS Wright, FPO AE 01962",
+  "description": "Event conference travel itself."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: c1103b77-a14f-4d5d-adc9-b1106699431e"
+}

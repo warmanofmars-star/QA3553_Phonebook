@@ -1,0 +1,18 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (83 ms)
+
+--- Тело запроса ---
+{
+  "name": "Tristan",
+  "lastName": "Tyler",
+  "phone": "0590155665",
+  "email": "user_5b44a3b1de@example.com",
+  "address": "96956 Perez Alley, Tinaview, MA 92389",
+  "description": "Whether hit least resource professor.",
+  "id": "eb0c4960-71d8-418d-92dc-9f89c2222ed5"
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was updated"
+}

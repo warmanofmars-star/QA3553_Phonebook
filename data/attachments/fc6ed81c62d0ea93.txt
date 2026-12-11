@@ -1,0 +1,24 @@
+PUT https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 400 (46 ms)
+
+--- Тело запроса ---
+{
+  "name": "Amy",
+  "lastName": "Maldonado",
+  "phone": "0533120536",
+  "email": "user@",
+  "address": "08681 Jennifer Extensions, West Nancy, MA 64841",
+  "description": "Moment seven resource Mrs win citizen.",
+  "id": "c218fee6-aa71-4fcc-85f8-8a1876aac889"
+}
+
+--- Тело ответа ---
+{
+  "timestamp": "2026-12-11T08:18:12",
+  "status": 400,
+  "error": "Bad Request",
+  "message": {
+    "email": "must be a well-formed email address"
+  },
+  "path": "/v1/contacts"
+}

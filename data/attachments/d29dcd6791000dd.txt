@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (114 ms)
+
+--- Тело запроса ---
+{
+  "name": "Chelsea",
+  "lastName": "Dennis",
+  "phone": "0530195076",
+  "email": "user_f93302cc75@example.com",
+  "address": "267 Gamble Village Apt. 426, Port Amyside, GA 42170",
+  "description": "Continue tax box raise happy reflect."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dcebe27e-6654-459a-ac28-53b83350ec96"
+}

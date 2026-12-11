@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Eugene",
+  "lastName": "Nguyen",
+  "phone": "0531727656",
+  "email": "user_a45a17f3d7@example.com",
+  "address": "12345",
+  "description": "Morning produce yard power place management."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 57765c56-33e0-4073-adfb-1334fe446208"
+}

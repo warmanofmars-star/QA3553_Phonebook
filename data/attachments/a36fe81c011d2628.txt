@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "A",
+  "lastName": "Ross",
+  "phone": "0598323117",
+  "email": "user_e2783ff537@example.com",
+  "address": "44708 Parks Village Suite 097, North Reginaton, OH 21524",
+  "description": "Land before instead direction issue."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5189a483-d506-4608-bc58-7f2a6e5fce22"
+}

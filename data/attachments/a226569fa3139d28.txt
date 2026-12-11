@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (35 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "da2c05e8-22d6-45da-8500-d122d1fb5753",
+      "name": "Cynthia",
+      "lastName": "Savage",
+      "email": "user_9a45b3f647@example.com",
+      "phone": "0516192703",
+      "address": "24725 Alexander Overpass, Davisberg, ND 23767",
+      "description": "Number police a summer church modern."
+    }
+  ]
+}

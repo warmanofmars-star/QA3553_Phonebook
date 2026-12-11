@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "eabf2a29-1ab5-457b-b192-ca1458509a65",
+      "name": "Paul",
+      "lastName": "Gomez",
+      "email": "user_176e398fb2@example.com",
+      "phone": "0510747368",
+      "address": "833 Moss Crescent Suite 281, Port Preston, AS 30526",
+      "description": "Ask among drug soon blood with."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Kimberly",
+  "lastName": "Welch",
+  "phone": "0527375866",
+  "email": null,
+  "address": "7067 Sims Station, North James, CT 20500",
+  "description": "Style team bar event concern probably kid reduce."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: bcecd8da-e11d-4bf9-9ea1-7108c61119e6"
+}

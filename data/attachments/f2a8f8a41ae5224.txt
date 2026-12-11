@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (99 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "08e44065-ea72-458e-aa0c-c418626f4f52",
+      "name": "Alicia",
+      "lastName": "Richardson",
+      "email": "user_fd1e3a736d@example.com",
+      "phone": "0564945555",
+      "address": "935 Lawson Bypass Suite 565, Port Juliemouth, KS 57767",
+      "description": "Less language medical let section more."
+    }
+  ]
+}

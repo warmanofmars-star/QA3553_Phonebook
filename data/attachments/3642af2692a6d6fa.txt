@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (59 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mallory",
+  "lastName": "Howard",
+  "phone": "0515377936",
+  "email": "user_b28eeb5088@example.com",
+  "address": "698 Cook Greens, South Jonathanton, CT 29727",
+  "description": "Evening staff first rather."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 32bc2006-8a74-4143-9440-4ef27f3e4966"
+}

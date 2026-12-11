@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (58 ms)
+
+--- Тело запроса ---
+{
+  "name": "Stephanie",
+  "lastName": "Moore",
+  "phone": "0523812213",
+  "email": "user_a8c062919f@example.com",
+  "address": "61202 Nancy Highway, Coryview, DC 74537",
+  "description": "From fine between rather attack significant."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: ec225904-860d-450d-9229-65f29bf99e8e"
+}

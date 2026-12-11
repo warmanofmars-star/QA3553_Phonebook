@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (40 ms)
+
+--- Тело запроса ---
+{
+  "name": "Jennifer",
+  "lastName": "Cox",
+  "phone": "0514046974",
+  "email": "user_80336084cf@example.com",
+  "address": "61786 Lopez Roads Suite 979, North Lisaberg, IA 69190",
+  "description": "Final clear among seem or event article."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 30ad028a-36d0-4590-9af2-d6c0ac85e08c"
+}

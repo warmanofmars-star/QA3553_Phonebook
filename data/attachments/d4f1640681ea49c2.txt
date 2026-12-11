@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (34 ms)
+
+--- Тело запроса ---
+{
+  "name": "Matthew",
+  "lastName": "Nguyen",
+  "phone": "0521033749",
+  "email": "user_e8fea42d76@example.com",
+  "address": "08586 Destiny Passage Suite 767, South Josephhaven, NE 53839",
+  "description": "Parent beautiful which himself."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: dd3d0142-a392-48a5-8389-8c8dcfa4f652"
+}

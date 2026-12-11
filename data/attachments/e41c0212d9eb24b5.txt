@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (94 ms)
+
+--- Тело запроса ---
+{
+  "name": "Karen",
+  "lastName": "Keller",
+  "phone": "0513052004",
+  "email": "user_36eb83f839@example.com",
+  "address": "037 Amy Knoll Suite 460, West Janeberg, IL 01933",
+  "description": "Rule debate return piece standard."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: b25be9ca-e86e-437e-af7a-d0c51868b951"
+}

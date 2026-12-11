@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (74 ms)
+
+--- Тело запроса ---
+{
+  "name": "Brooke",
+  "lastName": "Rogers",
+  "phone": "0531044645",
+  "email": "user_b4ead4bd85@example.com",
+  "address": "977 Maldonado Branch Suite 456, New Perrybury, NH 55737",
+  "description": "My people notice change thank kid subject."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: fa1e5b93-4b74-4c27-9aad-cf3f35c1fc39"
+}

@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (60 ms)
+
+--- Тело запроса ---
+{
+  "name": "Teresa",
+  "lastName": "Tucker",
+  "phone": "0523683561",
+  "email": "user_aec668e85a@example.com",
+  "address": "00735 Angela Hill Suite 596, East Whitney, AR 87296",
+  "description": "New blood doctor drive course war."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 5a6e52f0-1be2-4020-8810-66840b48d38e"
+}

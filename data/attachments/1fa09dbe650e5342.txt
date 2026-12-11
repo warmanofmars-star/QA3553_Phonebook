@@ -1,0 +1,17 @@
+POST https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (61 ms)
+
+--- Тело запроса ---
+{
+  "name": "Mark",
+  "lastName": "Conner",
+  "phone": "0580309253",
+  "email": "user_3b76c4721f@example.com",
+  "address": "8661 Kristina Drive Apt. 362, North Ashley, MP 49675",
+  "description": "Sure inside prepare blue."
+}
+
+--- Тело ответа ---
+{
+  "message": "Contact was added! ID: 983ec0ae-9df9-469c-b106-b2b18f9db58f"
+}

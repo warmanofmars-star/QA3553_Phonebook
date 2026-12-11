@@ -1,0 +1,20 @@
+GET https://contactapp-telran-backend.herokuapp.com/v1/contacts
+Статус: 200 (102 ms)
+
+--- Тело запроса ---
+<пусто>
+
+--- Тело ответа ---
+{
+  "contacts": [
+    {
+      "id": "e6c83d1d-b751-4c90-9b63-ffe31e3a45a4",
+      "name": "Brittany",
+      "lastName": "Jones",
+      "email": "user_f278d991da@example.com",
+      "phone": "0519543307",
+      "address": "4018 Michael Meadow, North Stephanie, IA 05640",
+      "description": "Strong name among series produce be evening."
+    }
+  ]
+}
