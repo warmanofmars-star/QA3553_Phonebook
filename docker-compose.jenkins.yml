@@ -25,7 +25,7 @@ services:
     restart: unless-stopped          # сам поднимается после перезапуска Docker Desktop
     user: root                       # доступ к docker.sock хоста (см. комментарий в Dockerfile.jenkins)
     ports:
-      - "8080:8080"                  # веб-интерфейс; на этот порт смотрит туннель ngrok
+      - "8081:8080"                  # веб-интерфейс; на этот порт смотрит туннель ngrok
       - "50000:50000"                # порт для подключения агентов Jenkins
     volumes:
       - jenkins_home:/var/jenkins_home
