@@ -45,7 +45,7 @@ docker logs jenkins-master                              # the initial admin pass
   and `curl`, but no Python. With buildx compose builds through BuildKit, the same way as locally and in
   GitHub Actions (without it compose falls back to the deprecated classic builder).
 
-Open `http://localhost:8080`, enter the initial password, install plugins and create the admin user.
+Open `http://localhost:8081` (host port; inside the container Jenkins listens on 8080), enter the initial password, install plugins and create the admin user.
 The instance has 2 executors (`numExecutors`).
 
 ## Plugins
@@ -118,14 +118,15 @@ and applied by Jenkins on the first run — do not set them by hand in the job.
 
 ```bash
 ngrok config add-authtoken <token>    # once
-ngrok http 8080
+ngrok http 8081
 ```
 
 In the GitHub repository: Settings → Webhooks → Add webhook, **Payload URL** =
 `https://<ngrok address>/github-webhook/` (the trailing slash matters), event: push.
 
-A free ngrok address changes every time the tunnel restarts — update the webhook's Payload URL after each
-restart, otherwise pushes no longer trigger builds.
+Every ngrok account, the free one included, has a permanent dev domain on `ngrok-free.dev`, and
+`ngrok http <port>` uses it on every start. So the Payload URL is set once and stays valid after ngrok
+restarts.
 
 ## Parameters
 
@@ -142,7 +143,7 @@ after `parameters` change (and the very first build of a new job) runs with the 
 
 | Port | What |
 |---|---|
-| 8080 | Jenkins web UI; ngrok forwards to it |
+| 8081 | Jenkins web UI on the host (`8081:8080`: inside the container Jenkins still listens on 8080); ngrok forwards to it. Not 8080 because that host port is taken by the QA Bookings training stand from the course |
 | 50000 | inbound agents (not used: builds run on the controller) |
 | 4445 | Selenium Grid hub of a build (`GRID_HOST_PORT` in `Jenkinsfile`), so a build does not clash with a local stack on 4444 |
 
