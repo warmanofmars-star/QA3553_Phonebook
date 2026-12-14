@@ -124,8 +124,9 @@ ngrok http 8081
 In the GitHub repository: Settings → Webhooks → Add webhook, **Payload URL** =
 `https://<ngrok address>/github-webhook/` (the trailing slash matters), event: push.
 
-A free ngrok address changes every time the tunnel restarts — update the webhook's Payload URL after each
-restart, otherwise pushes no longer trigger builds.
+Every ngrok account, the free one included, has a permanent dev domain on `ngrok-free.dev`, and
+`ngrok http <port>` uses it on every start. So the Payload URL is set once and stays valid after ngrok
+restarts.
 
 ## Parameters
 
