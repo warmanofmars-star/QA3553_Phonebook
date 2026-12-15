@@ -78,12 +78,22 @@ from installation 'Allure'`. The report is generated in the job workspace (`allu
 
 ### Why Allure 2 is pinned
 
-After the plugin update in December 2026 the installer's default became Allure 3. Allure 3 runs on Node.js:
-the installer downloaded its own Node.js, and that Node did not start because `libatomic.so.1` is not in
-the image (`Dockerfile.jenkins` installs only `ca-certificates`, `curl` and the Docker packages).
-The check build of `IlCarro_Docker_Tests` failed at the allure step while its tests had passed.
-With the policy set to "Recommended Allure 2" the next build was green. It is the same library that
-Playwright's Node needed in the test image — see the `libatomic1` comment in [`Dockerfile`](../Dockerfile).
+Jenkins used to run Allure 3, and the switch to Allure 2 in December 2026 was a deliberate move, not a
+return to an earlier state. From the builds of `IlCarro_Docker_Tests`:
+
+| Build | When | Console | Result |
+|---|---|---|---|
+| #36 | before the plugin update | `Using cached Allure 3.16.0 with Node.js 24.14.1` | the allure step worked: Node 24 runs without `libatomic` |
+| #37 | after the plugin update | `Installing Allure 3.33.0 with private Node.js 26.14.0` | tests passed, the allure step failed: Node 26 needs `libatomic.so.1`, which is not in the image |
+| #38 | policy set to "Recommended Allure 2" | `Installing Allure CLI 2.46.2 from https://repo1.maven.org/...` | green |
+
+Allure 3 runs on a private Node.js that the installer downloads itself; the new installer brings Node.js 26,
+and it does not start without `libatomic1` (`Dockerfile.jenkins` installs only `ca-certificates`, `curl`
+and the Docker packages). It is the same library that Playwright's Node 26 needed in the test image — see
+the `libatomic1` comment in [`Dockerfile`](../Dockerfile). Allure 2 is a Java application and needs no Node.
+
+A side effect of the decision: Jenkins (2.46.2) and GitHub Actions (2.46.1, see below) are now on the same
+major version and differ only in the patch, so the reports of the two CI systems no longer look different.
 
 The installation is part of the Jenkins configuration in `jenkins_home`, not of the repository: after
 restoring from a backup or setting Jenkins up from scratch, check the version policy.
@@ -91,19 +101,21 @@ restoring from a backup or setting Jenkins up from scratch, check the version po
 GitHub Actions: the `allure-report` job of [`.github/workflows/tests.yml`](../.github/workflows/tests.yml)
 installs `allure-commandline@2.46.1` with `npm install -g` (step "Генерируем отчёт"). Dependabot does not
 see this version — it is updated by hand (see `commands.md`, the Dependabot section). The exact Allure 2
-version in Jenkins is whatever the plugin recommends, so it may differ from 2.46.1.
+version in Jenkins is whatever the plugin recommends (2.46.2 in build #38) and may move on with the next
+plugin update.
 
 ### Moving to Allure 3 deliberately
 
 Not on its own and not as a side effect of a plugin update:
 
-1. Add `libatomic1` to the `apt-get install` line of `Dockerfile.jenkins` and rebuild the image the way
+1. New builds of the installer bring Node.js 26, which needs `libatomic1`. Add it to the `apt-get install`
+   line of `Dockerfile.jenkins` and rebuild the image the way
    described in [Updating Jenkins](#updating-jenkins) (pull request, check of the build log).
 2. In Manage Jenkins → Tools → Allure switch the version policy to the recommended Allure 3.
 3. Run a check build of both jobs: the allure step must pass and the report must open; look at the trend
    history as well.
-4. Update this section. GitHub Actions stays on Allure 2 until its own step is changed, and the reports of the
-   two CI systems will look different.
+4. Update this section. GitHub Actions stays on Allure 2 until its own step is changed, so the reports of the
+   two CI systems will look different again.
 
 ## Credentials
 
@@ -243,8 +255,8 @@ Manage Jenkins → Plugins → Updates, select the updates, install them with a 
 `jenkins_home` volume, not in the image: rebuilding the image neither updates nor rolls them back, and this
 step leaves nothing in git.
 
-A plugin update can change defaults of the tools it manages: that is how the Allure plugin switched to
-Allure 3 (see [Why Allure 2 is pinned](#why-allure-2-is-pinned)).
+A plugin update can change defaults of the tools it manages: that is how the Allure plugin moved from
+Allure 3.16.0 on Node.js 24 to Allure 3.33.0 on Node.js 26 (see [Why Allure 2 is pinned](#why-allure-2-is-pinned)).
 
 ### 5. Check build of both jobs
 
