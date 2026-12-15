@@ -67,18 +67,55 @@ besides the ones above it includes, for example, `github-branch-source`, `pipeli
 ## Allure Commandline
 
 The Allure plugin generates the report with Allure Commandline configured as a Jenkins tool
-(Manage Jenkins → Tools → Allure Commandline installations). The running instance has one installation:
+(Manage Jenkins → Tools → Allure). The running instance has one installation:
 
 - name: `Allure`;
-- installed automatically by the plugin's managed installer, version policy `recommended-3`
-  (plugin version 3.0.0).
+- Install automatically, version policy **Recommended Allure 2** — pinned on purpose, see below.
 
 `Jenkinsfile` does not name an installation (`allure([...])` has no `commandline` argument), so a single
-installation is enough.
+installation is enough. The console of a build shows which version was used: `Using Allure CLI <version>
+from installation 'Allure'`. The report is generated in the job workspace (`allure-report`).
 
-The console of a build shows `Using Allure CLI 3.16.0 from installation 'Allure'`: Jenkins uses Allure 3,
-while GitHub Actions uses Allure 2.46.1, so the reports of the two CI systems look different.
-The report is generated in the job workspace (`allure-report`).
+### Why Allure 2 is pinned
+
+Jenkins used to run Allure 3, and the switch to Allure 2 in December 2026 was a deliberate move, not a
+return to an earlier state. From the builds of `IlCarro_Docker_Tests`:
+
+| Build | When | Console | Result |
+|---|---|---|---|
+| #36 | before the plugin update | `Using cached Allure 3.16.0 with Node.js 24.14.1` | the allure step worked: Node 24 runs without `libatomic` |
+| #37 | after the plugin update | `Installing Allure 3.33.0 with private Node.js 26.14.0` | tests passed, the allure step failed: Node 26 needs `libatomic.so.1`, which is not in the image |
+| #38 | policy set to "Recommended Allure 2" | `Installing Allure CLI 2.46.2 from https://repo1.maven.org/...` | green |
+
+Allure 3 runs on a private Node.js that the installer downloads itself; the new installer brings Node.js 26,
+and it does not start without `libatomic1` (`Dockerfile.jenkins` installs only `ca-certificates`, `curl`
+and the Docker packages). It is the same library that Playwright's Node 26 needed in the test image — see
+the `libatomic1` comment in [`Dockerfile`](../Dockerfile). Allure 2 is a Java application and needs no Node.
+
+A side effect of the decision: Jenkins (2.46.2) and GitHub Actions (2.46.1, see below) are now on the same
+major version and differ only in the patch, so the reports of the two CI systems no longer look different.
+
+The installation is part of the Jenkins configuration in `jenkins_home`, not of the repository: after
+restoring from a backup or setting Jenkins up from scratch, check the version policy.
+
+GitHub Actions: the `allure-report` job of [`.github/workflows/tests.yml`](../.github/workflows/tests.yml)
+installs `allure-commandline@2.46.1` with `npm install -g` (step "Генерируем отчёт"). Dependabot does not
+see this version — it is updated by hand (see `commands.md`, the Dependabot section). The exact Allure 2
+version in Jenkins is whatever the plugin recommends (2.46.2 in build #38) and may move on with the next
+plugin update.
+
+### Moving to Allure 3 deliberately
+
+Not on its own and not as a side effect of a plugin update:
+
+1. New builds of the installer bring Node.js 26, which needs `libatomic1`. Add it to the `apt-get install`
+   line of `Dockerfile.jenkins` and rebuild the image the way
+   described in [Updating Jenkins](#updating-jenkins) (pull request, check of the build log).
+2. In Manage Jenkins → Tools → Allure switch the version policy to the recommended Allure 3.
+3. Run a check build of both jobs: the allure step must pass and the report must open; look at the trend
+   history as well.
+4. Update this section. GitHub Actions stays on Allure 2 until its own step is changed, so the reports of the
+   two CI systems will look different again.
 
 ## Credentials
 
@@ -163,14 +200,85 @@ on the classic overlay2 store it does, so the filtered prune stays as a safeguar
 
 ## Updating Jenkins
 
-Change the tag in the `FROM` line of `Dockerfile.jenkins` and rebuild:
+The order: backup → check the archive → core through `FROM` and a pull request → plugins from the UI →
+check build of both jobs. Commands are for Windows PowerShell (Docker Desktop); the backup folder is
+`C:\backup\jenkins`.
 
-```bash
+- **Do not update the core with the button in the UI.** It updates Jenkins inside the container only,
+  and the next rebuild brings back the version from `Dockerfile.jenkins`.
+- **Only forward.** Rolling back with an already upgraded `jenkins_home` may break the configuration.
+- **The check build is mandatory.** Jenkins being up says nothing about the jobs: after the December 2026
+  update the core and the plugins were fine, and a build still failed at the allure step.
+- Dependabot ignores `jenkins/jenkins` on purpose: CI never builds this image, so a green pull request
+  would prove nothing. Update and check it locally.
+
+### 1. Backup of `jenkins_home`
+
+Stop Jenkins so the files do not change while they are packed:
+
+```powershell
+docker stop jenkins-master
+docker run --rm -v jenkins_home:/var/jenkins_home -v C:\backup\jenkins:/backup alpine tar czf /backup/jenkins_home-<date>.tgz -C /var/jenkins_home .
+docker start jenkins-master
+```
+
+`tar` prints nothing while it works. For reference: the archive was about 3.5 GB and took about 3 minutes.
+The backup covers jobs, builds, credentials and plugins — everything lives in the volume.
+
+### 2. Check the archive
+
+```powershell
+docker run --rm -v C:\backup\jenkins:/backup alpine sh -c "gzip -t /backup/jenkins_home-<date>.tgz && echo ARCHIVE_OK"
+```
+
+No `ARCHIVE_OK` — do not go on with the update.
+
+### 3. Core: the `FROM` tag and a pull request
+
+In a branch, change the tag in the `FROM` line of `Dockerfile.jenkins` (for example
+`jenkins/jenkins:2.580.2-lts-jdk21` → `jenkins/jenkins:2.580.3-lts-jdk21`). Check `git diff` **before** the
+build: only that line should change. Then rebuild:
+
+```powershell
 docker compose -f docker-compose.jenkins.yml up -d --build
 ```
 
-- Do not use the "update automatically" button in the UI: it updates Jenkins inside the container only,
-  and the next rebuild brings back the version from `Dockerfile.jenkins`.
-- Only forward: rolling back with an already upgraded `jenkins_home` may break the configuration.
-- Dependabot ignores `jenkins/jenkins` on purpose: CI never builds this image, so a green pull request
-  would prove nothing. Update and check it locally.
+The compose project name `phonebook-jenkins-server` comes from the file itself; `-p phonebook-jenkins-server`
+gives the same result. In the build log check that the base image is the new one and that the `apt-get`
+layer is **not** `CACHED`: with a new base the Docker CLI layer must be built again.
+Merge the change through a pull request (the 2.580.3 update was PR #45); the webhook build on the merge
+must pass.
+
+### 4. Plugins from the UI
+
+Manage Jenkins → Plugins → Updates, select the updates, install them with a restart. Plugins live in the
+`jenkins_home` volume, not in the image: rebuilding the image neither updates nor rolls them back, and this
+step leaves nothing in git.
+
+A plugin update can change defaults of the tools it manages: that is how the Allure plugin moved from
+Allure 3.16.0 on Node.js 24 to Allure 3.33.0 on Node.js 26 (see [Why Allure 2 is pinned](#why-allure-2-is-pinned)).
+
+### 5. Check build of both jobs
+
+Run `Phonebook_Docker_Tests` and `IlCarro_Docker_Tests` — both live on this Jenkins. Look at the whole build,
+not only the tests: the allure step and the Telegram notification run in `post` and fail separately.
+A red build after the update is fixed first (in the UI or with a pull request), then checked with the next build.
+
+### Restoring from a backup
+
+> **Not tested in practice yet.** The steps below follow from how the backup is made; nobody has restored
+> this Jenkins from an archive so far.
+
+```powershell
+docker stop jenkins-master
+docker run --rm -v jenkins_home:/var/jenkins_home alpine sh -c "find /var/jenkins_home -mindepth 1 -delete"
+docker run --rm -v jenkins_home:/var/jenkins_home -v C:\backup\jenkins:/backup alpine tar xzf /backup/jenkins_home-<date>.tgz -C /var/jenkins_home
+docker start jenkins-master
+```
+
+- The second command deletes everything in the volume. Run `gzip -t` on the archive (step 2) **before** it.
+- The archive holds the data of the core and the plugins it was made with. To undo a failed update,
+  go back to the old `FROM` tag as well (revert the pull request and rebuild), then restore; `up -d --build`
+  starts the container, so stop it again before the restore commands. With the new tag Jenkins would simply
+  migrate the old data once more.
+- After the start check the version policy of Allure in Tools and run the check build of both jobs.
