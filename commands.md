@@ -30,6 +30,7 @@
 
 ## 🤖 Jenkins в Docker
 *(Как поднять этот Jenkins с нуля — плагины, credentials, джоба, вебхук: [docs/jenkins.md](docs/jenkins.md))*
+*(Обновление Jenkins — бэкап, ядро, плагины, проверочная сборка, восстановление: [docs/jenkins.md → Updating Jenkins](docs/jenkins.md#updating-jenkins))*
 
 **Запуск (первый раз или после изменения Dockerfile.jenkins):**
 `docker compose -f docker-compose.jenkins.yml up -d --build`
