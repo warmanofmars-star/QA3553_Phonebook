@@ -92,14 +92,17 @@ and it does not start without `libatomic1` (`Dockerfile.jenkins` installs only `
 and the Docker packages). It is the same library that Playwright's Node 26 needed in the test image — see
 the `libatomic1` comment in [`Dockerfile`](../Dockerfile). Allure 2 is a Java application and needs no Node.
 
-A side effect of the decision: Jenkins (2.46.2) and GitHub Actions (2.46.1, see below) are now on the same
-major version and differ only in the patch, so the reports of the two CI systems no longer look different.
+A side effect of the decision: Jenkins and GitHub Actions are now both on Allure 2 and may differ only in the
+patch, so the reports of the two CI systems no longer look different. Where each version is set: Jenkins —
+Manage Jenkins → Tools → Allure, the version policy (stored in `jenkins_home`); GitHub Actions — the install
+step in [`.github/workflows/tests.yml`](../.github/workflows/tests.yml) (see below).
 
 The installation is part of the Jenkins configuration in `jenkins_home`, not of the repository: after
 restoring from a backup or setting Jenkins up from scratch, check the version policy.
 
 GitHub Actions: the `allure-report` job of [`.github/workflows/tests.yml`](../.github/workflows/tests.yml)
-installs `allure-commandline@2.46.1` with `npm install -g` (step "Генерируем отчёт"). Dependabot does not
+installs `allure-commandline` with `npm install -g` (step "Генерируем отчёт"); the version is pinned in
+that step. Dependabot does not
 see this version — it is updated by hand (see `commands.md`, the Dependabot section). The exact Allure 2
 version in Jenkins is whatever the plugin recommends (2.46.2 in build #38) and may move on with the next
 plugin update.
@@ -236,7 +239,7 @@ No `ARCHIVE_OK` — do not go on with the update.
 ### 3. Core: the `FROM` tag and a pull request
 
 In a branch, change the tag in the `FROM` line of `Dockerfile.jenkins` (for example
-`jenkins/jenkins:2.580.2-lts-jdk21` → `jenkins/jenkins:2.580.3-lts-jdk21`). Check `git diff` **before** the
+`jenkins/jenkins:<old>-lts-jdk21` → `jenkins/jenkins:<new>-lts-jdk21`). Check `git diff` **before** the
 build: only that line should change. Then rebuild:
 
 ```powershell
