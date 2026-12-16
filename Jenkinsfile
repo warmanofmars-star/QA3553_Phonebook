@@ -6,7 +6,7 @@ pipeline {
     // ==========================================
     options {
         timeout(time: 30, unit: 'MINUTES')               // зависший Grid не повесит сборку навсегда
-        buildDiscarder(logRotator(numToKeepStr: '20'))   // старые сборки и их отчёты не копятся на диске
+        buildDiscarder(logRotator(numToKeepStr: '20', artifactNumToKeepStr: '10'))   // история не копится на диске; Allure-отчёт — только у самых свежих сборок, у старых удаляется
         disableConcurrentBuilds()                        // две сборки в одном workspace мешали бы друг другу
     }
 

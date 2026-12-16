@@ -151,8 +151,8 @@ New Item → **Pipeline**, name `Phonebook_Docker_Tests`. Settings of the runnin
 | Lightweight checkout | on |
 | Build trigger | GitHub hook trigger for GITScm polling |
 
-Parameters, build retention (20 builds) and "no concurrent builds" are declared in `Jenkinsfile`
-and applied by Jenkins on the first run — do not set them by hand in the job.
+Parameters, build retention (see [Build retention](#build-retention)) and "no concurrent builds" are
+declared in `Jenkinsfile` and applied by Jenkins on the first run — do not set them by hand in the job.
 
 ## GitHub webhook through ngrok
 
@@ -200,6 +200,21 @@ after `parameters` change (and the very first build of a new job) runs with the 
 Compose sets the `com.docker.compose.project` label when it builds through buildx, which is why the image
 has buildx. On a Docker daemon with the containerd image store a rebuild may leave no dangling images at all;
 on the classic overlay2 store it does, so the filtered prune stays as a safeguard.
+
+## Build retention
+
+Build history in `jobs/` of `jenkins_home` grows with every build. The `buildDiscarder(logRotator(...))` line
+in the `options` block of [`Jenkinsfile`](../Jenkinsfile) limits it; the numbers are changed there and only there.
+
+- **Kept:** the last `numToKeepStr` builds with their logs and results; the artifacts — the Allure report
+  among them — only for the last `artifactNumToKeepStr` of them.
+- **Deleted:** older builds as a whole, and the artifacts of kept builds outside the artifact limit
+  (the build itself and its log stay, the Allure report link no longer opens).
+- **When:** Jenkins applies a new setting at the end of the first build after the change: that build
+  deletes everything over the limit at once. Later builds delete one old build each.
+- **Irreversible:** deleted builds come back only by restoring a backup of `jenkins_home`
+  (see [Restoring from a backup](#restoring-from-a-backup)), which also rolls back everything else in the volume.
+- The setting is per job: `IlCarro_Docker_Tests` on the same Jenkins has its own `Jenkinsfile` and is not affected.
 
 ## Updating Jenkins
 
