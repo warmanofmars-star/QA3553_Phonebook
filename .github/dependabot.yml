@@ -53,9 +53,9 @@ updates:
     cooldown:
       default-days: 14
 
-  # Actions в .github/workflows: первой стороны (actions/*) — на тегах (@v7); сторонний
-  # peaceiris/actions-gh-pages — на SHA с комментарием версии (# v4.1.0): бот обновляет SHA
-  # вместе с комментарием
+  # Actions в .github/workflows: первой стороны (actions/*) — на тегах (@v7); сторонние, если
+  # появятся, — на SHA с комментарием версии (# vX.Y.Z): бот обновляет SHA вместе с комментарием.
+  # Сейчас сторонних action'ов нет
   - package-ecosystem: "github-actions"
     directory: "/"
     patterns: ["*"]

@@ -241,11 +241,16 @@ and on every pull request:
 - the remaining UI tests (`-m "not api and not playwright"`) in Chrome, Firefox and Edge in parallel (matrix),
   each in Docker Compose with Selenium Grid;
 - one Allure report for all jobs with trend history, published to GitHub Pages from `main`
-  (for pull requests it is available as a build artifact); API and Playwright tests are labelled `[API]`,
+  as a Pages artifact (`actions/upload-pages-artifact`, then a separate `deploy` job with
+  `actions/deploy-pages`; no `gh-pages` branch); the trend history is downloaded from the published
+  site; if the history cannot be downloaded (for example, on the first deployment), the trend starts
+  anew with a warning; for pull requests the report is available
+  as a build artifact; API and Playwright tests are labelled `[API]`,
   UI tests by browser (`[CHROME]`, `[FIREFOX]`, `[EDGE]`); before the report is generated, the raw results
   are checked for unmasked passwords and tokens (`ci/scan_report_secrets.py`), and a report with findings
   is not published;
-- a Telegram notification with the result of each part and test counts.
+- a Telegram notification with the result of each part and test counts, sent after the deployment,
+  so its link opens the updated report (for pull requests and failed deployments it links to the run).
 
 The two expressions complement each other, so every test runs in exactly one job: <!-- generated:pipeline -->147 tests once plus 42 UI tests × 3 browsers = 273 test runs per pipeline (without the split: 189 × 3 = 567)<!-- /generated:pipeline -->.
 This is checked, not assumed: `ci/coverage_matrix.py` fails if a test is selected by both jobs, by neither,

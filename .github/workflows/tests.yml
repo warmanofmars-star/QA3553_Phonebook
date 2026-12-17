@@ -16,12 +16,16 @@ on:
         type: string
         default: ''
 
-# Минимальные права по умолчанию. Право на запись выдаётся только job отчёта
+# Минимальные права по умолчанию; права на Pages получает только job deploy
 permissions:
   contents: read
 
-# Новый пуш в ту же ветку PR отменяет устаревший прогон. Прогоны main не прерываем,
-# чтобы опубликованный отчёт всегда соответствовал последнему завершённому прогону
+# Один запуск на группу (ветку). Отменяется предыдущий запуск только у PR: результат
+# устаревшего коммита PR никому не нужен. Запуски на main не отменяются, а ждут в очереди:
+# иначе второй быстрый пуш оборвал бы первый посреди выкладки отчёта на Pages. Ограничение
+# GitHub: ждать в группе может только один запуск — при трёх пушах подряд средний, ещё
+# не начавшийся, заменяется последним (уже идущий запуск доходит до конца).
+# Отменённый запуск PR не собирает отчёт (job отчёта стоит на !cancelled(), а не на always())
 concurrency:
   group: tests-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -290,16 +294,21 @@ jobs:
           retention-days: 3
 
   # ==========================================
-  # JOB 3: ОБЩИЙ ОТЧЁТ, ПУБЛИКАЦИЯ И УВЕДОМЛЕНИЕ
+  # JOB 3: ОБЩИЙ ОТЧЁТ ALLURE С ИСТОРИЕЙ
   # ==========================================
   allure-report:
     name: Allure report
     needs: [api-tests, test-execution]
-    if: always()              # отчёт нужен именно тогда, когда тесты упали
+    # Отчёт нужен именно тогда, когда тесты упали. !cancelled() вместо always(): запуск,
+    # отменённый более новым (concurrency), не должен собирать и публиковать отчёт
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-22.04
     timeout-minutes: 15
+    # Права на запись не нужны: отчёт уходит на Pages артефактом, выкладывает его job deploy
     permissions:
-      contents: write         # публикация отчёта в ветку gh-pages
+      contents: read
+    outputs:
+      stats: ${{ steps.stats.outputs.stats }}
 
     steps:
       - name: Скачиваем код проекта (нужен скрипт склейки)
@@ -310,29 +319,41 @@ jobs:
         with:
           pattern: allure-results-*   # каждый артефакт — в свою папку allure-results-<api|браузер>
 
-      - name: Забираем прошлый отчёт (история для графика трендов)
-        uses: actions/checkout@v7
-        continue-on-error: true       # при самом первом запуске ветки gh-pages ещё нет
-        with:
-          ref: gh-pages
-          path: previous-report
+      - name: Склеиваем результаты API и браузеров
+        run: python3 ci/merge_allure_results.py allure-results-*
 
-      - name: Склеиваем результаты API и браузеров и добавляем историю
+      # История (график Trend) живёт в папке history опубликованного отчёта. Allure строит
+      # тренды, если положить её в результаты перед генерацией. Источник — сам сайт на Pages:
+      # он хранится, пока его не перезапишут, в отличие от кэша и артефактов с их сроками жизни.
+      # Запуски по PR тоже берут историю main — их отчёт показывает, как PR выглядит на её фоне.
+      # Нет истории (первая публикация, сайт недоступен) — предупреждение, тренд с нуля, шаг зелёный
+      - name: Забираем историю с опубликованного отчёта
+        env:
+          PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
         run: |
-          python3 ci/merge_allure_results.py allure-results-*
-          # Allure строит тренды из папки history прошлого отчёта, положенной в результаты
           # Массив вместо ls | head: имена папок не разбираются как текст (shellcheck SC2012)
           dirs=(allure-results-*)
-          if [ -d previous-report/history ]; then
-            cp -r previous-report/history "${dirs[0]}/"
-            echo "История прошлых прогонов добавлена"
+          mkdir -p "${dirs[0]}/history"
+          found=0
+          for name in history.json history-trend.json duration-trend.json categories-trend.json retry-trend.json; do
+            if curl -fsSL --retry 3 "$PAGES_URL/history/$name" -o "${dirs[0]}/history/$name"; then
+              found=$((found + 1))
+            else
+              rm -f "${dirs[0]}/history/$name"
+            fi
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "::warning::История с $PAGES_URL не получена — график трендов начнётся заново (нормально для первой публикации)"
+          else
+            echo "Файлов истории получено: $found"
           fi
 
       # Отчёт с утечкой не должен ни публиковаться, ни сохраняться артефактом: красный шаг
-      # останавливает генерацию, публикацию и артефакт (Telegram — if: always(), уходит всё равно).
-      # gitleaks пароли в полях JSON и тела вложений не видит, а в отчётах 2026-09…10 были
-      # незамаскированные пароли и JWT (9l). Проверяем ПОСЛЕ склейки: в каталоги уже скопирована
-      # history прошлого отчёта, а она публикуется вместе с новым — значит, тоже проверяется
+      # останавливает генерацию, артефакт и подготовку к Pages, deploy не запускается (ему нужен
+      # успешный allure-report), Telegram сообщит о провале. gitleaks пароли в полях JSON и тела
+      # вложений не видит, а в отчётах 2026-09…10 были незамаскированные пароли и JWT (9l).
+      # Проверяем ПОСЛЕ загрузки истории: она скачана с сайта и публикуется вместе с новым
+      # отчётом — значит, тоже проверяется
       - name: Проверяем результаты на секреты
         run: python3 ci/scan_report_secrets.py allure-results-*
 
@@ -341,17 +362,14 @@ jobs:
           npm install -g allure-commandline@2.46.1
           allure generate allure-results-* -o allure-report --clean
 
-      # Сторонний action на SHA коммита, а не на теге: он получает GITHUB_TOKEN с правом
-      # contents: write, а тег владелец может перевесить на другой код — SHA перевесить нельзя.
-      # Комментарий с версией — для людей; Dependabot обновляет SHA вместе с ним
-      - name: Публикуем отчёт на GitHub Pages
-        # Только для main: прогоны PR не должны подменять "официальный" отчёт
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: gh-pages
-          publish_dir: allure-report
+      # Цифры для Telegram — из сгенерированного отчёта (xfail Allure считает как skipped).
+      # Уведомление идёт отдельным job'ом после deploy, поэтому цифры передаются через outputs
+      - name: Считаем итог для уведомления
+        id: stats
+        if: ${{ !cancelled() }}
+        run: |
+          STATS=$(python3 -c "import json; s = json.load(open('allure-report/widgets/summary.json'))['statistic']; print(f\"Прошли: {s['passed']}, упали: {s['failed'] + s['broken']}, известные баги/пропуски: {s['skipped']}\")" 2>/dev/null || echo "Отчёт не сформирован")
+          echo "stats=$STATS" >> "$GITHUB_OUTPUT"
 
       - name: Сохраняем отчёт как артефакт
         # Для PR это единственный способ посмотреть отчёт: скачать и открыть index.html
@@ -361,22 +379,80 @@ jobs:
           path: allure-report
           retention-days: 7
 
+      - name: Готовим отчёт к публикации на Pages
+        # Публикуется только main (push или ручной запуск): PR не перезаписывает официальный отчёт
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: allure-report
+
+  # ==========================================
+  # JOB 4: ПУБЛИКАЦИЯ НА GITHUB PAGES (только main)
+  # ==========================================
+  # Источник Pages — «GitHub Actions» (Settings → Pages), а не ветка: ветки gh-pages больше нет
+  # в процессе, история кода и отчётов не смешиваются
+  deploy:
+    name: Deploy report
+    needs: allure-report
+    # Явная проверка результата allure-report: тесты могли упасть, а отчёт собран — его
+    # и публикуем. Сбой выкладки делает запуск красным
+    if: ${{ !cancelled() && needs.allure-report.result == 'success' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    permissions:
+      pages: write            # выкладка на Pages
+      id-token: write         # deploy-pages подтверждает, что артефакт собран этим запуском
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Публикуем отчёт
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  # ==========================================
+  # JOB 5: УВЕДОМЛЕНИЕ В TELEGRAM
+  # ==========================================
+  # Отдельный job после deploy: ссылка на сайт отправляется только тогда, когда отчёт
+  # на нём уже обновлён (page_url из deploy). Для PR и при неудачной выкладке — ссылка на запуск
+  notify:
+    name: Notify (Telegram)
+    needs: [api-tests, test-execution, allure-report, deploy]
+    # !cancelled(), а не always(): отменённый более новым запуск (concurrency, PR) молчит.
+    # Упавшие тесты, отчёт или выкладка запуск не отменяют — о них уведомление уходит
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+
+    steps:
+      - name: Скачиваем код проекта (нужен скрипт отправки)
+        uses: actions/checkout@v7
+
       - name: Уведомление в Telegram
-        if: always()
         env:
           # Имена переменных — те, что читает ci/notify_telegram.sh (общий с Jenkins)
           TG_BOT_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TELEGRAM_TO }}
           API_RESULT: ${{ needs.api-tests.result }}
           UI_RESULT: ${{ needs.test-execution.result }}
+          REPORT_RESULT: ${{ needs.allure-report.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+          STATS: ${{ needs.allure-report.outputs.stats || 'Отчёт не сформирован' }}
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           IS_MAIN: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
         run: |
-          # Цифры берём из сгенерированного отчёта (xfail Allure считает как skipped)
-          STATS=$(python3 -c "import json; s = json.load(open('allure-report/widgets/summary.json'))['statistic']; print(f\"Прошли: {s['passed']}, упали: {s['failed'] + s['broken']}, известные баги/пропуски: {s['skipped']}\")" 2>/dev/null || echo "Отчёт не сформирован")
           if [ "$API_RESULT" = "success" ] && [ "$UI_RESULT" = "success" ]; then ICON="✅"; else ICON="🔴"; fi
-          if [ "$IS_MAIN" = "true" ]; then REPORT="$PAGES_URL"; else REPORT="$RUN_URL (артефакт allure-report)"; fi
+          if [ "$DEPLOY_RESULT" = "success" ] && [ -n "$PAGE_URL" ]; then
+            REPORT="$PAGE_URL"
+          elif [ "$IS_MAIN" = "true" ]; then
+            ICON="🔴"
+            REPORT="$RUN_URL (отчёт: $REPORT_RESULT, выкладка на Pages: $DEPLOY_RESULT)"
+          else
+            REPORT="$RUN_URL (артефакт allure-report)"
+          fi
 
           TEXT="$ICON Phonebook — GitHub Actions
           Событие: $GITHUB_EVENT_NAME, ветка: $GITHUB_REF_NAME
@@ -385,7 +461,7 @@ jobs:
           $STATS
           Отчёт: $REPORT"
 
-          # Отправка — общим скриптом (checkout основного репозитория выше — в корень).
-          # Без секретов он пишет «пропущено», отказ Telegram — аннотацией ::warning
-          # (раньше curl без проверки ответа молча проглатывал 401/400). Сборку не роняет
+          # Отправка — общим скриптом. Без секретов он пишет «пропущено», отказ Telegram —
+          # аннотацией ::warning (раньше curl без проверки ответа молча проглатывал 401/400).
+          # Сборку не роняет
           TG_TEXT="$TEXT" sh ci/notify_telegram.sh
