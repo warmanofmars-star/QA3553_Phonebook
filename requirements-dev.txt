@@ -19,7 +19,7 @@ charset-normalizer==3.5.3
     # via
     #   -c requirements.txt
     #   requests
-check-jsonschema==0.39.0
+check-jsonschema==0.40.0
     # via -r requirements-dev.in
 click==8.5.1
     # via check-jsonschema
@@ -55,7 +55,7 @@ pre-commit==4.7.0
     # via -r requirements-dev.in
 python-discovery==1.9.7
     # via virtualenv
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements-dev.in
     #   pre-commit
@@ -77,7 +77,7 @@ rpds-py==2026.9.1
     #   referencing
 ruamel-yaml==0.19.1
     # via check-jsonschema
-ruff==0.17.5
+ruff==0.17.6
     # via -r requirements-dev.in
 urllib3==2.8.0
     # via
