@@ -97,7 +97,7 @@ COMPOSE_PROFILES=chrome BROWSER=chrome docker compose up --build --exit-code-fro
   висячие образы всех проектов. Метку ставит compose при сборке через buildx — без buildx её нет
   (поэтому buildx есть в `Dockerfile.jenkins`).
 - **Уведомления в Telegram — только через `ci/notify_telegram.sh`** (GitHub Actions и Jenkins;
-  вход — `TG_BOT_TOKEN`, `TG_CHAT_ID`, `TG_TEXT`). Почему: `curl ... > /dev/null || true` считает
+  вход — `TG_BOT_TOKEN`, `TG_CHAT_ID`, `TG_TEXT`, необязательный `TG_REASON`). Почему: `curl ... > /dev/null || true` считает
   HTTP 401/400 успехом, и протухший токен проходил молча. Скрипт — строго POSIX sh (в Jenkins — dash,
   без python и jq), выход всегда 0, отказ доставки печатается с кодом и причиной, токен не выводится.
 - **Сырые результаты Allure перед публикацией проверяет `ci/scan_report_secrets.py`** (R1–R3; шаг job
