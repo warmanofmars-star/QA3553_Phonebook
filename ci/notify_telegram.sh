@@ -5,6 +5,9 @@
 #   TG_BOT_TOKEN  токен бота
 #   TG_CHAT_ID    id чата
 #   TG_TEXT       текст сообщения
+#   TG_REASON     необязательно: причина неуспеха. Непустая добавляется к тексту
+#                 строкой «Причина: …»; не задана или пустая — текст уходит как есть
+#                 (так вызывает GitHub Actions: его вызов этой переменной не знает)
 #
 # Почему отдельный скрипт, а не curl в каждом пайплайне: раньше отправка была
 # `curl -sS ... > /dev/null || true`. Без проверки ответа curl считает HTTP 401/400
@@ -40,13 +43,19 @@ errlog=$(mktemp) || { rm -f "$body"; warn "уведомление не отпр�
 trap 'rm -f "$body" "$errlog"' EXIT
 trap 'exit 0' HUP INT TERM
 
+text="${TG_TEXT:-}"
+if [ -n "${TG_REASON:-}" ]; then
+    text="${text}
+Причина: ${TG_REASON}"
+fi
+
 # --max-time: недоступный api.telegram.org не должен вешать пост-шаг сборки.
 # --data-urlencode: переводы строк, эмодзи и спецсимволы текста не ломают запрос.
 # Без --fail: тело ответа нужно и при ошибке — в нём причина (description).
 http_code=$(curl -sS --max-time 20 -o "$body" -w '%{http_code}' -X POST \
     "https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage" \
     --data-urlencode "chat_id=${TG_CHAT_ID}" \
-    --data-urlencode "text=${TG_TEXT:-}" 2>"$errlog")
+    --data-urlencode "text=${text}" 2>"$errlog")
 curl_rc=$?
 
 # Успех — только HTTP 200 и "ok":true в ответе: одного кода выхода curl мало
