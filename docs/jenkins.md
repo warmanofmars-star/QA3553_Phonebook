@@ -17,7 +17,7 @@ The main CI is GitHub Actions; Jenkins shows the same suite in a second CI syste
 The machine is shared: the same Jenkins also has the job `IlCarro_Docker_Tests` of another project.
 That is why the compose commands of the pipeline (`up`, `down -v --remove-orphans`) are limited to this
 project's compose project `phonebook-jenkins`, and so is the image cleanup — see
-[Build result and cleanup](#build-result-and-cleanup).
+[Cleanup](#cleanup).
 
 ## Requirements
 
@@ -140,19 +140,61 @@ any old `.env` from the workspace.
 
 ## The job
 
-New Item → **Pipeline**, name `Phonebook_Docker_Tests`. Settings of the running job:
+New Item → **Pipeline**, name `Phonebook_Docker_Tests`. Settings of the job:
 
 | Setting | Value |
 |---|---|
 | Definition | Pipeline script from SCM |
 | SCM | Git, `https://github.com/warmanofmars-star/QA3553_Phonebook` (public, no credentials) |
 | Branch | `*/main` |
+| Refspec (Repository → Advanced) | `+refs/heads/main:refs/remotes/origin/main` |
+| Additional Behaviours → Advanced clone behaviours | Shallow clone on, depth `1`; Fetch tags off; Honor refspec on initial clone on |
+| Additional Behaviours → Prune stale remote-tracking branches | added |
 | Script Path | `Jenkinsfile` |
 | Lightweight checkout | on |
 | Build trigger | GitHub hook trigger for GITScm polling |
 
 Parameters, build retention (see [Build retention](#build-retention)) and "no concurrent builds" are
 declared in `Jenkinsfile` and applied by Jenkins on the first run — do not set them by hand in the job.
+
+### Checkout settings
+
+The Refspec row and the two Additional Behaviours rows are the target settings: they are not in the repository
+and are set by hand in the job configuration (Configure → Pipeline → SCM) after the change that documents them
+is merged. Until then the job uses the Git plugin defaults.
+
+Why: the workspace `.git` of the job measured 1.7 GB, while a build needs only the last commit of `main`.
+With the defaults the plugin fetches every branch and tag with the full history, and keeps remote-tracking
+branches that were deleted on GitHub (and their objects) in the workspace forever.
+
+| Setting | What it changes |
+|---|---|
+| Refspec `+refs/heads/main:refs/remotes/origin/main` | only `main` is fetched, not every branch (pull request and Dependabot branches included) |
+| Honor refspec on initial clone | the first clone uses the same refspec; without it the initial clone still fetches every branch |
+| Shallow clone, depth 1 | only the last commit, not the whole history: the pipeline never reads the history |
+| Fetch tags off | tags are not fetched: the pipeline does not use them |
+| Prune stale remote-tracking branches | remote-tracking branches deleted on GitHub are removed from the workspace on the next fetch |
+
+Lightweight checkout is a separate thing: it fetches only `Jenkinsfile` to read the pipeline. The settings
+above apply to the full checkout of the workspace that the build runs in.
+
+### One-time cleanup of the workspace
+
+The new settings limit what is fetched from now on, but do not shrink a `.git` that is already big. Once,
+after setting them:
+
+1. Configure → Additional Behaviours → Add → **Wipe out repository & force clone**, save.
+2. Run one build: it deletes the workspace and clones it again with the new settings.
+3. Remove **Wipe out repository & force clone** and save again. Left on, it re-clones on every build.
+4. Check the size (the workspace is in `jenkins_home`, inside the container):
+
+```bash
+docker exec jenkins-master du -sh /var/jenkins_home/workspace/Phonebook_Docker_Tests/.git
+docker exec jenkins-master git -C /var/jenkins_home/workspace/Phonebook_Docker_Tests count-objects -vH
+```
+
+`du` should show well under a megabyte instead of gigabytes (a local shallow clone of `main` takes hundreds
+of kilobytes); in `count-objects` look at `size-pack`. A shallow clone also has the file `.git/shallow`.
 
 ## GitHub webhook through ngrok
 
@@ -187,11 +229,41 @@ after `parameters` change (and the very first build of a new job) runs with the 
 | 50000 | inbound agents (not used: builds run on the controller) |
 | 4445 | Selenium Grid hub of a build (`GRID_HOST_PORT` in `Jenkinsfile`), so a build does not clash with a local stack on 4444 |
 
-## Build result and cleanup
+## Build statuses
 
-- pytest exit code 1 (failed tests) → `UNSTABLE`, any other non-zero code → `FAILURE`.
+The pipeline has two stages. **Prepare images** pulls the images of the grid hub and of the node of the
+selected browser (only the missing ones) and builds the test image; each command is retried with a pause
+(the number of attempts and the pause are at the end of `Jenkinsfile`). **Run tests in Docker** starts the
+stack without building or pulling anything, copies `allure-results` out of the test container and counts
+the result files (`*-result.json`, one per test).
+
+The status depends on the exit code and on that count. The exit code alone is not enough: code 1 comes both
+from pytest (failed tests) and from `docker compose` (the stack did not start). Builds #88 and #89 lost the
+network while `docker compose up` was pulling a Selenium image, ran no tests and were still marked `UNSTABLE`
+"failed tests".
+
+| Status | Meaning | Typical causes |
+|---|---|---|
+| `SUCCESS` | all selected tests passed | — |
+| `UNSTABLE` | tests ran, some failed: code 1 and at least one result | a bug in the application, a flaky test, a test that needs fixing — see the Allure report |
+| `FAILURE` | the build is broken, the result says nothing about the application | an image was not pulled after all attempts (network, Docker registry); the test image was not built (network, base image, dependencies); the stack did not start, no results (code 1 from `docker compose`); pytest selected no tests (code 5 — check `TEST_MARKER`); any other exit code (pytest internal or usage error) |
+| `FAILURE` (in `post`) | the tests ran, but the Allure report could not be generated | the allure step failed (Allure Commandline installation, the report generation itself); the build becomes `FAILURE` with the reason "не удалось сформировать Allure-отчёт — смотри лог" unless it already failed with its own reason, the Telegram message says `Отчёт: отчёта нет`, the rest of `post` (notification, cleanup) still runs |
+| `ABORTED` | the build was stopped | stopped by hand, or the `timeout` of the `options` block |
+
+- A `FAILURE` set by the pipeline itself carries a reason (`FAIL_REASON`): it is in the build log and in the
+  Telegram message as `Причина: ...`. A `FAILURE` from somewhere else (an exception in a step) has the reason
+  "не определена — смотри лог сборки".
+- The Allure report is published only if there is at least one result file. With none the message says
+  `Отчёт: отчёта нет` instead of the link: an empty report would look like a run with zero tests.
+- In Telegram 🟡 always means failed tests: `UNSTABLE` is set in one place only, for code 1 with results.
+
+## Cleanup
+
 - `allure-results` are copied out of the test container whatever the result; the Allure plugin keeps the history.
-- `post { always }`: Allure report, Telegram notification, then
+- Before the tests, **Prepare images** removes leftovers of a build that was killed before its `post`
+  (`docker compose down -v --remove-orphans`), and the tests start with `--force-recreate`: a stopped test
+  container of an earlier build, with its results inside, is never reused.
+- `post { always }`: Allure report (if there are results; its failure does not stop the rest of `post`), Telegram notification, then
   `docker compose down -v --remove-orphans` — scoped to the compose project `phonebook-jenkins`
   (`COMPOSE_PROJECT_NAME`), so it never touches Jenkins itself or other projects' containers —
   `docker image prune -f --filter "label=com.docker.compose.project=${COMPOSE_PROJECT_NAME}"` —
